@@ -32,7 +32,10 @@
       "ipa": "/la lɛk.tyʁ/",
       "example_fr": "J'aime beaucoup la lecture.",
       "example_vi": "Tôi rất thích đọc sách.",
-      "source_ref": "Livre L4"
+      "source_ref": "Livre L4",
+      "visual_svg_key": "lecture",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L4_voc_02",
@@ -44,7 +47,10 @@
       "ipa": "/la li.te.ʁa.tyʁ/",
       "example_fr": "Elle aime la littérature française.",
       "example_vi": "Cô ấy thích văn học Pháp.",
-      "source_ref": "Livre L4"
+      "source_ref": "Livre L4",
+      "visual_svg_key": "litterature",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L4_voc_03",
@@ -56,7 +62,10 @@
       "ipa": "/la na.tyʁ/",
       "example_fr": "Nous aimons la nature.",
       "example_vi": "Chúng tôi yêu thiên nhiên.",
-      "source_ref": "Livre L4"
+      "source_ref": "Livre L4",
+      "visual_svg_key": "nature",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L4_voc_04",
@@ -68,7 +77,10 @@
       "ipa": "/la my.zik kla.sik/",
       "example_fr": "Mon père aime la musique classique.",
       "example_vi": "Bố tôi thích nhạc cổ điển.",
-      "source_ref": "Livre L4"
+      "source_ref": "Livre L4",
+      "visual_svg_key": "musique_classique",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L4_voc_05",
@@ -80,7 +92,10 @@
       "ipa": "/lə vɔ.lɛ.bɔl/",
       "example_fr": "J'aime le volley-ball.",
       "example_vi": "Tôi thích bóng chuyền.",
-      "source_ref": "Livre L4"
+      "source_ref": "Livre L4",
+      "visual_svg_key": "volleyball",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L4_voc_06",
@@ -92,7 +107,10 @@
       "ipa": "/lə ɡɔlf/",
       "example_fr": "Il aime un peu le golf.",
       "example_vi": "Anh ấy hơi thích môn gôn.",
-      "source_ref": "Livre L4"
+      "source_ref": "Livre L4",
+      "visual_svg_key": "golf",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L4_voc_07",
@@ -104,7 +122,10 @@
       "ipa": "/lə fut.bɔl/",
       "example_fr": "Mon frère aime beaucoup le football.",
       "example_vi": "Anh trai tôi rất thích bóng đá.",
-      "source_ref": "Livre L4"
+      "source_ref": "Livre L4",
+      "visual_svg_key": "football",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L4_voc_08",
@@ -116,7 +137,10 @@
       "ipa": "/la dɑ̃s/",
       "example_fr": "Ma sœur aime la danse.",
       "example_vi": "Em gái tôi thích nhảy múa.",
-      "source_ref": "Livre L4"
+      "source_ref": "Livre L4",
+      "visual_svg_key": "danse",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L4_voc_09",
@@ -128,7 +152,10 @@
       "ipa": "/la fɔ.tɔ.ɡʁa.fi/",
       "example_fr": "J'aime la photographie et le cinéma.",
       "example_vi": "Tôi thích nhiếp ảnh và điện ảnh.",
-      "source_ref": "Livre L4"
+      "source_ref": "Livre L4",
+      "visual_svg_key": "photographie",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L4_voc_10",
@@ -140,7 +167,10 @@
       "ipa": "/œ̃ pɛʁ/",
       "example_fr": "Mon père est boulanger.",
       "example_vi": "Bố tôi là thợ làm bánh.",
-      "source_ref": "Livre L4"
+      "source_ref": "Livre L4",
+      "visual_svg_key": "pere",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L4_voc_11",
@@ -152,7 +182,10 @@
       "ipa": "/yn mɛʁ/",
       "example_fr": "Ma mère est secrétaire.",
       "example_vi": "Mẹ tôi là thư ký.",
-      "source_ref": "Livre L4"
+      "source_ref": "Livre L4",
+      "visual_svg_key": "mere",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L4_voc_12",
@@ -164,7 +197,10 @@
       "ipa": "/œ̃ fʁɛʁ/",
       "example_fr": "J'ai un frère, il s'appelle Thomas.",
       "example_vi": "Tôi có một người anh/em trai, tên là Thomas.",
-      "source_ref": "Livre L4"
+      "source_ref": "Livre L4",
+      "visual_svg_key": "frere",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L4_voc_13",
@@ -176,7 +212,10 @@
       "ipa": "/yn sœʁ/",
       "example_fr": "Ma sœur a dix-huit ans.",
       "example_vi": "Em gái tôi 18 tuổi.",
-      "source_ref": "Livre L4"
+      "source_ref": "Livre L4",
+      "visual_svg_key": "famille_soeur",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L4_voc_14",
@@ -188,7 +227,10 @@
       "ipa": "/œ̃ kɔ.ʁɛs.pɔ̃.dɑ̃/",
       "example_fr": "Je cherche un correspondant francophone.",
       "example_vi": "Tôi đang tìm một người bạn qua thư nói tiếng Pháp.",
-      "source_ref": "Livre L4"
+      "source_ref": "Livre L4",
+      "visual_svg_key": "correspondant",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L4_voc_15",
@@ -212,7 +254,10 @@
       "ipa": "/œ̃ bu.lɑ̃.ʒe/",
       "example_fr": "Son père est boulanger à Berne.",
       "example_vi": "Bố bạn ấy là thợ làm bánh ở Berne.",
-      "source_ref": "Cahier L4"
+      "source_ref": "Cahier L4",
+      "visual_svg_key": "boulanger",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L4_voc_17",
@@ -236,7 +281,10 @@
       "ipa": "/œ̃ sɛʁ.vœʁ/",
       "example_fr": "Luc est serveur dans un bar.",
       "example_vi": "Luc là nhân viên phục vụ trong một quán bar.",
-      "source_ref": "Cahier L4"
+      "source_ref": "Cahier L4",
+      "visual_svg_key": "serveur",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L4_voc_19",

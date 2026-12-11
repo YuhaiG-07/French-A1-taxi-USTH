@@ -39,7 +39,10 @@
       "ipa": "/œ̃ ka.fe/",
       "example_fr": "Voici un café.",
       "example_vi": "Đây là một quán cà phê.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "cafe",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L0_voc_02",
@@ -51,7 +54,10 @@
       "ipa": "/œ̃.n‿o.tɛl/",
       "example_fr": "C'est un hôtel à Paris.",
       "example_vi": "Đây là một khách sạn ở Paris.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "hotel",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L0_voc_03",
@@ -63,7 +69,10 @@
       "ipa": "/œ̃ tak.si/",
       "example_fr": "Le taxi est là.",
       "example_vi": "Xe taxi ở kia.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "taxi",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L0_voc_04",
@@ -75,7 +84,10 @@
       "ipa": "/lə si.ne.ma/",
       "example_fr": "Le cinéma français est célèbre.",
       "example_vi": "Điện ảnh Pháp rất nổi tiếng.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "cinema",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L0_voc_05",
@@ -87,7 +99,10 @@
       "ipa": "/la my.zik/",
       "example_fr": "La musique est super.",
       "example_vi": "Âm nhạc thật tuyệt.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "musique",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L0_voc_06",
@@ -99,7 +114,10 @@
       "ipa": "/lə spɔʁ/",
       "example_fr": "Le sport, c'est important.",
       "example_vi": "Thể thao rất quan trọng.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "sport",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L0_voc_07",
@@ -111,7 +129,10 @@
       "ipa": "/yn fɔ.to/",
       "example_fr": "C'est une photo de Paris.",
       "example_vi": "Đây là một bức ảnh về Paris.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "photo",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L0_voc_08",
@@ -123,7 +144,10 @@
       "ipa": "/la mɔd/",
       "example_fr": "Paris est la ville de la mode.",
       "example_vi": "Paris là thành phố của thời trang.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "mode",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L0_voc_09",
@@ -135,7 +159,10 @@
       "ipa": "/œ̃ ɡid/",
       "example_fr": "Voici un guide de Paris.",
       "example_vi": "Đây là một cuốn sách hướng dẫn về Paris.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "guide",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L0_voc_10",
@@ -147,7 +174,10 @@
       "ipa": "/y.n‿ɛ̃.tɛʁ.vju/",
       "example_fr": "C'est une interview spéciale.",
       "example_vi": "Đây là một cuộc phỏng vấn đặc biệt.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "interview",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L0_voc_11",
@@ -171,7 +201,10 @@
       "ipa": "/œ̃/",
       "example_fr": "Numéro un : le café.",
       "example_vi": "Số một: quán cà phê.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "num_1",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L0_voc_13",
@@ -183,7 +216,10 @@
       "ipa": "/sɛ̃k/",
       "example_fr": "Un, deux, trois, quatre, cinq.",
       "example_vi": "Một, hai, ba, bốn, năm.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "num_5",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L0_voc_14",
@@ -195,7 +231,10 @@
       "ipa": "/ɥit/",
       "example_fr": "Six, sept, huit, neuf, dix.",
       "example_vi": "Sáu, bảy, tám, chín, mười.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "num_8",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L0_voc_15",
@@ -207,7 +246,10 @@
       "ipa": "/ɔ̃z/",
       "example_fr": "Numéro onze.",
       "example_vi": "Số mười một.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "num_11",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L0_voc_16",
@@ -219,7 +261,10 @@
       "ipa": "/duz/",
       "example_fr": "Douze, treize, quatorze.",
       "example_vi": "Mười hai, mười ba, mười bốn.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "num_12",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L0_voc_17",
@@ -231,7 +276,10 @@
       "ipa": "/sɛz/",
       "example_fr": "Quinze, seize.",
       "example_vi": "Mười lăm, mười sáu.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "num_16",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L0_voc_18",
@@ -243,7 +291,10 @@
       "ipa": "/dis.sɛt/",
       "example_fr": "Dix-sept, dix-huit, dix-neuf, vingt.",
       "example_vi": "Mười bảy, mười tám, mười chín, hai mươi.",
-      "source_ref": "Livre L0"
+      "source_ref": "Livre L0",
+      "visual_svg_key": "num_17",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L0_voc_19",

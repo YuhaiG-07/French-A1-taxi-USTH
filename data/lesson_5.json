@@ -68,7 +68,10 @@
       "ipa": "/yn ʃɑ̃bʁ/",
       "example_fr": "Il y a un lit dans la chambre.",
       "example_vi": "Có một cái giường trong phòng ngủ.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "chambre",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_03",
@@ -80,7 +83,10 @@
       "ipa": "/œ̃ myʁ/",
       "example_fr": "Il y a des affiches sur le mur.",
       "example_vi": "Có các tấm áp phích ở trên tường.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "mur",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_04",
@@ -92,7 +98,10 @@
       "ipa": "/yn fə.nɛtʁ/",
       "example_fr": "La table est devant la fenêtre.",
       "example_vi": "Cái bàn ở phía trước cửa sổ.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "fenetre",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_05",
@@ -104,7 +113,10 @@
       "ipa": "/yn pɔʁt/",
       "example_fr": "L'étagère est à gauche de la porte.",
       "example_vi": "Cái kệ ở bên trái cửa ra vào.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "porte",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_06",
@@ -116,7 +128,10 @@
       "ipa": "/yn tabl/",
       "example_fr": "Le vase est sur la table.",
       "example_vi": "Bình hoa ở trên bàn.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "table",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_07",
@@ -128,7 +143,10 @@
       "ipa": "/yn ʃɛz/",
       "example_fr": "Il y a deux chaises autour de la table.",
       "example_vi": "Có hai cái ghế ở bàn.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "chaise",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_08",
@@ -140,7 +158,10 @@
       "ipa": "/œ̃ fo.tœj/",
       "example_fr": "Le chat est sur le fauteuil.",
       "example_vi": "Con mèo ở trên ghế bành.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "fauteuil",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_09",
@@ -152,7 +173,10 @@
       "ipa": "/œ̃ li/",
       "example_fr": "Le lit est contre le mur.",
       "example_vi": "Cái giường kê sát tường.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "lit",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_10",
@@ -164,7 +188,10 @@
       "ipa": "/y.n‿e.ta.ʒɛʁ/",
       "example_fr": "Les livres sont sur l'étagère.",
       "example_vi": "Những quyển sách ở trên kệ.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "etagere",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_11",
@@ -176,7 +203,10 @@
       "ipa": "/œ̃ livʁ/",
       "example_fr": "J'ai un livre de français.",
       "example_vi": "Tôi có một quyển sách tiếng Pháp.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "livre",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_12",
@@ -188,7 +218,10 @@
       "ipa": "/y.n‿a.fiʃ/",
       "example_fr": "Il y a une affiche de cinéma sur le mur.",
       "example_vi": "Có một tấm áp phích phim trên tường.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "affiche",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_13",
@@ -200,7 +233,10 @@
       "ipa": "/œ̃ vaz/",
       "example_fr": "Il y a une fleur dans le vase.",
       "example_vi": "Có một bông hoa trong bình.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "vase",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_14",
@@ -212,7 +248,10 @@
       "ipa": "/yn flœʁ/",
       "example_fr": "Les fleurs sont sur la table.",
       "example_vi": "Những bông hoa ở trên bàn.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "fleur",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_15",
@@ -224,7 +263,10 @@
       "ipa": "/œ̃.n‿ɔʁ.di.na.tœʁ/",
       "example_fr": "L'ordinateur est sur le bureau.",
       "example_vi": "Máy tính ở trên bàn làm việc.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "ordinateur",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_16",
@@ -236,7 +278,10 @@
       "ipa": "/œ̃ te.le.fɔn/",
       "example_fr": "Le téléphone est à côté de l'ordinateur.",
       "example_vi": "Điện thoại ở bên cạnh máy tính.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "telephone_obj",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_17",
@@ -248,7 +293,10 @@
       "ipa": "/œ̃ sak/",
       "example_fr": "Le sac est sous la chaise.",
       "example_vi": "Cái túi ở dưới ghế.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "sac",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_18",
@@ -260,7 +308,10 @@
       "ipa": "/œ̃ ʃa.po/",
       "example_fr": "Il y a des chapeaux sur l'étagère.",
       "example_vi": "Có những chiếc mũ trên kệ.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "chapeau",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_19",
@@ -272,7 +323,10 @@
       "ipa": "/œ̃ ʃa/",
       "example_fr": "Le chat est sous le lit.",
       "example_vi": "Con mèo ở dưới gầm giường.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "chat",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_20",
@@ -284,7 +338,10 @@
       "ipa": "/œ̃ mi.ʁwaʁ/",
       "example_fr": "Le miroir est au-dessus de la table.",
       "example_vi": "Cái gương ở phía trên cái bàn.",
-      "source_ref": "Cahier L5"
+      "source_ref": "Cahier L5",
+      "visual_svg_key": "miroir",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_21",
@@ -296,7 +353,10 @@
       "ipa": "/syʁ/",
       "example_fr": "Le livre est sur la table.",
       "example_vi": "Quyển sách ở trên mặt bàn.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "prep_sur",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_22",
@@ -308,7 +368,10 @@
       "ipa": "/su/",
       "example_fr": "Le sac est sous la table.",
       "example_vi": "Cái túi ở dưới gầm bàn.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "prep_sous",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_23",
@@ -320,7 +383,10 @@
       "ipa": "/kɔ̃tʁ/",
       "example_fr": "L'étagère est contre le mur.",
       "example_vi": "Cái kệ kê sát vào tường.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "prep_contre",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_24",
@@ -332,7 +398,10 @@
       "ipa": "/a ko.te də/",
       "example_fr": "La chaise est à côté de la fenêtre.",
       "example_vi": "Cái ghế ở bên cạnh cửa sổ.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "prep_a_cote",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     },
     {
       "id": "L5_voc_25",
@@ -344,7 +413,10 @@
       "ipa": "/ɑ̃tʁ/",
       "example_fr": "La table est entre le lit et la fenêtre.",
       "example_vi": "Cái bàn ở giữa cái giường và cửa sổ.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_svg_key": "prep_entre",
+      "visual_topic": "chambre_objets",
+      "image_url": null
     }
   ],
   "grammar_points": [

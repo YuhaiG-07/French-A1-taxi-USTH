@@ -50,7 +50,10 @@
       "ipa": "/sa.ly/",
       "example_fr": "Salut ! Tu vas bien ?",
       "example_vi": "Chào cậu! Cậu khỏe không?",
-      "source_ref": "Livre L3"
+      "source_ref": "Livre L3",
+      "visual_svg_key": "salut",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L3_voc_02",
@@ -86,7 +89,10 @@
       "ipa": "/bɔ̃.swaʁ/",
       "example_fr": "Bonsoir, madame !",
       "example_vi": "Chào buổi tối, bà!",
-      "source_ref": "Livre L3"
+      "source_ref": "Livre L3",
+      "visual_svg_key": "bonsoir",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L3_voc_05",
@@ -98,7 +104,10 @@
       "ipa": "/bɔn nɥi/",
       "example_fr": "Bonne nuit, les amis !",
       "example_vi": "Chúc ngủ ngon nhé!",
-      "source_ref": "Livre L3"
+      "source_ref": "Livre L3",
+      "visual_svg_key": "bonne_nuit",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L3_voc_06",
@@ -110,7 +119,10 @@
       "ipa": "/o ʁə.vwaʁ/",
       "example_fr": "Au revoir et à bientôt !",
       "example_vi": "Tạm biệt và hẹn gặp lại sớm!",
-      "source_ref": "Livre L3"
+      "source_ref": "Livre L3",
+      "visual_svg_key": "au_revoir",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L3_voc_07",
@@ -146,7 +158,10 @@
       "ipa": "/y.n‿a.dʁɛs/",
       "example_fr": "Quelle est ton adresse ?",
       "example_vi": "Địa chỉ của bạn là gì?",
-      "source_ref": "Livre L3"
+      "source_ref": "Livre L3",
+      "visual_svg_key": "adresse",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L3_voc_10",
@@ -158,7 +173,10 @@
       "ipa": "/œ̃.n‿i.mɛl/",
       "example_fr": "J'ai votre adresse e-mail.",
       "example_vi": "Tôi có địa chỉ e-mail của ông/bà.",
-      "source_ref": "Livre L3"
+      "source_ref": "Livre L3",
+      "visual_svg_key": "email_screen",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L3_voc_11",
@@ -170,7 +188,10 @@
       "ipa": "/œ̃ ny.me.ʁo də te.le.fɔn/",
       "example_fr": "Quel est votre numéro de téléphone ?",
       "example_vi": "Số điện thoại của ông/bà là gì?",
-      "source_ref": "Livre L3"
+      "source_ref": "Livre L3",
+      "visual_svg_key": "telephone_num",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L3_voc_12",
@@ -182,7 +203,10 @@
       "ipa": "/yn kle/",
       "example_fr": "Voici la clé de votre chambre.",
       "example_vi": "Đây là chìa khóa phòng của ông/bà.",
-      "source_ref": "Livre L3"
+      "source_ref": "Livre L3",
+      "visual_svg_key": "cle_hotel",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L3_voc_13",
@@ -194,7 +218,10 @@
       "ipa": "/yn ʃɑ̃bʁ do.tɛl/",
       "example_fr": "Vous avez la chambre vingt-trois.",
       "example_vi": "Ông/Bà ở phòng số 23.",
-      "source_ref": "Livre L3"
+      "source_ref": "Livre L3",
+      "visual_svg_key": "chambre_hotel",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L3_voc_14",
@@ -206,7 +233,10 @@
       "ipa": "/œ̃ be.be/",
       "example_fr": "Elle a un bébé.",
       "example_vi": "Cô ấy có một em bé.",
-      "source_ref": "Livre L3"
+      "source_ref": "Livre L3",
+      "visual_svg_key": "bebe",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L3_voc_15",
@@ -218,7 +248,10 @@
       "ipa": "/œ̃ ɡaʁ.sɔ̃/",
       "example_fr": "C'est un petit garçon.",
       "example_vi": "Đó là một cậu bé.",
-      "source_ref": "Livre L3"
+      "source_ref": "Livre L3",
+      "visual_svg_key": "garcon",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L3_voc_16",
@@ -230,7 +263,10 @@
       "ipa": "/yn fij/",
       "example_fr": "Votre fille va bien ?",
       "example_vi": "Con gái ông/bà khỏe chứ?",
-      "source_ref": "Livre L3"
+      "source_ref": "Livre L3",
+      "visual_svg_key": "fille",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L3_voc_17",
@@ -302,7 +338,10 @@
       "ipa": "/vɛ̃.t‿e œ̃/",
       "example_fr": "Il a vingt et un ans.",
       "example_vi": "Anh ấy 21 tuổi.",
-      "source_ref": "Livre L3"
+      "source_ref": "Livre L3",
+      "visual_svg_key": "number_21",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L3_voc_23",
@@ -314,7 +353,10 @@
       "ipa": "/swa.sɑ̃.t‿e œ̃/",
       "example_fr": "Numéro soixante et un.",
       "example_vi": "Số sáu mươi mốt.",
-      "source_ref": "Cahier L3"
+      "source_ref": "Cahier L3",
+      "visual_svg_key": "num_61",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     },
     {
       "id": "L3_voc_24",
@@ -326,7 +368,10 @@
       "ipa": "/swa.sɑ̃t nœf/",
       "example_fr": "Chambre soixante-neuf.",
       "example_vi": "Phòng 69.",
-      "source_ref": "Livre L3"
+      "source_ref": "Livre L3",
+      "visual_svg_key": "num_69",
+      "visual_topic": "nombres_contact",
+      "image_url": null
     }
   ],
   "grammar_points": [

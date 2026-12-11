@@ -69,7 +69,10 @@
       "ipa": "/œ̃ ti.ʃœʁt/",
       "example_fr": "Il porte un tee-shirt blanc.",
       "example_vi": "Anh ấy mặc một chiếc áo phông trắng.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "teeshirt",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_03",
@@ -81,7 +84,10 @@
       "ipa": "/œ̃ pɑ̃.ta.lɔ̃/",
       "example_fr": "Le pantalon est noir.",
       "example_vi": "Chiếc quần dài màu đen.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "pantalon_bleu",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_04",
@@ -93,7 +99,10 @@
       "ipa": "/œ̃ dʒin/",
       "example_fr": "Elle porte un jean bleu.",
       "example_vi": "Cô ấy mặc một chiếc quần jean xanh dương.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "jean",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_05",
@@ -105,7 +114,10 @@
       "ipa": "/œ̃ blu.zɔ̃/",
       "example_fr": "L'homme brun, lui, a un blouson.",
       "example_vi": "Người đàn ông tóc nâu thì có một chiếc áo khoác ngắn.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "blouson_noir",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_06",
@@ -117,7 +129,10 @@
       "ipa": "/yn ʃə.miz/",
       "example_fr": "La chemise verte n'est pas à moi.",
       "example_vi": "Chiếc áo sơ mi xanh lá không phải của tôi.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "chemise_blanche",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_07",
@@ -129,7 +144,10 @@
       "ipa": "/yn ʁɔb/",
       "example_fr": "Elle a une robe verte.",
       "example_vi": "Cô ấy có một chiếc váy màu xanh lá.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "robe_rouge",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_08",
@@ -141,7 +159,10 @@
       "ipa": "/œ̃ py.lɔ.vɛʁ/",
       "example_fr": "Paul porte un pull-over jaune.",
       "example_vi": "Paul mặc một chiếc áo len màu vàng.",
-      "source_ref": "Cahier L6"
+      "source_ref": "Cahier L6",
+      "visual_svg_key": "pullover",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_09",
@@ -153,7 +174,10 @@
       "ipa": "/œ̃ mɑ̃.to/",
       "example_fr": "Voici des manteaux noirs.",
       "example_vi": "Đây là những chiếc áo măng tô màu đen.",
-      "source_ref": "Cahier L6"
+      "source_ref": "Cahier L6",
+      "visual_svg_key": "manteau",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_10",
@@ -165,7 +189,10 @@
       "ipa": "/yn vɛst/",
       "example_fr": "Elle porte une veste rouge.",
       "example_vi": "Cô ấy mặc một chiếc áo vest màu đỏ.",
-      "source_ref": "Cahier L6"
+      "source_ref": "Cahier L6",
+      "visual_svg_key": "veste",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_11",
@@ -177,7 +204,10 @@
       "ipa": "/de ʃo.syʁ/",
       "example_fr": "Ses chaussures sont noires.",
       "example_vi": "Đôi giày của anh/cô ấy màu đen.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "chaussures",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_12",
@@ -189,7 +219,10 @@
       "ipa": "/de bas.kɛt/",
       "example_fr": "Il porte des baskets blanches.",
       "example_vi": "Anh ấy đi giày thể thao màu trắng.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "baskets",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_13",
@@ -201,7 +234,10 @@
       "ipa": "/de ly.nɛt/",
       "example_fr": "Il n'a pas de lunettes.",
       "example_vi": "Anh ấy không đeo kính.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "lunettes",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_14",
@@ -225,7 +261,10 @@
       "ipa": "/ɡʁɑ̃/ ; /ɡʁɑ̃d/",
       "example_fr": "Il est grand. Elle est grande.",
       "example_vi": "Anh ấy cao. Cô ấy cao.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "app_grand",
+      "visual_topic": "apparence",
+      "image_url": null
     },
     {
       "id": "L6_voc_16",
@@ -237,7 +276,10 @@
       "ipa": "/pə.ti/ ; /pə.tit/",
       "example_fr": "Elle est petite et sympa.",
       "example_vi": "Cô ấy nhỏ nhắn và dễ mến.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "app_petit",
+      "visual_topic": "apparence",
+      "image_url": null
     },
     {
       "id": "L6_voc_17",
@@ -249,7 +291,10 @@
       "ipa": "/blɔ̃/ ; /blɔ̃d/",
       "example_fr": "Mon amie est blonde.",
       "example_vi": "Bạn gái của tôi có mái tóc vàng.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "app_blond",
+      "visual_topic": "apparence",
+      "image_url": null
     },
     {
       "id": "L6_voc_18",
@@ -261,7 +306,10 @@
       "ipa": "/bʁœ̃/ ; /bʁyn/",
       "example_fr": "C'est une femme brune.",
       "example_vi": "Đó là một phụ nữ tóc nâu.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "app_brun",
+      "visual_topic": "apparence",
+      "image_url": null
     },
     {
       "id": "L6_voc_19",
@@ -273,7 +321,10 @@
       "ipa": "/blɑ̃/ ; /blɑ̃ʃ/",
       "example_fr": "Une chemise blanche et des baskets blanches.",
       "example_vi": "Một chiếc áo sơ mi trắng và đôi giày thể thao trắng.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "col_blanc",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_20",
@@ -285,7 +336,10 @@
       "ipa": "/nwaʁ/",
       "example_fr": "Des chaussures noires.",
       "example_vi": "Một đôi giày màu đen.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "col_noir",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_21",
@@ -297,7 +351,10 @@
       "ipa": "/vɛʁ/ ; /vɛʁt/",
       "example_fr": "Elle porte une robe verte.",
       "example_vi": "Cô ấy mặc một chiếc váy màu xanh lá.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "col_vert",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_22",
@@ -309,7 +366,10 @@
       "ipa": "/blø/",
       "example_fr": "Un pantalon bleu et des vestes bleues.",
       "example_vi": "Một chiếc quần xanh dương và những chiếc áo vest xanh dương.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "col_bleu",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_23",
@@ -321,7 +381,10 @@
       "ipa": "/ʒon/",
       "example_fr": "Des fleurs jaunes.",
       "example_vi": "Những bông hoa màu vàng.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "col_jaune",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_24",
@@ -333,7 +396,10 @@
       "ipa": "/ʁuʒ/",
       "example_fr": "Un tee-shirt rouge.",
       "example_vi": "Một chiếc áo phông màu đỏ.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_svg_key": "col_rouge",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null
     },
     {
       "id": "L6_voc_25",

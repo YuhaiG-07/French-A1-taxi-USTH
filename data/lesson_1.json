@@ -56,7 +56,10 @@
       "ipa": "/bɔ̃.ʒuʁ/",
       "example_fr": "Bonjour, madame Doucet.",
       "example_vi": "Xin chào, bà Doucet.",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "bonjour",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L1_voc_02",
@@ -68,7 +71,10 @@
       "ipa": "/mə.sjø/",
       "example_fr": "Bonjour, monsieur Falco.",
       "example_vi": "Xin chào, ông Falco.",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "monsieur",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L1_voc_03",
@@ -80,7 +86,10 @@
       "ipa": "/ma.dam/",
       "example_fr": "Vous êtes madame Doucet ?",
       "example_vi": "Bà là bà Doucet phải không ạ?",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "madame",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L1_voc_04",
@@ -104,7 +113,10 @@
       "ipa": "/œ̃ pʁe.nɔ̃/",
       "example_fr": "Aldo, c'est son prénom.",
       "example_vi": "Aldo là tên riêng của ông ấy.",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "badge_nom",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L1_voc_06",
@@ -116,7 +128,10 @@
       "ipa": "/œ̃ ma.ʁi/",
       "example_fr": "Voici Aldo, mon mari.",
       "example_vi": "Đây là Aldo, chồng của tôi.",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "mari_femme",
+      "visual_topic": "loisirs_famille",
+      "image_url": null
     },
     {
       "id": "L1_voc_07",
@@ -128,7 +143,10 @@
       "ipa": "/yn fam/",
       "example_fr": "Voici ma femme, Alice.",
       "example_vi": "Đây là vợ tôi, Alice.",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "femme",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L1_voc_08",
@@ -140,7 +158,10 @@
       "ipa": "/œ̃.n‿ɔm/",
       "example_fr": "C'est un homme italien.",
       "example_vi": "Đó là một người đàn ông Ý.",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "homme",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L1_voc_09",
@@ -152,7 +173,10 @@
       "ipa": "/œ̃.n‿e.ty.djɑ̃/",
       "example_fr": "Paul est un étudiant français.",
       "example_vi": "Paul là một nam sinh viên người Pháp.",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "etudiant_m",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L1_voc_10",
@@ -164,7 +188,10 @@
       "ipa": "/y.n‿e.ty.djɑ̃t/",
       "example_fr": "Clara est une étudiante espagnole.",
       "example_vi": "Clara là một nữ sinh viên Tây Ban Nha.",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "etudiante_f",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L1_voc_11",
@@ -224,7 +251,10 @@
       "ipa": "/fʁɑ̃.sɛ/ ; /fʁɑ̃.sɛz/",
       "example_fr": "Il est français. Elle est française.",
       "example_vi": "Anh ấy là người Pháp. Cô ấy là người Pháp.",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "flag_france",
+      "visual_topic": "pays_nationalites",
+      "image_url": null
     },
     {
       "id": "L1_voc_16",
@@ -236,7 +266,10 @@
       "ipa": "/i.ta.ljɛ̃/ ; /i.ta.ljɛn/",
       "example_fr": "Aldo est italien. Sofia est italienne.",
       "example_vi": "Aldo là người Ý. Sofia là người Ý.",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "flag_italie",
+      "visual_topic": "pays_nationalites",
+      "image_url": null
     },
     {
       "id": "L1_voc_17",
@@ -248,7 +281,10 @@
       "ipa": "/ɛs.pa.ɲɔl/",
       "example_fr": "Carlos est espagnol. Maria est espagnole.",
       "example_vi": "Carlos là người Tây Ban Nha. Maria là người Tây Ban Nha.",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "flag_espagne",
+      "visual_topic": "pays_nationalites",
+      "image_url": null
     },
     {
       "id": "L1_voc_18",
@@ -260,7 +296,10 @@
       "ipa": "/al.mɑ̃/ ; /al.mɑ̃d/",
       "example_fr": "Il est allemand. Elle est allemande.",
       "example_vi": "Anh ấy là người Đức. Cô ấy là người Đức.",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "flag_allemagne",
+      "visual_topic": "pays_nationalites",
+      "image_url": null
     },
     {
       "id": "L1_voc_19",
@@ -272,7 +311,10 @@
       "ipa": "/pɔ.lɔ.nɛ/ ; /pɔ.lɔ.nɛz/",
       "example_fr": "Elle est polonaise.",
       "example_vi": "Cô ấy là người Ba Lan.",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "flag_pologne",
+      "visual_topic": "pays_nationalites",
+      "image_url": null
     },
     {
       "id": "L1_voc_20",
@@ -284,7 +326,10 @@
       "ipa": "/a.me.ʁi.kɛ̃/ ; /a.me.ʁi.kɛn/",
       "example_fr": "John est américain. Kate est américaine.",
       "example_vi": "John là người Mỹ. Kate là người Mỹ.",
-      "source_ref": "Livre L1"
+      "source_ref": "Livre L1",
+      "visual_svg_key": "flag_usa",
+      "visual_topic": "pays_nationalites",
+      "image_url": null
     },
     {
       "id": "L1_voc_21",

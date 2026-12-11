@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  const { Store, Speech, Grader, Components: C } = window;
+  const { Store, Speech, Grader, Components: C, VisualVocab } = window;
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -158,11 +158,12 @@
   function route() {
     resetView();
     const { route: r, args } = parseHash();
-    $$('.nav-link').forEach(a => a.classList.toggle('active', a.getAttribute('data-route') === r || (r === 'lesson' && a.getAttribute('data-route') === 'dashboard')));
+    $$('.nav-link').forEach(a => a.classList.toggle('active', a.getAttribute('data-route') === r));
     try {
       switch (r) {
         case 'dashboard': viewDashboard(); break;
         case 'lesson': viewLesson(parseInt(args[0], 10), args[1]); break;
+        case 'visual-vocab': viewVisualVocab(args[0]); break;
         case 'exam': viewExam(); break;
         case 'tools': viewTools(args[0]); break;
         case 'analytics': viewAnalytics(); break;
@@ -254,8 +255,8 @@
 
     <section class="two-col">
       <article class="card"><h2>🏅 Huy hiệu</h2><div class="badge-list">${Store.BADGES.map(b => `<div class="badge-card ${earned.has(b.id) ? 'earned' : 'locked'}"><span class="badge-ico">${earned.has(b.id) ? b.icon : '🔒'}</span><div><b>${esc(b.name)}</b><br><span class="muted small">${esc(b.desc)}</span></div></div>`).join('')}</div></article>
-      <article class="card"><h2>📝 Phòng thi thử</h2><p>${avg >= 70 ? '✅ Mastery trung bình của bạn đã đạt <b>' + Math.round(avg) + '%</b> — hãy thử đề tổng hợp 45 phút (100 điểm).' : 'Nên đạt mastery trung bình <b>≥ 70%</b> trước khi làm đề tổng hợp (hiện tại <b>' + Math.round(avg) + '%</b>). Bạn vẫn có thể làm Kiểm tra nhanh 15 phút theo từng bài.'}</p>
-        <a class="btn btn-primary" href="#exam">Vào Phòng thi thử</a> <a class="btn btn-outline" href="#analytics">Xem báo cáo tiến độ</a></article>
+      <article class="card"><h2>📝 Phòng thi thử &amp; Từ điển Hình ảnh</h2><p>${avg >= 70 ? '✅ Mastery trung bình của bạn đã đạt <b>' + Math.round(avg) + '%</b> — hãy thử đề tổng hợp 45 phút (100 điểm).' : 'Nên đạt mastery trung bình <b>≥ 70%</b> trước khi làm đề tổng hợp (hiện tại <b>' + Math.round(avg) + '%</b>). Bạn vẫn có thể làm Kiểm tra nhanh 15 phút theo từng bài.'}</p>
+        <div class="btn-row"><a class="btn btn-primary" href="#exam">Vào Phòng thi thử</a> <a class="btn btn-outline" href="#visual-vocab">🖼️ Từ vựng Hình ảnh (L0–L6)</a> <a class="btn btn-ghost" href="#analytics">Xem báo cáo tiến độ</a></div></article>
     </section>`;
 
     actions['noop'] = () => { };
@@ -451,7 +452,7 @@
       o.el.innerHTML = `<div class="runner">
         <div class="runner-top"><button type="button" class="icon-btn" data-action="run-exit" aria-label="Thoát" title="Thoát">✕</button>${bar(pct(i, list.length), 'brand')}<span class="runner-count">${i + 1}/${list.length}</span></div>
         <article class="q-card">
-          <div class="q-meta"><span class="chip">${esc(Grader.TYPE_LABELS[q.type] || q.type)}</span><span class="chip chip-soft">Leçon ${lesson} · ${esc(Grader.skillLabel(q.skill_tag))}</span></div>
+          <div class="q-meta"><div class="q-meta-chips"><span class="chip">${esc(Grader.TYPE_LABELS[q.type] || q.type)}</span><span class="chip chip-soft">Leçon ${lesson} · ${esc(Grader.skillLabel(q.skill_tag))}</span></div></div>
           <p class="q-vi">${esc(q.prompt_vi)}</p>
           <p class="q-fr fr-text">${esc(q.prompt_fr)}${q.type === 'accent_fix' || q.type === 'image_write' ? '' : ` <span class="speak-row">${speakBtns(gradeSpeech(q.prompt_fr))}</span>`}</p>
           <div id="qw-body" class="qw-body"></div>
@@ -526,7 +527,7 @@
     if (!(id >= 0 && id <= 6)) { location.hash = '#dashboard'; return; }
     const L = Data.lessons[id];
     const hasVisual = id === 5 || id === 6;
-    const tabs = [['grammar', '📖 Lý thuyết & Ngữ pháp'], ['vocab', '🃏 Từ vựng & Flashcards'], ['exercises', '✍️ Luyện tập']];
+    const tabs = [['grammar', '📖 Lý thuyết & Ngữ pháp'], ['vocab', '🃏 Từ vựng & Flashcards'], ['visual-vocab', '🖼️ Từ vựng Hình ảnh'], ['exercises', '✍️ Luyện tập']];
     if (hasVisual) tabs.push(['visual', id === 5 ? '🏠 Căn phòng 2D' : '🧑‍🎨 Portrait-robot']);
     if (!tabs.some(t => t[0] === tab)) tab = 'grammar';
     if (vocabUI.lesson !== id) vocabUI = { lesson: id, mode: 'list', filter: 'all' };
@@ -546,7 +547,41 @@
       <nav class="lesson-nav">${id > 0 ? `<a class="btn btn-outline" href="#lesson/${id - 1}/${tab}">← Leçon ${id - 1}</a>` : '<span></span>'}${id < 6 ? `<a class="btn btn-outline" href="#lesson/${id + 1}/${tab}">Leçon ${id + 1} →</a>` : '<a class="btn btn-primary" href="#exam">Sang Phòng thi thử →</a>'}</nav>`;
 
     const body = $('#tab-body');
-    ({ grammar: tabGrammar, vocab: tabVocab, exercises: tabExercises, visual: tabVisual }[tab])(L, body);
+    ({ grammar: tabGrammar, vocab: tabVocab, 'visual-vocab': tabVisualVocab, exercises: tabExercises, visual: tabVisual }[tab])(L, body);
+  }
+
+  function mountVisualStudio(el, items, scopeLesson) {
+    if (!VisualVocab) { el.innerHTML = '<section class="card"><p class="muted">Đang tải module Từ vựng Hình ảnh…</p></section>'; return; }
+    VisualVocab.mountStudio(el, {
+      items,
+      scopeLesson,
+      esc,
+      genderBadges,
+      speakBtns,
+      onXP: xp => { Store.touchStudy(); Store.addXP(xp); refreshHeader(); announceBadges(); },
+      setKeyHandler: fn => { keyHandler = fn; }
+    });
+  }
+
+  function tabVisualVocab(L, el) {
+    const items = L.vocabulary.filter(v => v.visual_svg_key).map(v => Object.assign({ lesson_id: L.lesson_id }, v));
+    mountVisualStudio(el, items, L.lesson_id);
+  }
+
+  function viewVisualVocab(arg) {
+    const allItems = [];
+    LESSON_IDS.forEach(i => {
+      Data.lessons[i].vocabulary.forEach(v => {
+        if (v.visual_svg_key) allItems.push(Object.assign({ lesson_id: i }, v));
+      });
+    });
+    appEl.innerHTML = `
+      <header class="page-head">
+        <h1>🖼️ Học Từ Vựng Qua Hình Ảnh (Leçon 0 – Leçon 6)</h1>
+        <p class="lead">Ghi nhớ <b>${allItems.length}</b> từ vựng cốt lõi kèm mạo từ, giống (M/F/PL), phát âm <code>fr-FR</code> và chế độ Nhìn hình đoán từ.</p>
+      </header>
+      <div id="vv-page-mount"></div>`;
+    mountVisualStudio($('#vv-page-mount'), allItems, null);
   }
 
   /* ---------- Tab 1: Lý thuyết & Ngữ pháp ---------- */
@@ -770,22 +805,34 @@
     };
   }
 
-  function formatPassages(raw) {
+  function splitPassageBlocks(raw) {
     const blocks = String(raw || '').split(/===\s*([^=]+?)\s*===/g).map(s => s.trim()).filter(Boolean);
+    const out = [];
     if (blocks.length >= 2) {
-      let html = '';
-      for (let k = 0; k < blocks.length; k += 2) {
-        const title = blocks[k], body = blocks[k + 1] || '';
-        html += `<div class="passage-box"><div class="passage-head"><b>${esc(title)}</b>${speakBtns(body)}</div><p class="fr-text passage-txt">${esc(body).replace(/\n/g, '<br>')}</p></div>`;
-      }
-      return html;
+      for (let k = 0; k < blocks.length; k += 2) out.push({ title: blocks[k], body: blocks[k + 1] || '' });
+    } else if (raw) {
+      out.push({ title: 'Văn bản đọc hiểu', body: String(raw).trim() });
     }
-    return `<div class="passage-box"><div class="passage-head"><b>Văn bản đọc hiểu</b>${speakBtns(raw)}</div><p class="fr-text passage-txt">${esc(raw).replace(/\n/g, '<br>')}</p></div>`;
+    return out;
+  }
+
+  function formatPassages(rawFr, rawVi, passageState, forceAll) {
+    const frBlocks = splitPassageBlocks(rawFr);
+    const viBlocks = splitPassageBlocks(rawVi);
+    return frBlocks.map((b, k) => {
+      const vi = viBlocks[k] || null;
+      const pk = 'p' + k;
+      const open = !!(forceAll || (passageState && passageState[pk]));
+      const btn = vi ? `<button type="button" class="btn-translate-toggle${open ? ' active' : ''}" data-action="exm-toggle-passage" data-pk="${pk}" aria-expanded="${open}">🌐 ${open ? 'Ẩn dịch' : 'Dịch đề'}</button>` : '';
+      const trBox = vi ? `<div class="tr-box${open ? ' open' : ''}" data-tr-passage="${pk}"><div class="tr-box-inner"><div class="tr-card-body"><div class="tr-label">🇻🇳 Bản dịch tiếng Việt — ${esc(vi.title)}</div><p class="tr-q-text">${esc(vi.body).replace(/\n/g, '<br>')}</p></div></div></div>` : '';
+      return `<div class="passage-box"><div class="passage-head"><b>${esc(b.title)}</b><div class="rev-head-actions">${speakBtns(b.body)}${btn}</div></div><p class="fr-text passage-txt">${esc(b.body).replace(/\n/g, '<br>')}</p>${trBox}</div>`;
+    }).join('');
   }
 
   function startExam(cfg) {
     const items = cfg.items, states = items.map(it => QW.init(it.q));
     let idx = 0, secLeft = cfg.durationSec, submitted = false;
+    const trState = { all: false, passages: {}, questions: {} };
     Object.assign(actions, QW_ACTIONS);
 
     const syncCur = () => {
@@ -803,25 +850,42 @@
       if (b) { b.innerHTML = QW.html(items[idx].q, states[idx]); QW.updateWc(); }
     }
 
+    function applyTrBtnState(btn, open) {
+      if (!btn) return;
+      btn.classList.toggle('active', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '🌐 Ẩn dịch' : '🌐 Dịch đề';
+    }
+
     function renderFrame() {
       const it = items[idx], q = it.q, sec = it.sec;
       const pts = it.customPts != null ? Math.round(it.customPts * 10) / 10 : q.points;
       const lesson = q.lesson != null ? q.lesson : q.lesson_ref;
       const answeredTotal = items.filter((_, k) => isItemDone(k)).length;
+      const qOpen = !!(trState.all || trState.questions[q.id]);
+      const qTrText = q.question_vi || q.prompt_vi;
+
       appEl.innerHTML = `<div class="exam-shell">
         <div class="exam-bar card">
           <div><div class="small muted">${esc(cfg.title)}</div><b>Câu ${idx + 1}/${items.length}</b> · <span class="muted small">Đã làm ${answeredTotal}/${items.length}</span></div>
           <div class="exam-bar-right"><span class="timer${secLeft <= 300 ? ' low' : ''}" id="exam-timer" aria-live="off">⏱ ${fmtTime(secLeft)}</span>
+            <button type="button" class="btn btn-ghost btn-sm btn-translate-all${trState.all ? ' active' : ''}" id="exm-tr-all" data-action="exm-toggle-all-tr" aria-pressed="${trState.all}">🌐 ${trState.all ? 'Ẩn dịch toàn bộ' : 'Dịch toàn bộ đề'}</button>
             <button type="button" class="btn btn-primary btn-sm" data-action="exm-submit">Nộp bài</button>
             <button type="button" class="btn btn-ghost btn-sm" data-action="exm-quit">Thoát</button></div>
         </div>
         <div class="exam-layout">
           <div class="exam-main">
-            ${sec.reading_passage_fr ? `<details class="card passage-card" open><summary>📖 Bài đọc hiểu (${esc(sec.name_fr)})</summary>${formatPassages(sec.reading_passage_fr)}</details>` : ''}
+            ${sec.reading_passage_fr ? `<details class="card passage-card" open><summary>📖 Bài đọc hiểu (${esc(sec.name_fr)})</summary>${sec.section_instruction_vi ? `<div class="tr-box${trState.all ? ' open' : ''}" data-tr-sec-instr="1"><div class="tr-box-inner"><div class="tr-card-body"><div class="tr-sec-note">📌 <b>Yêu cầu phần thi:</b> ${esc(sec.section_instruction_vi)}</div></div></div></div>` : ''}${formatPassages(sec.reading_passage_fr, sec.reading_passage_vi, trState.passages, trState.all)}</details>` : ''}
             <article class="q-card">
-              <div class="q-meta"><span class="chip">${esc(sec.name_vi || sec.name_fr)}</span><span class="chip chip-soft">${pts} điểm · Leçon ${lesson} · ${esc(Grader.TYPE_LABELS[q.type] || q.type)}</span></div>
-              <p class="q-vi">${esc(q.prompt_vi)}</p>
+              <div class="q-meta">
+                <div class="q-meta-chips"><span class="chip">${esc(sec.name_vi || sec.name_fr)}</span><span class="chip chip-soft">${pts} điểm · Leçon ${lesson} · ${esc(Grader.TYPE_LABELS[q.type] || q.type)}</span></div>
+                <button type="button" class="btn-translate-toggle${qOpen ? ' active' : ''}" data-action="exm-toggle-q" data-qid="${esc(q.id)}" aria-expanded="${qOpen}">🌐 ${qOpen ? 'Ẩn dịch' : 'Dịch đề'}</button>
+              </div>
               <p class="q-fr fr-text">${esc(q.prompt_fr)}${q.type === 'accent_fix' || q.type === 'short_writing' ? '' : ` <span class="speak-row">${speakBtns(gradeSpeech(q.prompt_fr))}</span>`}</p>
+              <div class="tr-box${qOpen ? ' open' : ''}" data-tr-q="${esc(q.id)}"><div class="tr-box-inner"><div class="tr-card-body">
+                ${sec.section_instruction_vi ? `<div class="tr-sec-note">📌 ${esc(sec.section_instruction_vi)}</div>` : ''}
+                <p class="tr-q-text">🇻🇳 ${esc(qTrText)}</p>
+              </div></div></div>
               <div id="qw-body" class="qw-body"></div>
             </article>
             <div class="exam-pager">
@@ -835,6 +899,48 @@
         </div></div>`;
       syncCur(); renderBody();
     }
+
+    actions['exm-toggle-q'] = b => {
+      const qid = b.getAttribute('data-qid');
+      const curOpen = !!(trState.all || trState.questions[qid]);
+      const nextOpen = !curOpen;
+      if (trState.all && !nextOpen) trState.all = false;
+      trState.questions[qid] = nextOpen;
+      const box = $(`[data-tr-q="${qid}"]`);
+      if (box) box.classList.toggle('open', nextOpen);
+      applyTrBtnState(b, nextOpen);
+      const allBtn = $('#exm-tr-all');
+      if (allBtn && !trState.all) {
+        allBtn.classList.remove('active');
+        allBtn.setAttribute('aria-pressed', 'false');
+        allBtn.textContent = '🌐 Dịch toàn bộ đề';
+      }
+    };
+    actions['exm-toggle-passage'] = b => {
+      const pk = b.getAttribute('data-pk');
+      const curOpen = !!(trState.all || trState.passages[pk]);
+      const nextOpen = !curOpen;
+      if (trState.all && !nextOpen) trState.all = false;
+      trState.passages[pk] = nextOpen;
+      const box = $(`[data-tr-passage="${pk}"]`);
+      if (box) box.classList.toggle('open', nextOpen);
+      applyTrBtnState(b, nextOpen);
+      const allBtn = $('#exm-tr-all');
+      if (allBtn && !trState.all) {
+        allBtn.classList.remove('active');
+        allBtn.setAttribute('aria-pressed', 'false');
+        allBtn.textContent = '🌐 Dịch toàn bộ đề';
+      }
+    };
+    actions['exm-toggle-all-tr'] = b => {
+      trState.all = !trState.all;
+      if (!trState.all) { trState.passages = {}; trState.questions = {}; }
+      b.classList.toggle('active', trState.all);
+      b.setAttribute('aria-pressed', trState.all ? 'true' : 'false');
+      b.textContent = trState.all ? '🌐 Ẩn dịch toàn bộ' : '🌐 Dịch toàn bộ đề';
+      $$('[data-tr-q], [data-tr-passage], [data-tr-sec-instr]').forEach(el => el.classList.toggle('open', trState.all));
+      $$('[data-action="exm-toggle-q"], [data-action="exm-toggle-passage"]').forEach(btn => applyTrBtnState(btn, trState.all));
+    };
 
     function submit(auto) {
       if (submitted) return;
@@ -893,7 +999,10 @@
         ${writingItem ? (() => {
           const wq = writingItem.q, wc = wordCount(writingItem.st.text), crit = (wq.writing_rubric && wq.writing_rubric.criteria) || [];
           return `<section class="card rubric-card">
-            <h2>✍️ Phần Viết ngắn (20 điểm) — Tự chấm theo Rubric</h2>
+            <div class="sec-title-row"><h2>✍️ Phần Viết ngắn (20 điểm) — Tự chấm theo Rubric</h2>
+              <button type="button" class="btn-translate-toggle" data-action="rev-toggle-q" data-qid="${esc(wq.id)}" aria-expanded="false">🌐 Dịch đề</button></div>
+            <p class="fr-text">${esc(wq.prompt_fr)}</p>
+            <div class="tr-box" data-rev-tr="${esc(wq.id)}"><div class="tr-box-inner"><div class="tr-card-body"><p class="tr-q-text">🇻🇳 ${esc(wq.question_vi || wq.prompt_vi)}</p></div></div></div>
             <p class="muted small">Bài viết của bạn (${wc} từ — yêu cầu ${wq.writing_rubric.word_count_min}–${wq.writing_rubric.word_count_max} từ):</p>
             <div class="card-soft fr-text">${writingItem.st.text ? esc(writingItem.st.text).replace(/\n/g, '<br>') : '<i class="muted">(Bạn chưa viết nội dung)</i>'}</div>
             <div class="rubric-grid">${crit.map((c, ci) => `<div class="rubric-row">
@@ -905,19 +1014,38 @@
           </section>`;
         })() : ''}
 
-        <section class="card"><h2>🔎 Đáp án &amp; Giải thích chi tiết</h2>
+        <section class="card">
+          <div class="sec-title-row"><h2>🔎 Đáp án &amp; Giải thích chi tiết</h2>
+            <button type="button" class="btn btn-ghost btn-sm btn-translate-all" id="rev-tr-all" data-action="rev-toggle-all" aria-pressed="false">🌐 Dịch toàn bộ đề</button></div>
           <ol class="review-list">${reviewed.filter(r => r.q.type !== 'short_writing').map((r, ri) => {
             const stCls = r.res.status === 'EXACT' ? 'ok' : (r.res.status === 'ACCENT_WARNING' ? 'warn' : 'bad');
             const stTxt = r.res.status === 'EXACT' ? '✔ Đúng' : (r.res.status === 'ACCENT_WARNING' ? '⚠ Thiếu dấu (0.5×)' : '✘ Sai');
             return `<li class="rev-item ${stCls}">
-              <div class="rev-head"><span class="chip chip-${stCls}">${stTxt}</span><span class="muted small">Câu ${ri + 1} · Leçon ${r.q.lesson != null ? r.q.lesson : r.q.lesson_ref} · ${r.earned.toFixed(1)}/${r.pts}đ</span></div>
-              <div class="rev-q"><span class="muted small">${esc(r.q.prompt_vi)}</span><br><span class="fr-text">${esc(r.q.prompt_fr)}</span></div>
+              <div class="rev-head"><span class="chip chip-${stCls}">${stTxt}</span><div class="rev-head-actions"><span class="muted small">Câu ${ri + 1} · Leçon ${r.q.lesson != null ? r.q.lesson : r.q.lesson_ref} · ${r.earned.toFixed(1)}/${r.pts}đ</span><button type="button" class="btn-translate-toggle" data-action="rev-toggle-q" data-qid="${esc(r.q.id)}" aria-expanded="false">🌐 Dịch đề</button></div></div>
+              <div class="rev-q"><span class="fr-text">${esc(r.q.prompt_fr)}</span></div>
+              <div class="tr-box" data-rev-tr="${esc(r.q.id)}"><div class="tr-box-inner"><div class="tr-card-body"><p class="tr-q-text">🇻🇳 ${esc(r.q.question_vi || r.q.prompt_vi)}</p></div></div></div>
               <div class="rev-ans">Bạn chọn: <b class="fr-text">${esc(r.res.user || '—')}</b>${r.res.status !== 'EXACT' ? ` · Đáp án đúng: <b class="fr-text c-ok">${esc(r.res.correct)}</b>` : ''}</div>
               ${r.res.hint ? `<div class="fb-hint">👉 ${esc(r.res.hint)}</div>` : ''}
               ${r.q.explanation_vi ? `<div class="muted small">💡 ${esc(r.q.explanation_vi)}</div>` : ''}
             </li>`;
           }).join('')}</ol>
         </section>`;
+
+      let revAll = false;
+      actions['rev-toggle-q'] = b => {
+        const qid = b.getAttribute('data-qid');
+        const box = $(`[data-rev-tr="${qid}"]`);
+        const open = box ? box.classList.toggle('open') : false;
+        applyTrBtnState(b, open);
+      };
+      actions['rev-toggle-all'] = b => {
+        revAll = !revAll;
+        b.classList.toggle('active', revAll);
+        b.setAttribute('aria-pressed', revAll ? 'true' : 'false');
+        b.textContent = revAll ? '🌐 Ẩn dịch toàn bộ' : '🌐 Dịch toàn bộ đề';
+        $$('[data-rev-tr]').forEach(el => el.classList.toggle('open', revAll));
+        $$('[data-action="rev-toggle-q"]').forEach(btn => applyTrBtnState(btn, revAll));
+      };
 
       drawScore();
       if (writingItem) {

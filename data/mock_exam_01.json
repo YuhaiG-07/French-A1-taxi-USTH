@@ -3,7 +3,15 @@
   "title": "Đề thi thử Tổng hợp Tiếng Pháp A1 — Đề số 01 (Leçon 0 – Leçon 6)",
   "duration_minutes": 45,
   "total_points": 100,
-  "lessons_covered": [0, 1, 2, 3, 4, 5, 6],
+  "lessons_covered": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
   "sections": [
     {
       "section_id": "comprehension_ecrits",
@@ -22,7 +30,8 @@
           "prompt_vi": "[Văn bản 1] Đúng hay Sai? Clara Moreau là người Pháp và sống ở Paris.",
           "answer": false,
           "explanation_vi": "Sai (Faux). Trong e-mail ghi: 'je suis belge. J'habite à Bruxelles, en Belgique.'",
-          "accepted_variants": []
+          "accepted_variants": [],
+          "question_vi": "[Văn bản 1] Đúng hay Sai? Clara Moreau là người Pháp và cô ấy sống ở Paris."
         },
         {
           "id": "M1_ce_02",
@@ -39,7 +48,8 @@
             "32 ans"
           ],
           "answer": "23 ans",
-          "explanation_vi": "Clara viết 'J'ai vingt-trois ans' (23 tuổi). Em/anh trai Lucas mới 18 tuổi (dix-huit ans)."
+          "explanation_vi": "Clara viết 'J'ai vingt-trois ans' (23 tuổi). Em/anh trai Lucas mới 18 tuổi (dix-huit ans).",
+          "question_vi": "[Văn bản 1] Clara bao nhiêu tuổi?"
         },
         {
           "id": "M1_ce_03",
@@ -56,7 +66,8 @@
             "dentiste"
           ],
           "answer": "secrétaire",
-          "explanation_vi": "Trong bài ghi: 'Mon père est photographe et ma mère est secrétaire.'"
+          "explanation_vi": "Trong bài ghi: 'Mon père est photographe et ma mère est secrétaire.'",
+          "question_vi": "[Văn bản 1] Nghề nghiệp của mẹ Clara là gì?"
         },
         {
           "id": "M1_ce_04",
@@ -67,7 +78,8 @@
           "prompt_fr": "[Texte 1] Vrai ou Faux ? Clara aime le volley-ball et le cinéma, mais elle n'aime pas le football.",
           "prompt_vi": "[Văn bản 1] Đúng hay Sai? Clara thích bóng chuyền và điện ảnh, nhưng không thích bóng đá.",
           "answer": true,
-          "explanation_vi": "Đúng (Vrai). Khớp chính xác câu: 'J'aime beaucoup la lecture, le cinéma et le volley-ball. Je n'aime pas le football.'"
+          "explanation_vi": "Đúng (Vrai). Khớp chính xác câu: 'J'aime beaucoup la lecture, le cinéma et le volley-ball. Je n'aime pas le football.'",
+          "question_vi": "[Văn bản 1] Đúng hay Sai? Clara thích bóng chuyền và điện ảnh, nhưng cô ấy không thích bóng đá."
         },
         {
           "id": "M1_ce_05",
@@ -82,7 +94,8 @@
             "Lucas",
             "lucas"
           ],
-          "explanation_vi": "Trong e-mail ghi: 'J'ai un frère, Lucas, il a dix-huit ans.'"
+          "explanation_vi": "Trong e-mail ghi: 'J'ai un frère, Lucas, il a dix-huit ans.'",
+          "question_vi": "[Văn bản 1] Điền vào phiếu thông tin của Clara: Tên anh/em trai của cô ấy là: ___"
         },
         {
           "id": "M1_ce_06",
@@ -99,7 +112,8 @@
             "À gauche de la chaise"
           ],
           "answer": "Au-dessus du lit",
-          "explanation_vi": "Trong đoạn 2 ghi: 'Il y a deux affiches de cinéma au-dessus du lit.'"
+          "explanation_vi": "Trong đoạn 2 ghi: 'Il y a deux affiches de cinéma au-dessus du lit.'",
+          "question_vi": "[Văn bản 2] Hai tấm áp phích phim ở đâu?"
         },
         {
           "id": "M1_ce_07",
@@ -110,7 +124,8 @@
           "prompt_fr": "[Texte 2] Vrai ou Faux ? L'ordinateur et le téléphone sont sur la table.",
           "prompt_vi": "[Văn bản 2] Đúng hay Sai? Máy tính và điện thoại ở trên bàn.",
           "answer": true,
-          "explanation_vi": "Đúng (Vrai). Bài đọc viết: 'Sur la table, il y a un ordinateur, un vase avec des fleurs jaunes et mon téléphone.'"
+          "explanation_vi": "Đúng (Vrai). Bài đọc viết: 'Sur la table, il y a un ordinateur, un vase avec des fleurs jaunes et mon téléphone.'",
+          "question_vi": "[Văn bản 2] Đúng hay Sai? Máy vi tính và điện thoại ở trên bàn."
         },
         {
           "id": "M1_ce_08",
@@ -121,7 +136,8 @@
           "prompt_fr": "[Texte 2] Vrai ou Faux ? Paul porte des lunettes.",
           "prompt_vi": "[Văn bản 2] Đúng hay Sai? Paul có đeo kính.",
           "answer": false,
-          "explanation_vi": "Sai (Faux). Bài đọc viết rõ: 'Il ne porte pas de lunettes.'"
+          "explanation_vi": "Sai (Faux). Bài đọc viết rõ: 'Il ne porte pas de lunettes.'",
+          "question_vi": "[Văn bản 2] Đúng hay Sai? Paul có đeo kính."
         },
         {
           "id": "M1_ce_09",
@@ -138,7 +154,8 @@
             "jaunes"
           ],
           "answer": "noires",
-          "explanation_vi": "Cuối bài 2 ghi: 'Il a un tee-shirt blanc, un jean bleu et des baskets noires.'"
+          "explanation_vi": "Cuối bài 2 ghi: 'Il a un tee-shirt blanc, un jean bleu et des baskets noires.'",
+          "question_vi": "[Văn bản 2] Đôi giày thể thao của Paul có màu gì?"
         },
         {
           "id": "M1_ce_10",
@@ -152,9 +169,12 @@
           "accepted_variants": [
             "grand"
           ],
-          "explanation_vi": "Trong bài đọc ghi: 'Voici la photo de mon ami Paul : il est grand et brun.'"
+          "explanation_vi": "Trong bài đọc ghi: 'Voici la photo de mon ami Paul : il est grand et brun.'",
+          "question_vi": "[Văn bản 2] Hoàn thành mô tả ngoại hình của Paul: Cậu ấy ___ và tóc nâu."
         }
-      ]
+      ],
+      "section_instruction_vi": "Đọc kỹ 2 văn bản dưới đây (E-mail kết bạn và Đoạn mô tả phòng + chân dung) rồi trả lời 10 câu hỏi đọc hiểu (Đúng/Sai, Trắc nghiệm, Điền từ).",
+      "reading_passage_vi": "=== VĂN BẢN 1 (correspond@nce.com) ===\nXin chào!\nMình tên là Clara Moreau. Mình 23 tuổi và là người Bỉ. Mình sống ở Bruxelles, nước Bỉ. Mình là sinh viên ngành văn học và cũng làm nhân viên phục vụ ở một quán cà phê. Bố mình là nhiếp ảnh gia và mẹ mình là thư ký. Mình có một người anh/em trai tên là Lucas, cậu ấy 18 tuổi. Mình nói được tiếng Pháp và tiếng Anh. Mình rất thích đọc sách, điện ảnh và bóng chuyền. Mình không thích bóng đá. Mình đang tìm một người bạn qua thư (nam hoặc nữ) ở Montréal hoặc Paris. Hẹn gặp lại sớm!\n\n=== VĂN BẢN 2 (Phòng của tôi và bạn Paul) ===\nTrong phòng của tôi, có một chiếc giường kê sát tường. Bên cạnh giường, có một cái bàn và một cái ghế tựa. Trên bàn, có một máy vi tính, một lọ hoa màu vàng và điện thoại của tôi. Có hai tấm áp phích phim ở phía trên giường. Đây là ảnh của bạn tôi, Paul: cậu ấy cao và tóc nâu. Cậu ấy không đeo kính. Cậu ấy mặc áo phông trắng, quần bò xanh dương và đi giày thể thao màu đen."
     },
     {
       "section_id": "grammaire_conjugaison",
@@ -177,7 +197,8 @@
             "sommes"
           ],
           "answer": "êtes",
-          "explanation_vi": "Ngôi 'vous' đi với động từ 'être' chia là 'êtes'."
+          "explanation_vi": "Ngôi 'vous' đi với động từ 'être' chia là 'êtes'.",
+          "question_vi": "Xin chào bà. Bà ___ giám đốc của học viện phải không ạ? (Chia động từ 'être')"
         },
         {
           "id": "M1_gc_02",
@@ -194,7 +215,8 @@
             "as"
           ],
           "answer": "a",
-          "explanation_vi": "Nói tuổi luôn dùng động từ 'avoir': Mon frère (= il) → a."
+          "explanation_vi": "Nói tuổi luôn dùng động từ 'avoir': Mon frère (= il) → a.",
+          "question_vi": "Anh/em trai tôi ___ 21 tuổi. (Chọn động từ đúng để nói tuổi)"
         },
         {
           "id": "M1_gc_03",
@@ -208,7 +230,8 @@
           "accepted_variants": [
             "appelez"
           ],
-          "explanation_vi": "Với ngôi 'vous', 's'appeler' chỉ dùng một chữ 'l': vous vous appelez."
+          "explanation_vi": "Với ngôi 'vous', 's'appeler' chỉ dùng một chữ 'l': vous vous appelez.",
+          "question_vi": "Ông/bà ___ là gì ạ, thưa ông? (Chia động từ 's'appeler' với ngôi 'vous')"
         },
         {
           "id": "M1_gc_04",
@@ -225,7 +248,8 @@
             "vas / va"
           ],
           "answer": "vas / vais",
-          "explanation_vi": "Ngôi 'tu' → vas ; ngôi 'je' → vais."
+          "explanation_vi": "Ngôi 'tu' → vas ; ngôi 'je' → vais.",
+          "question_vi": "Chào Marc! Cậu có ___ không? — Tớ ___ rất ổn, cảm ơn. (Chia động từ 'aller')"
         },
         {
           "id": "M1_gc_05",
@@ -242,7 +266,8 @@
             "en / au"
           ],
           "answer": "au / en",
-          "explanation_vi": "'le Mexique' là quốc gia giống đực → au Mexique ; 'l'Italie' bắt đầu bằng nguyên âm → en Italie."
+          "explanation_vi": "'le Mexique' là quốc gia giống đực → au Mexique ; 'l'Italie' bắt đầu bằng nguyên âm → en Italie.",
+          "question_vi": "Carlos sống ở thành phố Mexico, ___ nước Mexico, và Sofia sống ở Rome, ___ nước Ý. (Chọn giới từ quốc gia)"
         },
         {
           "id": "M1_gc_06",
@@ -259,7 +284,8 @@
             "la / l'"
           ],
           "answer": "l' / l'",
-          "explanation_vi": "Cả 'étudiante' và 'ordinateur' đều bắt đầu bằng nguyên âm nên dùng 'l''."
+          "explanation_vi": "Cả 'étudiante' và 'ordinateur' đều bắt đầu bằng nguyên âm nên dùng 'l''.",
+          "question_vi": "Đây là ___ nữ sinh viên người Ba Lan và ___ máy vi tính của Paul. (Chọn mạo từ xác định)"
         },
         {
           "id": "M1_gc_07",
@@ -276,7 +302,8 @@
             "ma / son"
           ],
           "answer": "mon / son",
-          "explanation_vi": "Cả 'amie' và 'adresse' đều là giống cái bắt đầu bằng nguyên âm 'a', nên bắt buộc dùng 'mon' và 'son'."
+          "explanation_vi": "Cả 'amie' và 'adresse' đều là giống cái bắt đầu bằng nguyên âm 'a', nên bắt buộc dùng 'mon' và 'son'.",
+          "question_vi": "Đây là Claire, cô ấy là ___ bạn của tôi và tôi có ___ địa chỉ của cô ấy. (Chọn tính từ sở hữu, chú ý nguyên âm)"
         },
         {
           "id": "M1_gc_08",
@@ -293,7 +320,8 @@
             "vos"
           ],
           "answer": "leurs",
-          "explanation_vi": "Nhiều chủ sở hữu (elles) + vật sở hữu số nhiều (livres) → dùng 'leurs'."
+          "explanation_vi": "Nhiều chủ sở hữu (elles) + vật sở hữu số nhiều (livres) → dùng 'leurs'.",
+          "question_vi": "Những quyển sách này thuộc về Marie và Lucie. Đó là những quyển sách ___. (Chọn tính từ sở hữu ngôi 'elles')"
         },
         {
           "id": "M1_gc_09",
@@ -310,7 +338,8 @@
             "Qui / Qu'est-ce que"
           ],
           "answer": "Quel / Quelle",
-          "explanation_vi": "'numéro' là giống đực → Quel ; 'adresse' là giống cái → Quelle."
+          "explanation_vi": "'numéro' là giống đực → Quel ; 'adresse' là giống cái → Quelle.",
+          "question_vi": "Số điện thoại của bạn ___ và địa chỉ của bạn ___? (Chọn cặp từ hỏi 'Quel / Quelle' đúng giống)"
         },
         {
           "id": "M1_gc_10",
@@ -327,7 +356,8 @@
             "moi / toi"
           ],
           "answer": "lui / elle",
-          "explanation_vi": "Đại từ nhấn mạnh cho ngôi il là 'lui', cho ngôi elle là 'elle'."
+          "explanation_vi": "Đại từ nhấn mạnh cho ngôi il là 'lui', cho ngôi elle là 'elle'.",
+          "question_vi": "Người đàn ông tóc nâu, ___, mặc áo măng tô đen. Còn áo vest đỏ có phải của Claire không? — Vâng, nó của ___. (Đại từ nhấn mạnh)"
         },
         {
           "id": "M1_gc_11",
@@ -341,7 +371,8 @@
           "accepted_variants": [
             "Ils n'ont pas de lunettes blanches"
           ],
-          "explanation_vi": "Kẹp 'n'... pas' quanh 'ont', và bắt buộc đổi 'des' thành 'de' sau phủ định động từ 'avoir'."
+          "explanation_vi": "Kẹp 'n'... pas' quanh 'ont', và bắt buộc đổi 'des' thành 'de' sau phủ định động từ 'avoir'.",
+          "question_vi": "Chuyển sang thể phủ định: « Họ có đeo cặp kính màu trắng. » (Chú ý đổi mạo từ sau ne... pas)"
         },
         {
           "id": "M1_gc_12",
@@ -355,7 +386,8 @@
           "accepted_variants": [
             "Il y a des chapeaux verts sur les chaises"
           ],
-          "explanation_vi": "un chapeau vert → des chapeaux verts (-eau thêm x) ; la chaise → les chaises."
+          "explanation_vi": "un chapeau vert → des chapeaux verts (-eau thêm x) ; la chaise → les chaises.",
+          "question_vi": "Chuyển câu sau sang số nhiều: « Có một chiếc mũ xanh lá trên ghế tựa. »"
         },
         {
           "id": "M1_gc_13",
@@ -369,7 +401,8 @@
           "accepted_variants": [
             "C'est la directrice autrichienne"
           ],
-          "explanation_vi": "le → la ; directeur → directrice ; autrichien → autrichienne."
+          "explanation_vi": "le → la ; directeur → directrice ; autrichien → autrichienne.",
+          "question_vi": "Chuyển câu sau sang giống cái: « Đây là ông giám đốc người Áo. »"
         },
         {
           "id": "M1_gc_14",
@@ -384,7 +417,8 @@
             "blanche, vertes",
             "blanche , vertes"
           ],
-          "explanation_vi": "une chemise (cái ít) → blanche ; des chaussures (cái nhiều) → vertes."
+          "explanation_vi": "une chemise (cái ít) → blanche ; des chaussures (cái nhiều) → vertes.",
+          "question_vi": "Hợp giống và số tính từ trong ngoặc: « Cô ấy mặc một chiếc áo sơ mi ___ (trắng) và đi giày da ___ (xanh lá). »"
         },
         {
           "id": "M1_gc_15",
@@ -399,9 +433,11 @@
             "Qu'est-ce que c'est ?",
             "Qu'est-ce que c'est"
           ],
-          "explanation_vi": "Để hỏi nhận diện đồ vật (số ít hay số nhiều), dùng câu chuẩn: 'Qu'est-ce que c'est ?'."
+          "explanation_vi": "Để hỏi nhận diện đồ vật (số ít hay số nhiều), dùng câu chuẩn: 'Qu'est-ce que c'est ?'.",
+          "question_vi": "« ___ ? — Đây là những bức ảnh về Montréal. » (Điền câu hỏi tiếng Pháp có nghĩa 'Đây là cái gì?')"
         }
-      ]
+      ],
+      "section_instruction_vi": "Hoàn thành 15 câu về ngữ pháp và chia động từ (être, avoir, aller, s'appeler, mạo từ, sở hữu, phủ định ne... pas de, đại từ nhấn mạnh, hợp giống/số)."
     },
     {
       "section_id": "vocabulaire_communication",
@@ -422,7 +458,8 @@
             "cinquante et un, soixante-huit",
             "cinquante et un , soixante-huit"
           ],
-          "explanation_vi": "51 dùng 'et' tách rời (cinquante et un); 68 dùng gạch nối (soixante-huit)."
+          "explanation_vi": "51 dùng 'et' tách rời (cinquante et un); 68 dùng gạch nối (soixante-huit).",
+          "question_vi": "Viết bằng chữ tiếng Pháp hai số: 51 và 68 (ngăn cách bằng dấu phẩy)."
         },
         {
           "id": "M1_vc_02",
@@ -439,7 +476,8 @@
             "01 42 21 17 59"
           ],
           "answer": "01 42 31 17 69",
-          "explanation_vi": "zéro un (01) - quarante-deux (42) - trente et un (31) - dix-sept (17) - soixante-neuf (69)."
+          "explanation_vi": "zéro un (01) - quarante-deux (42) - trente et un (31) - dix-sept (17) - soixante-neuf (69).",
+          "question_vi": "Dãy số nào tương ứng với cách đọc tiếng Pháp: « zéro un, quarante-deux, trente et un, dix-sept, soixante-neuf »?"
         },
         {
           "id": "M1_vc_03",
@@ -456,7 +494,8 @@
             "devant / dans"
           ],
           "answer": "sous / contre",
-          "explanation_vi": "'sous la table' = dưới bàn; 'contre le mur' = kê sát tường."
+          "explanation_vi": "'sous la table' = dưới bàn; 'contre le mur' = kê sát tường.",
+          "question_vi": "Con mèo ngủ ___ cái bàn và cái kệ thì kê ___ bức tường. (Chọn cặp giới từ đúng)"
         },
         {
           "id": "M1_vc_04",
@@ -473,7 +512,8 @@
             "un pantalon"
           ],
           "answer": "un manteau",
-          "explanation_vi": "'un manteau' = áo măng tô (áo khoác dài); 'un blouson' = áo khoác ngắn; 'une chemise' = áo sơ mi."
+          "explanation_vi": "'un manteau' = áo măng tô (áo khoác dài); 'un blouson' = áo khoác ngắn; 'une chemise' = áo sơ mi.",
+          "question_vi": "Để nói « áo khoác dài / áo măng tô » bằng tiếng Pháp, ta dùng từ nào?"
         },
         {
           "id": "M1_vc_05",
@@ -490,7 +530,8 @@
             "Salut ! Quel est ton nom ?"
           ],
           "answer": "Bonjour monsieur. Comment allez-vous ?",
-          "explanation_vi": "Phải dùng 'Bonjour monsieur' đi kèm ngôi 'vous' (Comment allez-vous ?), không trộn 'tu' hoặc 'Salut'."
+          "explanation_vi": "Phải dùng 'Bonjour monsieur' đi kèm ngôi 'vous' (Comment allez-vous ?), không trộn 'tu' hoặc 'Salut'.",
+          "question_vi": "Bạn đang nói chuyện với một giám đốc học viện. Câu chào hỏi nào đúng và lịch sự?"
         },
         {
           "id": "M1_vc_06",
@@ -507,7 +548,8 @@
             "De quelle couleur ?"
           ],
           "answer": "Vous pouvez épeler, s'il vous plaît ?",
-          "explanation_vi": "Câu mẫu lớp học Leçon 0: 'Vous pouvez épeler, s'il vous plaît ?' (Thầy/cô có thể đánh vần giúp được không ạ?)."
+          "explanation_vi": "Câu mẫu lớp học Leçon 0: 'Vous pouvez épeler, s'il vous plaît ?' (Thầy/cô có thể đánh vần giúp được không ạ?).",
+          "question_vi": "Bạn không hiểu một từ. Bạn nhờ giáo viên đánh vần từ đó bằng câu nào?"
         },
         {
           "id": "M1_vc_07",
@@ -535,7 +577,8 @@
               "right": "espagnole"
             }
           ],
-          "explanation_vi": "Nhớ không viết hoa tính từ quốc tịch: belge, allemande, japonaise, espagnole."
+          "explanation_vi": "Nhớ không viết hoa tính từ quốc tịch: belge, allemande, japonaise, espagnole.",
+          "question_vi": "Nối mỗi quốc gia ở cột trái với tính từ quốc tịch (dạng giống cái) tương ứng ở cột phải."
         },
         {
           "id": "M1_vc_08",
@@ -551,7 +594,8 @@
             "Merci beaucoup, madame. Bonne journée !",
             "Bonne journée, monsieur. Au revoir !"
           ],
-          "explanation_vi": "Trình tự giao tiếp lịch sự: Chào và hỏi tìm người → Chỉ vị trí → Cảm ơn và chúc ngày tốt lành → Đáp lại và tạm biệt."
+          "explanation_vi": "Trình tự giao tiếp lịch sự: Chào và hỏi tìm người → Chỉ vị trí → Cảm ơn và chúc ngày tốt lành → Đáp lại và tạm biệt.",
+          "question_vi": "Sắp xếp các lượt lời của đoạn hội thoại tại học viện theo đúng trình tự hợp lý."
         },
         {
           "id": "M1_vc_09",
@@ -565,7 +609,8 @@
           "accepted_variants": [
             "Mon père est à l'hôtel avec ma mère et ma sœur"
           ],
-          "explanation_vi": "Các từ cần dấu: père (è), à (à), hôtel (ô), mère (è)."
+          "explanation_vi": "Các từ cần dấu: père (è), à (à), hôtel (ô), mère (è).",
+          "question_vi": "Thêm đầy đủ dấu phụ tiếng Pháp và viết hoa đầu câu cho câu sau: « bố tôi đang ở khách sạn cùng mẹ tôi và em gái tôi. »"
         },
         {
           "id": "M1_vc_10",
@@ -576,9 +621,11 @@
           "prompt_fr": "Vrai ou Faux ? Dans « Vous avez des étagères », on prononce le son [z] entre « vous » et « avez », et entre « des » et « étagères ».",
           "prompt_vi": "Đúng hay Sai? Trong câu « Vous avez des étagères », ta đọc nối âm [z] ở cả 'vous_avez' và 'des_étagères'.",
           "answer": true,
-          "explanation_vi": "Đúng (Vrai). Đây là quy tắc nối âm [z] bắt buộc ở Leçon 6: [vu.z‿a.ve de.z‿e.ta.ʒɛʁ]."
+          "explanation_vi": "Đúng (Vrai). Đây là quy tắc nối âm [z] bắt buộc ở Leçon 6: [vu.z‿a.ve de.z‿e.ta.ʒɛʁ].",
+          "question_vi": "Đúng hay Sai? Trong câu « Vous avez des étagères », ta phát âm nối âm [z] giữa « vous » và « avez », và giữa « des » và « étagères »."
         }
-      ]
+      ],
+      "section_instruction_vi": "Hoàn thành 10 câu về số đếm 1–69, số điện thoại kiểu Pháp, từ vựng, chính tả dấu, phát âm nối âm và tình huống giao tiếp (tu/vous)."
     },
     {
       "section_id": "production_ecrite",
@@ -620,9 +667,11 @@
                 "description_vi": "Có lời chào mở đầu (Bonjour / Salut), lời kết e-mail (À bientôt), giữ nhất quán xưng hô và độ dài 40–60 từ."
               }
             ]
-          }
+          },
+          "question_vi": "Hãy viết một e-mail (40–60 từ) trên trang correspond@nce.com để tìm bạn trao đổi qua thư. Tự giới thiệu bản thân (tên, tuổi, quốc tịch, thành phố/quốc gia, nghề nghiệp, sở thích) và mô tả ngắn 1 người bạn (ngoại hình và trang phục)."
         }
-      ]
+      ],
+      "section_instruction_vi": "Viết một e-mail ngắn (40–60 từ) bằng tiếng Pháp đúng yêu cầu đề bài, sau đó tự đối chiếu chấm điểm theo Rubric 20 điểm."
     }
   ]
 }

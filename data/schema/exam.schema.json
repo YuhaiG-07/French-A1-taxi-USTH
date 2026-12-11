@@ -74,7 +74,13 @@
             "type": "number",
             "minimum": 1
           },
+          "section_instruction_vi": {
+            "type": "string"
+          },
           "reading_passage_fr": {
+            "type": "string"
+          },
+          "reading_passage_vi": {
             "type": "string"
           },
           "questions": {
@@ -123,6 +129,9 @@
                   "type": "string"
                 },
                 "prompt_vi": {
+                  "type": "string"
+                },
+                "question_vi": {
                   "type": "string"
                 },
                 "options": {

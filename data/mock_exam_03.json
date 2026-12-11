@@ -3,7 +3,15 @@
   "title": "Đề thi thử Tổng hợp Tiếng Pháp A1 — Đề số 03 (Trọng tâm Căn phòng, Giới từ vị trí, Ngoại hình, Trang phục & Phủ định)",
   "duration_minutes": 45,
   "total_points": 100,
-  "lessons_covered": [0, 1, 2, 3, 4, 5, 6],
+  "lessons_covered": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
   "sections": [
     {
       "section_id": "comprehension_ecrits",
@@ -27,7 +35,8 @@
             "À droite de l'étagère"
           ],
           "answer": "Entre le lit et la fenêtre",
-          "explanation_vi": "Trong bài đọc ghi: 'Entre le lit et la fenêtre, il y a une petite table.'"
+          "explanation_vi": "Trong bài đọc ghi: 'Entre le lit et la fenêtre, il y a une petite table.'",
+          "question_vi": "[Văn bản 1] Chiếc bàn nhỏ ở vị trí nào trong phòng của Sophie?"
         },
         {
           "id": "M3_ce_02",
@@ -38,7 +47,8 @@
           "prompt_fr": "[Texte 1] Vrai ou Faux ? Le chat noir dort sur le lit.",
           "prompt_vi": "[Văn bản 1] Đúng hay Sai? Con mèo đen đang ngủ ở trên giường.",
           "answer": false,
-          "explanation_vi": "Sai (Faux). Bài đọc viết: 'Mon chat noir dort sous la table' (dưới gầm bàn)."
+          "explanation_vi": "Sai (Faux). Bài đọc viết: 'Mon chat noir dort sous la table' (dưới gầm bàn).",
+          "question_vi": "[Văn bản 1] Đúng hay Sai? Con mèo đen đang ngủ ở trên giường."
         },
         {
           "id": "M3_ce_03",
@@ -55,7 +65,8 @@
             "Un vase"
           ],
           "answer": "Un miroir",
-          "explanation_vi": "Cuối đoạn 1 ghi: 'Au-dessus du lit, il y a un miroir.'"
+          "explanation_vi": "Cuối đoạn 1 ghi: 'Au-dessus du lit, il y a un miroir.'",
+          "question_vi": "[Văn bản 1] Có vật gì ở phía trên cái giường?"
         },
         {
           "id": "M3_ce_04",
@@ -66,7 +77,8 @@
           "prompt_fr": "[Texte 1] Vrai ou Faux ? Sophie a deux chapeaux blancs sur l'étagère.",
           "prompt_vi": "[Văn bản 1] Đúng hay Sai? Sophie có hai chiếc mũ màu trắng ở trên kệ.",
           "answer": true,
-          "explanation_vi": "Đúng (Vrai). Trong bài viết: 'sur l'étagère, il y a mes livres et deux chapeaux blancs.'"
+          "explanation_vi": "Đúng (Vrai). Trong bài viết: 'sur l'étagère, il y a mes livres et deux chapeaux blancs.'",
+          "question_vi": "[Văn bản 1] Đúng hay Sai? Sophie có hai chiếc mũ màu trắng ở trên kệ."
         },
         {
           "id": "M3_ce_05",
@@ -80,7 +92,8 @@
           "accepted_variants": [
             "rouges"
           ],
-          "explanation_vi": "Trong bài ghi 'des fleurs rouges' (giống cái số nhiều → thêm -s: rouges)."
+          "explanation_vi": "Trong bài ghi 'des fleurs rouges' (giống cái số nhiều → thêm -s: rouges).",
+          "question_vi": "[Văn bản 1] Những bông hoa trong lọ màu gì? — Chúng có màu ___. (Điền tính từ màu sắc hợp giống/số)"
         },
         {
           "id": "M3_ce_06",
@@ -91,7 +104,8 @@
           "prompt_fr": "[Texte 2] Vrai ou Faux ? Marc porte des lunettes, mais Julie ne porte pas de lunettes.",
           "prompt_vi": "[Văn bản 2] Đúng hay Sai? Marc đeo kính, còn Julie không đeo kính.",
           "answer": true,
-          "explanation_vi": "Đúng (Vrai). Marc: 'Il porte des lunettes.' ; Julie: 'Elle ne porte pas de lunettes.'"
+          "explanation_vi": "Đúng (Vrai). Marc: 'Il porte des lunettes.' ; Julie: 'Elle ne porte pas de lunettes.'",
+          "question_vi": "[Văn bản 2] Đúng hay Sai? Marc có đeo kính, còn Julie không đeo kính."
         },
         {
           "id": "M3_ce_07",
@@ -108,7 +122,8 @@
             "grande et brune"
           ],
           "answer": "petite et brune",
-          "explanation_vi": "Trong bài đọc ghi: 'Julie, elle, est petite et brune.'"
+          "explanation_vi": "Trong bài đọc ghi: 'Julie, elle, est petite et brune.'",
+          "question_vi": "[Văn bản 2] Ngoại hình của Julie như thế nào?"
         },
         {
           "id": "M3_ce_08",
@@ -125,7 +140,8 @@
             "Marc et Julie"
           ],
           "answer": "Julie",
-          "explanation_vi": "Marc 'n'a pas de sac', còn Julie 'a un sac jaune'."
+          "explanation_vi": "Marc 'n'a pas de sac', còn Julie 'a un sac jaune'.",
+          "question_vi": "[Văn bản 2] Ai có một chiếc túi màu vàng?"
         },
         {
           "id": "M3_ce_09",
@@ -136,7 +152,8 @@
           "prompt_fr": "[Texte 2] Vrai ou Faux ? Marc porte un blouson noir et des baskets blanches.",
           "prompt_vi": "[Văn bản 2] Đúng hay Sai? Marc mặc áo blouson đen và đi giày thể thao trắng.",
           "answer": false,
-          "explanation_vi": "Sai (Faux). Marc mặc áo blouson xanh dương ('blouson bleu') và đi giày da đen ('chaussures noires')."
+          "explanation_vi": "Sai (Faux). Marc mặc áo blouson xanh dương ('blouson bleu') và đi giày da đen ('chaussures noires').",
+          "question_vi": "[Văn bản 2] Đúng hay Sai? Marc mặc áo khoác ngắn đen và đi giày thể thao trắng."
         },
         {
           "id": "M3_ce_10",
@@ -150,9 +167,12 @@
           "accepted_variants": [
             "verte"
           ],
-          "explanation_vi": "Trong đoạn 2 ghi: 'Elle porte une robe verte, une veste blanche et des baskets blanches.'"
+          "explanation_vi": "Trong đoạn 2 ghi: 'Elle porte une robe verte, une veste blanche et des baskets blanches.'",
+          "question_vi": "[Văn bản 2] Julie mặc một chiếc váy màu ___ và một chiếc áo vest trắng."
         }
-      ]
+      ],
+      "section_instruction_vi": "Đọc kỹ 2 văn bản dưới đây (Căn phòng của Sophie và Hai chân dung Portrait-robot) rồi trả lời 10 câu hỏi đọc hiểu.",
+      "reading_passage_vi": "=== VĂN BẢN 1 : Căn phòng của Sophie ở Montréal ===\nXin chào! Mình tên là Sophie và mình sống ở Montréal, nước Canada. Trong phòng của mình, có một chiếc giường lớn kê sát tường. Bên trái giường, có một cửa sổ. Giữa giường và cửa sổ, có một cái bàn nhỏ. Trên bàn, có máy vi tính của mình và một lọ hoa màu đỏ. Con mèo đen của mình ngủ dưới gầm bàn. Bên phải giường, có một cái kệ: trên kệ có sách của mình và hai chiếc mũ màu trắng. Phía trên giường, có một cái gương.\n\n=== VĂN BẢN 2 : Hai chân dung (Portraits-robots) ===\nĐây là hai người bạn của mình, Marc và Julie. Marc cao và tóc vàng hoe. Cậu ấy đeo kính. Cậu ấy mặc áo khoác ngắn màu xanh dương, áo phông trắng, quần dài đen và đi giày da đen. Cậu ấy không có túi xách. Còn Julie thì thấp và tóc nâu. Cô ấy không đeo kính. Cô ấy mặc váy liền màu xanh lá, áo vest trắng và đi giày thể thao màu trắng. Cô ấy có một chiếc túi màu vàng."
     },
     {
       "section_id": "grammaire_conjugaison",
@@ -175,7 +195,8 @@
             "l'"
           ],
           "answer": "d'",
-          "explanation_vi": "Sau phủ định 'ne... pas', 'un' đổi thành 'de', và trước nguyên âm 'o' (ordinateur) rút gọn thành 'd''."
+          "explanation_vi": "Sau phủ định 'ne... pas', 'un' đổi thành 'de', và trước nguyên âm 'o' (ordinateur) rút gọn thành 'd''.",
+          "question_vi": "Anh/em trai tôi không có ___ máy vi tính trong phòng của cậu ấy. (Chọn từ đúng sau phủ định n'a pas trước nguyên âm)"
         },
         {
           "id": "M3_gc_02",
@@ -192,7 +213,8 @@
             "de / de"
           ],
           "answer": "des / des",
-          "explanation_vi": "Với động từ 'être' ở thể phủ định ('Ce ne sont pas'), mạo từ 'des' KHÔNG đổi thành 'de'."
+          "explanation_vi": "Với động từ 'être' ở thể phủ định ('Ce ne sont pas'), mạo từ 'des' KHÔNG đổi thành 'de'.",
+          "question_vi": "Đây không phải là ___ áo măng tô, đây là ___ áo vest. (Chọn cặp mạo từ đúng với động từ 'être' ở phủ định)"
         },
         {
           "id": "M3_gc_03",
@@ -209,7 +231,8 @@
             "de / de la"
           ],
           "answer": "du / de la",
-          "explanation_vi": "de + le fauteuil → du fauteuil ; de + la fenêtre → de la fenêtre."
+          "explanation_vi": "de + le fauteuil → du fauteuil ; de + la fenêtre → de la fenêtre.",
+          "question_vi": "Cái ghế tựa ở bên phải ___ ghế bành và bên trái ___ cửa sổ. (Chú ý rút gọn de + le / de + la)"
         },
         {
           "id": "M3_gc_04",
@@ -226,7 +249,8 @@
             "blanches / noires"
           ],
           "answer": "blanches / noirs",
-          "explanation_vi": "'des chemises' (cái nhiều) → blanches ; 'des pantalons' (đực nhiều) → noirs."
+          "explanation_vi": "'des chemises' (cái nhiều) → blanches ; 'des pantalons' (đực nhiều) → noirs.",
+          "question_vi": "Các cô ấy mặc những chiếc áo sơ mi ___ và những chiếc quần dài ___. (Chọn tính từ màu sắc hợp giống/số)"
         },
         {
           "id": "M3_gc_05",
@@ -243,7 +267,8 @@
             "leurs / leurs"
           ],
           "answer": "vos / vos",
-          "explanation_vi": "Khi vật sở hữu ở số nhiều (lunettes, clés), chủ sở hữu 'vous' dùng 'vos' (không dùng 'votre')."
+          "explanation_vi": "Khi vật sở hữu ở số nhiều (lunettes, clés), chủ sở hữu 'vous' dùng 'vos' (không dùng 'votre').",
+          "question_vi": "Ông/bà có mang ___ cặp kính và ___ chùm chìa khóa của mình không? (Tính từ sở hữu số nhiều của 'vous')"
         },
         {
           "id": "M3_gc_06",
@@ -260,7 +285,8 @@
             "avez / sont"
           ],
           "answer": "avons / sont",
-          "explanation_vi": "Nous avons (chúng tôi có) ; Ils sont (họ ở)."
+          "explanation_vi": "Nous avons (chúng tôi có) ; Ils sont (họ ở).",
+          "question_vi": "Chúng tôi ___ những tấm áp phích trên tường và họ ___ ở trong phòng khách. (Chia động từ avoir / être)"
         },
         {
           "id": "M3_gc_07",
@@ -277,7 +303,8 @@
             "moi / elle"
           ],
           "answer": "moi / lui",
-          "explanation_vi": "Người trả lời phủ nhận của mình → 'à moi'; của Paul (nam) → 'à lui'."
+          "explanation_vi": "Người trả lời phủ nhận của mình → 'à moi'; của Paul (nam) → 'à lui'.",
+          "question_vi": "Chiếc áo len màu vàng này của ai? Của cậu à? — Không, không phải của ___, nó là của ___ (Paul). (Đại từ nhấn mạnh)"
         },
         {
           "id": "M3_gc_08",
@@ -294,7 +321,8 @@
             "un chapeaux et un bureaux"
           ],
           "answer": "des chapeaux et des bureaux",
-          "explanation_vi": "Danh từ tận cùng bằng '-eau' khi sang số nhiều thêm '-x': chapeaux, bureaux."
+          "explanation_vi": "Danh từ tận cùng bằng '-eau' khi sang số nhiều thêm '-x': chapeaux, bureaux.",
+          "question_vi": "Đây là những cái gì vậy? — Đó là ___. (Chọn danh từ số nhiều viết đúng chính tả đuôi -eau)"
         },
         {
           "id": "M3_gc_09",
@@ -311,7 +339,8 @@
             "mes / mon"
           ],
           "answer": "mon / mon",
-          "explanation_vi": "'étagère' là giống cái bắt đầu bằng nguyên âm 'é' → bắt buộc dùng 'mon étagère'."
+          "explanation_vi": "'étagère' là giống cái bắt đầu bằng nguyên âm 'é' → bắt buộc dùng 'mon étagère'.",
+          "question_vi": "Đây là ___ cái kệ và ___ máy vi tính của tôi. (Tính từ sở hữu ngôi 'je', chú ý từ bắt đầu bằng nguyên âm)"
         },
         {
           "id": "M3_gc_10",
@@ -328,7 +357,8 @@
             "à / au / en / en"
           ],
           "answer": "à / au / à / en",
-          "explanation_vi": "Thành phố dùng 'à'; 'le Canada' (đực) → au Canada ; 'l'Allemagne' (nguyên âm) → en Allemagne."
+          "explanation_vi": "Thành phố dùng 'à'; 'le Canada' (đực) → au Canada ; 'l'Allemagne' (nguyên âm) → en Allemagne.",
+          "question_vi": "Bạn tôi sống ___ Montréal, ___ Canada, và em gái cậu ấy sống ___ Berlin, ___ Đức. (Giới từ thành phố & quốc gia)"
         },
         {
           "id": "M3_gc_11",
@@ -342,7 +372,8 @@
           "accepted_variants": [
             "Elle ne porte pas de robe rouge"
           ],
-          "explanation_vi": "Kẹp 'ne... pas' quanh động từ 'porte' và đổi 'une' thành 'de'."
+          "explanation_vi": "Kẹp 'ne... pas' quanh động từ 'porte' và đổi 'une' thành 'de'.",
+          "question_vi": "Chuyển câu sau sang thể phủ định: « Cô ấy mặc một chiếc váy màu đỏ. »"
         },
         {
           "id": "M3_gc_12",
@@ -356,7 +387,8 @@
           "accepted_variants": [
             "Ce sont des fauteuils verts devant les fenêtres"
           ],
-          "explanation_vi": "C'est → Ce sont ; un fauteuil vert → des fauteuils verts ; la fenêtre → les fenêtres."
+          "explanation_vi": "C'est → Ce sont ; un fauteuil vert → des fauteuils verts ; la fenêtre → les fenêtres.",
+          "question_vi": "Chuyển câu sau sang số nhiều: « Đây là một chiếc ghế bành màu xanh lá trước cửa sổ. »"
         },
         {
           "id": "M3_gc_13",
@@ -370,7 +402,8 @@
           "accepted_variants": [
             "Ce sont ses chaussures"
           ],
-          "explanation_vi": "Chủ sở hữu số ít 'Claire' (= elle) + vật sở hữu số nhiều ('les chaussures') → dùng 'ses'."
+          "explanation_vi": "Chủ sở hữu số ít 'Claire' (= elle) + vật sở hữu số nhiều ('les chaussures') → dùng 'ses'.",
+          "question_vi": "Viết lại câu dùng tính từ sở hữu (theo mẫu: Các chìa khóa của tôi → Đó là những chìa khóa của tôi): « Đôi giày này là của Claire. »"
         },
         {
           "id": "M3_gc_14",
@@ -385,7 +418,8 @@
             "blanches, verts",
             "blanches , verts"
           ],
-          "explanation_vi": "des robes (cái nhiều) → blanches ; des manteaux (đực nhiều) → verts."
+          "explanation_vi": "des robes (cái nhiều) → blanches ; des manteaux (đực nhiều) → verts.",
+          "question_vi": "Hợp giống và số tính từ trong ngoặc: « Đây là những chiếc váy ___ (trắng) và những chiếc áo măng tô ___ (xanh lá). »"
         },
         {
           "id": "M3_gc_15",
@@ -399,9 +433,11 @@
           "accepted_variants": [
             "Qu'est-ce qu'il y a"
           ],
-          "explanation_vi": "Mẫu câu chuẩn Leçon 5: 'Qu'est-ce qu'il y a dans la chambre ?'."
+          "explanation_vi": "Mẫu câu chuẩn Leçon 5: 'Qu'est-ce qu'il y a dans la chambre ?'.",
+          "question_vi": "« ___ ở trong phòng ngủ? — Có một chiếc giường và một cái kệ. » (Điền cụm từ hỏi 'Có những gì' chuẩn Leçon 5)"
         }
-      ]
+      ],
+      "section_instruction_vi": "Hoàn thành 15 câu trọng tâm về phủ định ne... pas de/d' (và ngoại lệ với être), giới từ vị trí (du/de la), sở hữu số nhiều, hợp giống/số tính từ màu sắc."
     },
     {
       "section_id": "vocabulaire_communication",
@@ -424,7 +460,8 @@
             "dans / sous"
           ],
           "answer": "contre / entre",
-          "explanation_vi": "'contre le mur' = sát vào tường; 'entre A et B' = ở giữa A và B."
+          "explanation_vi": "'contre le mur' = sát vào tường; 'entre A et B' = ở giữa A và B.",
+          "question_vi": "Bức tranh (tấm áp phích) treo ___ bức tường và con mèo ở ___ cánh cửa và ghế bành. (Chọn cặp giới từ vị trí)"
         },
         {
           "id": "M3_vc_02",
@@ -441,7 +478,8 @@
             "Comment allez-vous ?"
           ],
           "answer": "Le jean est de quelle couleur ?",
-          "explanation_vi": "Mẫu câu chuẩn Leçon 6: '... est de quelle couleur ?'."
+          "explanation_vi": "Mẫu câu chuẩn Leçon 6: '... est de quelle couleur ?'.",
+          "question_vi": "Để hỏi màu sắc của chiếc quần jean, ta nói câu nào?"
         },
         {
           "id": "M3_vc_03",
@@ -458,7 +496,8 @@
             "un miroir"
           ],
           "answer": "une étagère",
-          "explanation_vi": "'une étagère' là cái kệ/giá sách (meuble)."
+          "explanation_vi": "'une étagère' là cái kệ/giá sách (meuble).",
+          "question_vi": "Từ nào chỉ một món đồ nội thất dùng để đặt sách lên?"
         },
         {
           "id": "M3_vc_04",
@@ -475,7 +514,8 @@
             "une chemise"
           ],
           "answer": "des baskets",
-          "explanation_vi": "'des baskets' = giày thể thao."
+          "explanation_vi": "'des baskets' = giày thể thao.",
+          "question_vi": "Món đồ nào ta đi ở chân để chơi thể thao?"
         },
         {
           "id": "M3_vc_05",
@@ -490,7 +530,8 @@
             "vingt et un, soixante-neuf",
             "vingt et un , soixante-neuf"
           ],
-          "explanation_vi": "21 dùng 'et' (vingt et un); 69 dùng gạch nối (soixante-neuf)."
+          "explanation_vi": "21 dùng 'et' (vingt et un); 69 dùng gạch nối (soixante-neuf).",
+          "question_vi": "Viết bằng chữ tiếng Pháp hai số: 21 và 69 (ngăn cách bằng dấu phẩy)."
         },
         {
           "id": "M3_vc_06",
@@ -501,7 +542,8 @@
           "prompt_fr": "Vrai ou Faux ? Dans « Nous avons des amis », il y a deux liaisons obligatoires en [z] : « nous_avons » et « des_amis ».",
           "prompt_vi": "Đúng hay Sai? Trong câu « Nous avons des amis », có 2 chỗ nối âm [z] bắt buộc là « nous_avons » và « des_amis ».",
           "answer": true,
-          "explanation_vi": "Đúng (Vrai). Đọc là [nu.z‿a.vɔ̃ de.z‿a.mi] (Leçon 6 - Prononcez)."
+          "explanation_vi": "Đúng (Vrai). Đọc là [nu.z‿a.vɔ̃ de.z‿a.mi] (Leçon 6 - Prononcez).",
+          "question_vi": "Đúng hay Sai? Trong câu « Nous avons des amis », có hai chỗ nối âm [z] bắt buộc: « nous_avons » và « des_amis »."
         },
         {
           "id": "M3_vc_07",
@@ -529,7 +571,8 @@
               "right": "au-dessous de"
             }
           ],
-          "explanation_vi": "4 cặp giới từ vị trí đối lập quan trọng ở Leçon 5."
+          "explanation_vi": "4 cặp giới từ vị trí đối lập quan trọng ở Leçon 5.",
+          "question_vi": "Nối mỗi giới từ vị trí ở cột trái với giới từ trái nghĩa của nó ở cột phải."
         },
         {
           "id": "M3_vc_08",
@@ -546,7 +589,8 @@
             "Non, il ne porte pas de lunettes. Il a un manteau noir.",
             "Ah, c'est Lucas !"
           ],
-          "explanation_vi": "Trình tự đoán người: Hỏi nam/nữ → Mô tả ngoại hình → Hỏi thêm chi tiết (đeo kính?) → Trả lời phủ định & trang phục → Đoán tên."
+          "explanation_vi": "Trình tự đoán người: Hỏi nam/nữ → Mô tả ngoại hình → Hỏi thêm chi tiết (đeo kính?) → Trả lời phủ định & trang phục → Đoán tên.",
+          "question_vi": "Sắp xếp các câu hội thoại trong trò chơi đoán người « Portrait-robot » theo đúng trình tự."
         },
         {
           "id": "M3_vc_09",
@@ -560,7 +604,8 @@
           "accepted_variants": [
             "Il y a un téléphone sur l'étagère à droite de la fenêtre"
           ],
-          "explanation_vi": "Các chữ cần dấu: téléphone (é, é), étagère (é, è), à (à), fenêtre (ê)."
+          "explanation_vi": "Các chữ cần dấu: téléphone (é, é), étagère (é, è), à (à), fenêtre (ê).",
+          "question_vi": "Thêm đầy đủ dấu phụ tiếng Pháp và viết hoa đầu câu cho câu sau: « có một chiếc điện thoại ở trên kệ bên phải cửa sổ. »"
         },
         {
           "id": "M3_vc_10",
@@ -571,9 +616,11 @@
           "prompt_fr": "Vrai ou Faux ? À l'oral, on distingue « le chat » de « les chats » grâce à l'article (« le » ou « les »).",
           "prompt_vi": "Đúng hay Sai? Khi nghe nói, ta phân biệt được « le chat » và « les chats » nhờ nghe mạo từ (« le » hay « les »).",
           "answer": true,
-          "explanation_vi": "Đúng (Vrai). Chữ '-s' cuối 'chats' câm nên phải nghe mạo từ le [lə] vs les [le] (Leçon 5 - Prononcez)."
+          "explanation_vi": "Đúng (Vrai). Chữ '-s' cuối 'chats' câm nên phải nghe mạo từ le [lə] vs les [le] (Leçon 5 - Prononcez).",
+          "question_vi": "Đúng hay Sai? Khi nghe nói, ta phân biệt được « le chat » với « les chats » nhờ vào mạo từ (« le » hoặc « les »)."
         }
-      ]
+      ],
+      "section_instruction_vi": "Hoàn thành 10 câu về giới từ đối nghĩa, hỏi màu sắc, đồ nội thất, trang phục, số đếm, nối âm [z], nghe số ít/nhiều và chính tả dấu."
     },
     {
       "section_id": "production_ecrite",
@@ -615,9 +662,11 @@
                 "description_vi": "Câu văn liên kết tự nhiên giữa phần phòng và phần mô tả người, độ dài 40–60 từ."
               }
             ]
-          }
+          },
+          "question_vi": "Hãy mô tả bằng tiếng Pháp trong 40–60 từ: (1) căn phòng của bạn (ít nhất 4 đồ vật và các giới từ vị trí dùng « il y a ») VÀ (2) một người bạn trong phòng (ngoại hình, trang phục, màu sắc và một câu phủ định dùng « ne... pas de »)."
         }
-      ]
+      ],
+      "section_instruction_vi": "Viết một đoạn văn ngắn (40–60 từ) mô tả căn phòng (kèm giới từ vị trí) và một người bạn (ngoại hình, trang phục, câu phủ định ne... pas de)."
     }
   ]
 }

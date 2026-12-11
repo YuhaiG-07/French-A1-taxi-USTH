@@ -3,7 +3,15 @@
   "title": "Đề thi thử Tổng hợp Tiếng Pháp A1 — Đề số 02 (Trọng tâm Giao tiếp, Nghề nghiệp, Quốc tịch, Tuổi & Sở hữu)",
   "duration_minutes": 45,
   "total_points": 100,
-  "lessons_covered": [0, 1, 2, 3, 4, 5, 6],
+  "lessons_covered": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
   "sections": [
     {
       "section_id": "comprehension_ecrits",
@@ -21,7 +29,8 @@
           "prompt_fr": "[Texte 1] Vrai ou Faux ? La cliente et le réceptionniste se parlent avec « tu ».",
           "prompt_vi": "[Văn bản 1] Đúng hay Sai? Khách và lễ tân nói chuyện với nhau bằng ngôi thân mật « tu ».",
           "answer": false,
-          "explanation_vi": "Sai (Faux). Họ xưng hô lịch sự bằng 'madame', 'vous', 'Comment allez-vous ?', 'votre numéro'."
+          "explanation_vi": "Sai (Faux). Họ xưng hô lịch sự bằng 'madame', 'vous', 'Comment allez-vous ?', 'votre numéro'.",
+          "question_vi": "[Văn bản 1] Đúng hay Sai? Khách hàng và nhân viên lễ tân nói chuyện với nhau bằng ngôi thân mật « tu »."
         },
         {
           "id": "M2_ce_02",
@@ -38,7 +47,8 @@
             "serveuse"
           ],
           "answer": "dentiste",
-          "explanation_vi": "Trong hội thoại bà Nadia nói: 'Je suis dentiste.'"
+          "explanation_vi": "Trong hội thoại bà Nadia nói: 'Je suis dentiste.'",
+          "question_vi": "[Văn bản 1] Nghề nghiệp của bà Nadia Mansouri là gì?"
         },
         {
           "id": "M2_ce_03",
@@ -55,7 +65,8 @@
             "À Dakar, au Sénégal"
           ],
           "answer": "À Genève, en Suisse",
-          "explanation_vi": "Bà Nadia nói: 'j'habite à Rabat, au Maroc, mais je travaille à Genève maintenant' (Genève thuộc Thụy Sĩ)."
+          "explanation_vi": "Bà Nadia nói: 'j'habite à Rabat, au Maroc, mais je travaille à Genève maintenant' (Genève thuộc Thụy Sĩ).",
+          "question_vi": "[Văn bản 1] Hiện tại bà Nadia làm việc ở đâu?"
         },
         {
           "id": "M2_ce_04",
@@ -69,7 +80,8 @@
           "accepted_variants": [
             "42"
           ],
-          "explanation_vi": "Lễ tân nói: 'numéro quarante-deux' → số 42."
+          "explanation_vi": "Lễ tân nói: 'numéro quarante-deux' → số 42.",
+          "question_vi": "[Văn bản 1] Viết bằng chữ số số phòng khách sạn của bà Nadia: ___"
         },
         {
           "id": "M2_ce_05",
@@ -80,7 +92,8 @@
           "prompt_fr": "[Texte 1] Vrai ou Faux ? Le numéro de téléphone de Nadia est le 02 41 35 61 19.",
           "prompt_vi": "[Văn bản 1] Đúng hay Sai? Số điện thoại của bà Nadia là 02 41 35 61 19.",
           "answer": true,
-          "explanation_vi": "Đúng (Vrai). Bà Nadia trả lời: 'C'est le 02 41 35 61 19.'"
+          "explanation_vi": "Đúng (Vrai). Bà Nadia trả lời: 'C'est le 02 41 35 61 19.'",
+          "question_vi": "[Văn bản 1] Đúng hay Sai? Số điện thoại của bà Nadia là 02 41 35 61 19."
         },
         {
           "id": "M2_ce_06",
@@ -97,7 +110,8 @@
             "29 ans"
           ],
           "answer": "19 ans",
-          "explanation_vi": "Amadou viết: 'J'ai une sœur, Fatou : elle a dix-neuf ans' (19 tuổi; còn Amadou 24 tuổi)."
+          "explanation_vi": "Amadou viết: 'J'ai une sœur, Fatou : elle a dix-neuf ans' (19 tuổi; còn Amadou 24 tuổi).",
+          "question_vi": "[Văn bản 2] Em gái của Amadou bao nhiêu tuổi?"
         },
         {
           "id": "M2_ce_07",
@@ -114,7 +128,8 @@
             "professeur"
           ],
           "answer": "boulanger",
-          "explanation_vi": "Trong e-mail ghi: 'Mon père est boulanger et ma mère est directrice d'école.'"
+          "explanation_vi": "Trong e-mail ghi: 'Mon père est boulanger et ma mère est directrice d'école.'",
+          "question_vi": "[Văn bản 2] Nghề nghiệp của bố Amadou là gì?"
         },
         {
           "id": "M2_ce_08",
@@ -125,7 +140,8 @@
           "prompt_fr": "[Texte 2] Vrai ou Faux ? Fatou habite à Dakar avec Amadou.",
           "prompt_vi": "[Văn bản 2] Đúng hay Sai? Fatou sống ở Dakar cùng với Amadou.",
           "answer": false,
-          "explanation_vi": "Sai (Faux). Trong bài viết Fatou là sinh viên ở Bordeaux, nước Pháp ('elle est étudiante à Bordeaux, en France')."
+          "explanation_vi": "Sai (Faux). Trong bài viết Fatou là sinh viên ở Bordeaux, nước Pháp ('elle est étudiante à Bordeaux, en France').",
+          "question_vi": "[Văn bản 2] Đúng hay Sai? Fatou sống ở Dakar cùng với Amadou."
         },
         {
           "id": "M2_ce_09",
@@ -136,7 +152,8 @@
           "prompt_fr": "[Texte 2] Vrai ou Faux ? Dans la chambre de Fatou, les livres sont sur une étagère.",
           "prompt_vi": "[Văn bản 2] Đúng hay Sai? Trong phòng của Fatou, những quyển sách ở trên một cái kệ.",
           "answer": true,
-          "explanation_vi": "Đúng (Vrai). Trong e-mail ghi: 'il y a un lit contre le mur et des livres sur une étagère.'"
+          "explanation_vi": "Đúng (Vrai). Trong e-mail ghi: 'il y a un lit contre le mur et des livres sur une étagère.'",
+          "question_vi": "[Văn bản 2] Đúng hay Sai? Trong phòng của Fatou, những quyển sách nằm ở trên một cái kệ."
         },
         {
           "id": "M2_ce_10",
@@ -151,9 +168,12 @@
             "Fatou",
             "fatou"
           ],
-          "explanation_vi": "Amadou viết: 'J'ai une sœur, Fatou'."
+          "explanation_vi": "Amadou viết: 'J'ai une sœur, Fatou'.",
+          "question_vi": "[Văn bản 2] Viết tên riêng (prénom) của em gái Amadou: ___"
         }
-      ]
+      ],
+      "section_instruction_vi": "Đọc kỹ 2 văn bản dưới đây (Hội thoại lễ tân khách sạn và E-mail từ Dakar) rồi trả lời 10 câu hỏi đọc hiểu.",
+      "reading_passage_vi": "=== VĂN BẢN 1 : Tại quầy lễ tân khách sạn (Genève) ===\nLễ tân: Xin chào bà. Bà có khỏe không ạ?\nKhách: Rất khỏe, cảm ơn. Tôi tên là Nadia Mansouri. Tôi có đặt một phòng ở khách sạn.\nLễ tân: Họ của bà, bà có thể đánh vần được không ạ, làm ơn?\nKhách: Vâng: M-A-N-S-O-U-R-I.\nLễ tân: Cảm ơn bà. Bà là người Maroc phải không ạ?\nKhách: Đúng vậy, tôi sống ở Rabat, nước Maroc, nhưng hiện tại tôi làm việc ở Genève. Tôi là nha sĩ.\nLễ tân: Số điện thoại của bà là gì ạ?\nKhách: Đó là số 02 41 35 61 19.\nLễ tân: Tuyệt vời! Đây là chìa khóa phòng của bà: phòng số 42.\n\n=== VĂN BẢN 2 : E-mail từ Dakar (correspond@nce.com) ===\nChào bạn!\nMình tên là Amadou Diouf và mình 24 tuổi. Mình là người Sénégal và sống ở Dakar, nước Sénégal. Bố mình là thợ làm bánh mì và mẹ mình là hiệu trưởng trường học. Mình có một em gái tên là Fatou: em ấy 19 tuổi và là sinh viên ở Bordeaux, nước Pháp. Em ấy sống trong một căn phòng nhỏ. Trong phòng em ấy, có một chiếc giường kê sát tường và sách ở trên kệ. Mình rất thích bóng đá, điện ảnh và nhiếp ảnh. Mình đang tìm một người bạn qua thư. Hẹn gặp lại sớm!"
     },
     {
       "section_id": "grammaire_conjugaison",
@@ -176,7 +196,8 @@
             "a / ai"
           ],
           "answer": "as / ai",
-          "explanation_vi": "Nói tuổi luôn dùng động từ 'avoir': Tu as quel âge ? — J'ai vingt-cinq ans."
+          "explanation_vi": "Nói tuổi luôn dùng động từ 'avoir': Tu as quel âge ? — J'ai vingt-cinq ans.",
+          "question_vi": "Cậu ___ bao nhiêu tuổi thế, Lucas? — Tớ ___ 25 tuổi. (Chia động từ dùng để hỏi và nói tuổi)"
         },
         {
           "id": "M2_gc_02",
@@ -193,7 +214,8 @@
             "s'appelle / appele"
           ],
           "answer": "s'appelle / appelez",
-          "explanation_vi": "Ma voisine (= elle) → s'appelle (2 chữ l); vous → vous appelez (1 chữ l)."
+          "explanation_vi": "Ma voisine (= elle) → s'appelle (2 chữ l); vous → vous appelez (1 chữ l).",
+          "question_vi": "Hàng xóm nữ của tôi ___ Claire, còn ông/bà, ông/bà ___ là gì ạ? (Chia động từ 's'appeler')"
         },
         {
           "id": "M2_gc_03",
@@ -210,7 +232,8 @@
             "vas / va"
           ],
           "answer": "allez / va",
-          "explanation_vi": "vous → allez (Comment allez-vous ?); votre fils (= il) → va."
+          "explanation_vi": "vous → allez (Comment allez-vous ?); votre fils (= il) → va.",
+          "question_vi": "Xin chào ông, ông có ___ không ạ? — Rất khỏe, còn con trai ông, cậu ấy có ___ không? (Chia động từ 'aller')"
         },
         {
           "id": "M2_gc_04",
@@ -227,7 +250,8 @@
             "à / au / en / en"
           ],
           "answer": "à / au / à / en",
-          "explanation_vi": "Thành phố dùng 'à' (à Tokyo, à Madrid); 'le Japon' (đực) → au Japon; 'l'Espagne' (nguyên âm) → en Espagne."
+          "explanation_vi": "Thành phố dùng 'à' (à Tokyo, à Madrid); 'le Japon' (đực) → au Japon; 'l'Espagne' (nguyên âm) → en Espagne.",
+          "question_vi": "Jun sống ___ Tokyo, ___ Nhật Bản, và Maria sống ___ Madrid, ___ Tây Ban Nha. (Chọn giới từ thành phố & quốc gia)"
         },
         {
           "id": "M2_gc_05",
@@ -244,7 +268,8 @@
             "l' / la"
           ],
           "answer": "l' / l'",
-          "explanation_vi": "'hôtel' bắt đầu bằng h câm và 'assistante' bắt đầu bằng nguyên âm a → đều rút gọn thành 'l''."
+          "explanation_vi": "'hôtel' bắt đầu bằng h câm và 'assistante' bắt đầu bằng nguyên âm a → đều rút gọn thành 'l''.",
+          "question_vi": "Đây là ___ khách sạn gần nhà ga và ___ nữ trợ lý của ông Martin. (Chọn mạo từ xác định đúng)"
         },
         {
           "id": "M2_gc_06",
@@ -261,7 +286,8 @@
             "son / sa"
           ],
           "answer": "son / son",
-          "explanation_vi": "Cả 'amie' và 'adresse' đều là giống cái nhưng bắt đầu bằng nguyên âm → bắt buộc dùng 'son' (son amie, son adresse)."
+          "explanation_vi": "Cả 'amie' và 'adresse' đều là giống cái nhưng bắt đầu bằng nguyên âm → bắt buộc dùng 'son' (son amie, son adresse).",
+          "question_vi": "Paul giới thiệu ___ cô bạn người Nhật và ___ địa chỉ e-mail của cậu ấy. (Chọn tính từ sở hữu ngôi 'il')"
         },
         {
           "id": "M2_gc_07",
@@ -278,7 +304,8 @@
             "Quelle / Quelle"
           ],
           "answer": "Quel / Quelle",
-          "explanation_vi": "'un prénom' (giống đực) → Quel ; 'une nationalité' (giống cái) → Quelle."
+          "explanation_vi": "'un prénom' (giống đực) → Quel ; 'une nationalité' (giống cái) → Quelle.",
+          "question_vi": "Tên gọi của bạn ___ và quốc tịch của bạn ___? (Chọn cặp từ hỏi 'Quel / Quelle')"
         },
         {
           "id": "M2_gc_08",
@@ -295,7 +322,8 @@
             "allemande / suisse"
           ],
           "answer": "autrichienne / belge",
-          "explanation_vi": "Vienne (Áo) → autrichienne ; Bruxelles (Bỉ) → belge. Tính từ quốc tịch không viết hoa."
+          "explanation_vi": "Vienne (Áo) → autrichienne ; Bruxelles (Bỉ) → belge. Tính từ quốc tịch không viết hoa.",
+          "question_vi": "Anna đến từ Vienne (Áo): cô ấy là người ___. Còn Julie đến từ Bruxelles (Bỉ): cô ấy là người ___. (Tính từ quốc tịch giống cái)"
         },
         {
           "id": "M2_gc_09",
@@ -312,7 +340,8 @@
             "des"
           ],
           "answer": "de",
-          "explanation_vi": "Sau phủ định 'n'a pas', mạo từ 'une' đổi thành 'de' (n'a pas de sœur)."
+          "explanation_vi": "Sau phủ định 'n'a pas', mạo từ 'une' đổi thành 'de' (n'a pas de sœur).",
+          "question_vi": "Sophie không có ___ chị/em gái, cô ấy có một anh/em trai. (Chọn từ đúng sau phủ định của động từ avoir)"
         },
         {
           "id": "M2_gc_10",
@@ -329,7 +358,8 @@
             "Il est"
           ],
           "answer": "Il y a",
-          "explanation_vi": "'Il y a' luôn bất biến cho cả số ít và số nhiều ('Il y a des chaises... ?')."
+          "explanation_vi": "'Il y a' luôn bất biến cho cả số ít và số nhiều ('Il y a des chaises... ?').",
+          "question_vi": "___ những chiếc ghế trắng ở trong văn phòng phải không? (Chọn cấu trúc đúng đi với danh từ số nhiều)"
         },
         {
           "id": "M2_gc_11",
@@ -343,7 +373,8 @@
           "accepted_variants": [
             "C'est une étudiante mexicaine et une serveuse sympa"
           ],
-          "explanation_vi": "un étudiant mexicain → une étudiante mexicaine ; un serveur → une serveuse ; 'sympa' bất biến."
+          "explanation_vi": "un étudiant mexicain → une étudiante mexicaine ; un serveur → une serveuse ; 'sympa' bất biến.",
+          "question_vi": "Chuyển sang giống cái: « Đây là một nam sinh viên người Mexico và một nam phục vụ dễ mến. »"
         },
         {
           "id": "M2_gc_12",
@@ -358,7 +389,8 @@
             "Bonjour ! Vous avez l'adresse de votre ami",
             "Bonjour, vous avez l'adresse de votre ami ?"
           ],
-          "explanation_vi": "Salut → Bonjour ; Tu as → Vous avez ; ton ami → votre ami."
+          "explanation_vi": "Salut → Bonjour ; Tu as → Vous avez ; ton ami → votre ami.",
+          "question_vi": "Chuyển từ ngôi thân mật « tu » sang ngôi lịch sự « vous »: « Chào cậu! Cậu có địa chỉ của bạn cậu không? » (Bắt đầu bằng lời chào lịch sự)"
         },
         {
           "id": "M2_gc_13",
@@ -372,7 +404,8 @@
           "accepted_variants": [
             "Ce sont nos badges"
           ],
-          "explanation_vi": "Chủ sở hữu 'nous' + vật sở hữu số nhiều ('les badges') → dùng 'nos': Ce sont nos badges."
+          "explanation_vi": "Chủ sở hữu 'nous' + vật sở hữu số nhiều ('les badges') → dùng 'nos': Ce sont nos badges.",
+          "question_vi": "Viết lại câu dùng tính từ sở hữu (theo mẫu: Các chìa khóa của tôi → Đó là những chìa khóa của tôi): « Các thẻ đeo này là của chúng tôi. »"
         },
         {
           "id": "M2_gc_14",
@@ -387,7 +420,8 @@
             "habitons, aiment",
             "habitons , aiment"
           ],
-          "explanation_vi": "nous → habitons (-ons) ; ils → aiment (-ent)."
+          "explanation_vi": "nous → habitons (-ons) ; ils → aiment (-ent).",
+          "question_vi": "Chúng tôi ___ ở Bruxelles và họ ___ điện ảnh. (Chia 2 động từ habiter / aimer ở thì hiện tại, cách nhau bằng dấu phẩy)"
         },
         {
           "id": "M2_gc_15",
@@ -402,9 +436,11 @@
             "noir, bleues",
             "noir , bleues"
           ],
-          "explanation_vi": "un pantalon (đực ít) → noir ; des baskets (cái nhiều) → bleues."
+          "explanation_vi": "un pantalon (đực ít) → noir ; des baskets (cái nhiều) → bleues.",
+          "question_vi": "Hợp giống và số tính từ màu sắc: « Anh ấy mặc một chiếc quần dài ___ (đen) và đi giày thể thao ___ (xanh dương). »"
         }
-      ]
+      ],
+      "section_instruction_vi": "Hoàn thành 15 câu về ngữ pháp và chia động từ (avoir, s'appeler, aller, habiter, aimer, giới từ địa lý, sở hữu, phủ định, hợp giống/số, đổi tu/vous)."
     },
     {
       "section_id": "vocabulaire_communication",
@@ -425,7 +461,8 @@
             "trente et un, quarante-sept",
             "trente et un , quarante-sept"
           ],
-          "explanation_vi": "31 dùng 'et' tách rời (trente et un); 47 dùng gạch nối (quarante-sept)."
+          "explanation_vi": "31 dùng 'et' tách rời (trente et un); 47 dùng gạch nối (quarante-sept).",
+          "question_vi": "Viết bằng chữ tiếng Pháp hai số: 31 và 47 (ngăn cách bằng dấu phẩy)."
         },
         {
           "id": "M2_vc_02",
@@ -442,7 +479,8 @@
             "06 51 18 24 52"
           ],
           "answer": "06 51 18 24 62",
-          "explanation_vi": "zéro six (06), cinquante et un (51), dix-huit (18), vingt-quatre (24), soixante-deux (62)."
+          "explanation_vi": "zéro six (06), cinquante et un (51), dix-huit (18), vingt-quatre (24), soixante-deux (62).",
+          "question_vi": "Số điện thoại tương ứng với cách đọc « zéro six, cinquante et un, dix-huit, vingt-quatre, soixante-deux » viết bằng chữ số thế nào?"
         },
         {
           "id": "M2_vc_03",
@@ -459,7 +497,8 @@
             "numéro"
           ],
           "answer": "nom",
-          "explanation_vi": "'le prénom' là tên gọi, 'le nom' là họ gia đình."
+          "explanation_vi": "'le prénom' là tên gọi, 'le nom' là họ gia đình.",
+          "question_vi": "« Aldo là tên gọi (prénom) của anh ấy, còn Falco là ___ của anh ấy. » (Chọn từ chỉ họ gia đình)"
         },
         {
           "id": "M2_vc_04",
@@ -476,7 +515,8 @@
             "le bureau"
           ],
           "answer": "la lecture",
-          "explanation_vi": "'la lecture' = việc đọc sách (Leçon 4)."
+          "explanation_vi": "'la lecture' = việc đọc sách (Leçon 4).",
+          "question_vi": "Claire thích sách và tiểu thuyết: cô ấy rất thích ___. (Chọn danh từ chỉ sở thích đọc sách)"
         },
         {
           "id": "M2_vc_05",
@@ -493,7 +533,8 @@
             "Je ne comprends pas."
           ],
           "answer": "Au revoir, bonne journée !",
-          "explanation_vi": "Ban ngày khi tạm biệt lịch sự dùng 'Au revoir, bonne journée !' ('Bonne nuit' chỉ dùng trước khi đi ngủ)."
+          "explanation_vi": "Ban ngày khi tạm biệt lịch sự dùng 'Au revoir, bonne journée !' ('Bonne nuit' chỉ dùng trước khi đi ngủ).",
+          "question_vi": "Bạn chào tạm biệt giáo viên lúc 10 giờ sáng. Bạn nói câu nào cho lịch sự và đúng ngữ cảnh?"
         },
         {
           "id": "M2_vc_06",
@@ -510,7 +551,8 @@
             "Moi aussi !"
           ],
           "answer": "Vous pouvez répéter, s'il vous plaît ?",
-          "explanation_vi": "'Vous pouvez répéter, s'il vous plaît ?' = Thầy/cô có thể nhắc lại được không ạ? (Leçon 0)."
+          "explanation_vi": "'Vous pouvez répéter, s'il vous plaît ?' = Thầy/cô có thể nhắc lại được không ạ? (Leçon 0).",
+          "question_vi": "Giáo viên nói quá nhanh. Bạn nói câu nào để nhờ thầy/cô nói lại một lần nữa?"
         },
         {
           "id": "M2_vc_07",
@@ -538,7 +580,8 @@
               "right": "chìa khóa"
             }
           ],
-          "explanation_vi": "Các từ vựng cốt lõi trong Unité 1 (L1–L4)."
+          "explanation_vi": "Các từ vựng cốt lõi trong Unité 1 (L1–L4).",
+          "question_vi": "Nối mỗi từ tiếng Pháp ở cột trái với nghĩa tiếng Việt tương ứng ở cột phải."
         },
         {
           "id": "M2_vc_08",
@@ -554,7 +597,8 @@
             "Moi, je suis Claire, la secrétaire de l'institut.",
             "Enchanté ! Voici ma carte de visite."
           ],
-          "explanation_vi": "Trình tự: Chào và hỏi tên → Trả lời và hỏi lại → Giới thiệu tên & chức danh → Đáp lại lịch sự và trao danh thiếp."
+          "explanation_vi": "Trình tự: Chào và hỏi tên → Trả lời và hỏi lại → Giới thiệu tên & chức danh → Đáp lại lịch sự và trao danh thiếp.",
+          "question_vi": "Sắp xếp các câu giới thiệu làm quen tại văn phòng theo đúng trình tự hội thoại."
         },
         {
           "id": "M2_vc_09",
@@ -568,7 +612,8 @@
           "accepted_variants": [
             "Mon frère parle français à Montréal et ma mère est à Genève"
           ],
-          "explanation_vi": "Các chữ cần dấu: frère (è), français (ç), à (à), Montréal (é), mère (è), à (à), Genève (è). Viết hoa đầu câu và tên thành phố."
+          "explanation_vi": "Các chữ cần dấu: frère (è), français (ç), à (à), Montréal (é), mère (è), à (à), Genève (è). Viết hoa đầu câu và tên thành phố.",
+          "question_vi": "Thêm dấu tiếng Pháp và viết hoa đúng chuẩn cho câu sau: « anh/em trai tôi nói tiếng pháp ở montréal và mẹ tôi đang ở genève. »"
         },
         {
           "id": "M2_vc_10",
@@ -579,9 +624,11 @@
           "prompt_fr": "Vrai ou Faux ? Dans la phrase « Vous êtes étudiante. », l'intonation descend à la fin parce que c'est une phrase affirmative.",
           "prompt_vi": "Đúng hay Sai? Trong câu khẳng định « Vous êtes étudiante. », ngữ điệu đi xuống ở cuối câu.",
           "answer": true,
-          "explanation_vi": "Đúng (Vrai). Câu khẳng định có ngữ điệu đi xuống (↘), ngược với câu hỏi không có từ để hỏi đi lên (↗)."
+          "explanation_vi": "Đúng (Vrai). Câu khẳng định có ngữ điệu đi xuống (↘), ngược với câu hỏi không có từ để hỏi đi lên (↗).",
+          "question_vi": "Đúng hay Sai? Trong câu « Vous êtes étudiante. », ngữ điệu hạ xuống ở cuối câu vì đây là câu khẳng định."
         }
-      ]
+      ],
+      "section_instruction_vi": "Hoàn thành 10 câu về số đếm 1–69, số điện thoại, gia đình/nghề nghiệp, sở thích, chính tả dấu, ngữ điệu và giao tiếp lịch sự."
     },
     {
       "section_id": "production_ecrite",
@@ -623,9 +670,11 @@
                 "description_vi": "Có lời chào và lời kết e-mail nhất quán (Salut... À bientôt !), độ dài đúng 40–60 từ."
               }
             ]
-          }
+          },
+          "question_vi": "Hãy viết một e-mail (40–60 từ) gửi cho một người bạn nói tiếng Pháp để giới thiệu một người bạn khác của bạn: tên, họ, tuổi, quốc tịch, thành phố/quốc gia, nghề nghiệp, gia đình và sở thích."
         }
-      ]
+      ],
+      "section_instruction_vi": "Viết một e-mail ngắn (40–60 từ) bằng tiếng Pháp giới thiệu một người bạn theo đủ các ý gợi ý."
     }
   ]
 }

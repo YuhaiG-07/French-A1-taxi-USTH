@@ -31,7 +31,10 @@
       "ipa": "/œ̃ pʁɔ.fe.sœʁ/",
       "example_fr": "Madame Leblanc est professeur de français.",
       "example_vi": "Bà Leblanc là giáo viên tiếng Pháp.",
-      "source_ref": "Livre L2"
+      "source_ref": "Livre L2",
+      "visual_svg_key": "professeur",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L2_voc_02",
@@ -43,7 +46,10 @@
       "ipa": "/œ̃ di.ʁɛk.tœʁ/",
       "example_fr": "C'est le directeur de l'institut.",
       "example_vi": "Đây là giám đốc của học viện.",
-      "source_ref": "Cahier L2"
+      "source_ref": "Cahier L2",
+      "visual_svg_key": "directeur",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L2_voc_03",
@@ -55,7 +61,10 @@
       "ipa": "/yn di.ʁɛk.tʁis/",
       "example_fr": "La directrice s'appelle Claire.",
       "example_vi": "Nữ giám đốc tên là Claire.",
-      "source_ref": "Cahier L2"
+      "source_ref": "Cahier L2",
+      "visual_svg_key": "directrice",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L2_voc_04",
@@ -67,7 +76,10 @@
       "ipa": "/œ̃.n‿a.sis.tɑ̃/",
       "example_fr": "Il est assistant commercial.",
       "example_vi": "Anh ấy là trợ lý thương mại.",
-      "source_ref": "Livre L2"
+      "source_ref": "Livre L2",
+      "visual_svg_key": "assistant",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L2_voc_05",
@@ -79,7 +91,10 @@
       "ipa": "/y.n‿a.sis.tɑ̃t/",
       "example_fr": "L'assistante est japonaise.",
       "example_vi": "Cô trợ lý là người Nhật.",
-      "source_ref": "Livre L2"
+      "source_ref": "Livre L2",
+      "visual_svg_key": "assistante",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L2_voc_06",
@@ -91,7 +106,10 @@
       "ipa": "/œ̃ sə.kʁe.tɛʁ/",
       "example_fr": "La secrétaire travaille à l'institut.",
       "example_vi": "Cô thư ký làm việc tại học viện.",
-      "source_ref": "Livre L2"
+      "source_ref": "Livre L2",
+      "visual_svg_key": "secretaire",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L2_voc_07",
@@ -103,7 +121,10 @@
       "ipa": "/œ̃ dɑ̃.tist/",
       "example_fr": "La dentiste habite à Bruxelles.",
       "example_vi": "Nữ nha sĩ sống ở Bruxelles.",
-      "source_ref": "Cahier L2"
+      "source_ref": "Cahier L2",
+      "visual_svg_key": "dentiste",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L2_voc_08",
@@ -115,7 +136,10 @@
       "ipa": "/œ̃ fɔ.tɔ.ɡʁaf/",
       "example_fr": "Mario est photographe.",
       "example_vi": "Mario là nhiếp ảnh gia.",
-      "source_ref": "Livre L2"
+      "source_ref": "Livre L2",
+      "visual_svg_key": "photographe",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L2_voc_09",
@@ -151,7 +175,10 @@
       "ipa": "/œ̃ by.ʁo/",
       "example_fr": "Le directeur est dans le bureau.",
       "example_vi": "Giám đốc đang ở trong văn phòng.",
-      "source_ref": "Livre L2"
+      "source_ref": "Livre L2",
+      "visual_svg_key": "bureau",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L2_voc_12",
@@ -163,7 +190,10 @@
       "ipa": "/œ̃ badʒ/",
       "example_fr": "Voici le badge de Claudia.",
       "example_vi": "Đây là thẻ đeo của Claudia.",
-      "source_ref": "Livre L2"
+      "source_ref": "Livre L2",
+      "visual_svg_key": "badge_nom",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L2_voc_13",
@@ -175,7 +205,10 @@
       "ipa": "/yn kaʁt də vi.zit/",
       "example_fr": "C'est la carte de visite de Jun.",
       "example_vi": "Đây là danh thiếp của Jun.",
-      "source_ref": "Cahier L2"
+      "source_ref": "Cahier L2",
+      "visual_svg_key": "carte_visite",
+      "visual_topic": "professions",
+      "image_url": null
     },
     {
       "id": "L2_voc_14",
@@ -199,7 +232,10 @@
       "ipa": "/œ̃ te/",
       "example_fr": "Un café ou un thé ?",
       "example_vi": "Một ly cà phê hay một tách trà?",
-      "source_ref": "Livre L2"
+      "source_ref": "Livre L2",
+      "visual_svg_key": "the",
+      "visual_topic": "premiers_mots",
+      "image_url": null
     },
     {
       "id": "L2_voc_16",
@@ -247,7 +283,10 @@
       "ipa": "/bɛlʒ/",
       "example_fr": "Julie est belge.",
       "example_vi": "Julie là người Bỉ.",
-      "source_ref": "Cahier L2"
+      "source_ref": "Cahier L2",
+      "visual_svg_key": "flag_belgique",
+      "visual_topic": "pays_nationalites",
+      "image_url": null
     },
     {
       "id": "L2_voc_20",
@@ -259,7 +298,10 @@
       "ipa": "/ʒa.pɔ.nɛ/ ; /ʒa.pɔ.nɛz/",
       "example_fr": "Jun est japonais. Yumi est japonaise.",
       "example_vi": "Jun là người Nhật. Yumi là người Nhật.",
-      "source_ref": "Livre L2"
+      "source_ref": "Livre L2",
+      "visual_svg_key": "flag_japon",
+      "visual_topic": "pays_nationalites",
+      "image_url": null
     },
     {
       "id": "L2_voc_21",
@@ -271,7 +313,10 @@
       "ipa": "/ʃi.nwa/ ; /ʃi.nwaz/",
       "example_fr": "Li est chinois. Mei est chinoise.",
       "example_vi": "Li là người Trung Quốc. Mei là người Trung Quốc.",
-      "source_ref": "Livre L2"
+      "source_ref": "Livre L2",
+      "visual_svg_key": "flag_chine",
+      "visual_topic": "pays_nationalites",
+      "image_url": null
     },
     {
       "id": "L2_voc_22",
@@ -283,7 +328,10 @@
       "ipa": "/la fʁɑ̃s/",
       "example_fr": "Paris est en France.",
       "example_vi": "Paris ở nước Pháp.",
-      "source_ref": "Livre L2"
+      "source_ref": "Livre L2",
+      "visual_svg_key": "pays_france",
+      "visual_topic": "pays_nationalites",
+      "image_url": null
     },
     {
       "id": "L2_voc_23",
@@ -295,7 +343,10 @@
       "ipa": "/lə ʒa.pɔ̃/",
       "example_fr": "Tokyo est au Japon.",
       "example_vi": "Tokyo ở Nhật Bản.",
-      "source_ref": "Livre L2"
+      "source_ref": "Livre L2",
+      "visual_svg_key": "pays_japon",
+      "visual_topic": "pays_nationalites",
+      "image_url": null
     },
     {
       "id": "L2_voc_24",
@@ -307,7 +358,10 @@
       "ipa": "/li.ta.li/",
       "example_fr": "Rome est en Italie.",
       "example_vi": "Rome ở nước Ý.",
-      "source_ref": "Livre L2"
+      "source_ref": "Livre L2",
+      "visual_svg_key": "pays_italie",
+      "visual_topic": "pays_nationalites",
+      "image_url": null
     }
   ],
   "grammar_points": [

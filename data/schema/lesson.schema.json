@@ -163,6 +163,28 @@
           "example_vi": {
             "type": "string"
           },
+          "visual_svg_key": {
+            "type": "string"
+          },
+          "visual_topic": {
+            "type": "string",
+            "enum": [
+              "premiers_mots",
+              "pays_nationalites",
+              "professions",
+              "nombres_contact",
+              "loisirs_famille",
+              "chambre_objets",
+              "vetements_couleurs",
+              "apparence"
+            ]
+          },
+          "image_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
           "source_ref": {
             "type": "string"
           }
