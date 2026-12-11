@@ -1,0 +1,870 @@
+{
+  "lesson_id": 0,
+  "unit": 0,
+  "title_fr": "Leçon 0 : Premiers mots, Nombres (1–20) et Alphabet",
+  "title_vi": "Bài 0: Khởi động — Từ quốc tế, Bảng chữ cái & Số đếm 1–20",
+  "objectives": [
+    "Nhận diện các từ vựng quốc tế (mots transparents) quen thuộc trong tiếng Pháp.",
+    "Đọc đúng bảng chữ cái tiếng Pháp (26 chữ cái) và biết mẫu câu nhờ đánh vần.",
+    "Đếm và viết chính xác các số từ 1 đến 20 (lưu ý quy tắc gạch nối từ 17 đến 19).",
+    "Sử dụng 4 câu giao tiếp cơ bản trong lớp học."
+  ],
+  "phonetics_focus": {
+    "topic_fr": "L'alphabet et épeler",
+    "topic_vi": "Bảng chữ cái tiếng Pháp & Kỹ năng đánh vần",
+    "tips_vi": "Chú ý các cặp chữ cái người Việt hay nhầm với tiếng Anh: G [ʒe] và J [ʒi] (đảo ngược cách đọc so với tiếng Anh), E [ə] và I [i], U [y] (tròn môi), R [ɛʁ] (rung nhẹ cuống họng), Y [igʁɛk].",
+    "examples": [
+      "G [ʒe] ≠ J [ʒi]",
+      "E [ə] ≠ I [i]",
+      "U [y] — salut, musique",
+      "Y [igʁɛk] — Vous pouvez épeler, s'il vous plaît ?"
+    ]
+  },
+  "audio_tracks": [
+    {
+      "id": "L0_tr01",
+      "title": "Leçon 0 — Premiers mots, Nombres & Alphabet (Track 01)",
+      "src": "../assets/audio/L0_track01_nombres_alphabet.mp3",
+      "page_ref": "Livre p. 12"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "L0_voc_01",
+      "term_fr": "un café",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "quán cà phê / ly cà phê",
+      "ipa": "/œ̃ ka.fe/",
+      "example_fr": "Voici un café.",
+      "example_vi": "Đây là một quán cà phê.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_02",
+      "term_fr": "un hôtel",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "khách sạn (chữ h câm, có dấu mũ ô)",
+      "ipa": "/œ̃.n‿o.tɛl/",
+      "example_fr": "C'est un hôtel à Paris.",
+      "example_vi": "Đây là một khách sạn ở Paris.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_03",
+      "term_fr": "un taxi",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "xe taxi",
+      "ipa": "/œ̃ tak.si/",
+      "example_fr": "Le taxi est là.",
+      "example_vi": "Xe taxi ở kia.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_04",
+      "term_fr": "le cinéma",
+      "article": "le",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "điện ảnh / rạp chiếu phim",
+      "ipa": "/lə si.ne.ma/",
+      "example_fr": "Le cinéma français est célèbre.",
+      "example_vi": "Điện ảnh Pháp rất nổi tiếng.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_05",
+      "term_fr": "la musique",
+      "article": "la",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "âm nhạc",
+      "ipa": "/la my.zik/",
+      "example_fr": "La musique est super.",
+      "example_vi": "Âm nhạc thật tuyệt.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_06",
+      "term_fr": "le sport",
+      "article": "le",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "thể thao",
+      "ipa": "/lə spɔʁ/",
+      "example_fr": "Le sport, c'est important.",
+      "example_vi": "Thể thao rất quan trọng.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_07",
+      "term_fr": "une photo",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "bức ảnh",
+      "ipa": "/yn fɔ.to/",
+      "example_fr": "C'est une photo de Paris.",
+      "example_vi": "Đây là một bức ảnh về Paris.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_08",
+      "term_fr": "la mode",
+      "article": "la",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "thời trang",
+      "ipa": "/la mɔd/",
+      "example_fr": "Paris est la ville de la mode.",
+      "example_vi": "Paris là thành phố của thời trang.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_09",
+      "term_fr": "un guide",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "sách hướng dẫn / hướng dẫn viên",
+      "ipa": "/œ̃ ɡid/",
+      "example_fr": "Voici un guide de Paris.",
+      "example_vi": "Đây là một cuốn sách hướng dẫn về Paris.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_10",
+      "term_fr": "une interview",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "cuộc phỏng vấn",
+      "ipa": "/y.n‿ɛ̃.tɛʁ.vju/",
+      "example_fr": "C'est une interview spéciale.",
+      "example_vi": "Đây là một cuộc phỏng vấn đặc biệt.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_11",
+      "term_fr": "spécial",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "đặc biệt",
+      "ipa": "/spe.sjal/",
+      "example_fr": "C'est un numéro spécial.",
+      "example_vi": "Đây là một số đặc biệt.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_12",
+      "term_fr": "un",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 1",
+      "ipa": "/œ̃/",
+      "example_fr": "Numéro un : le café.",
+      "example_vi": "Số một: quán cà phê.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_13",
+      "term_fr": "cinq",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 5",
+      "ipa": "/sɛ̃k/",
+      "example_fr": "Un, deux, trois, quatre, cinq.",
+      "example_vi": "Một, hai, ba, bốn, năm.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_14",
+      "term_fr": "huit",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 8",
+      "ipa": "/ɥit/",
+      "example_fr": "Six, sept, huit, neuf, dix.",
+      "example_vi": "Sáu, bảy, tám, chín, mười.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_15",
+      "term_fr": "onze",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 11",
+      "ipa": "/ɔ̃z/",
+      "example_fr": "Numéro onze.",
+      "example_vi": "Số mười một.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_16",
+      "term_fr": "douze",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 12",
+      "ipa": "/duz/",
+      "example_fr": "Douze, treize, quatorze.",
+      "example_vi": "Mười hai, mười ba, mười bốn.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_17",
+      "term_fr": "seize",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 16",
+      "ipa": "/sɛz/",
+      "example_fr": "Quinze, seize.",
+      "example_vi": "Mười lăm, mười sáu.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_18",
+      "term_fr": "dix-sept",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 17",
+      "ipa": "/dis.sɛt/",
+      "example_fr": "Dix-sept, dix-huit, dix-neuf, vingt.",
+      "example_vi": "Mười bảy, mười tám, mười chín, hai mươi.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_19",
+      "term_fr": "Comment vous vous appelez ?",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "Bạn / Ông / Bà tên là gì?",
+      "ipa": "/kɔ.mɑ̃ vu vu.z‿a.ple/",
+      "example_fr": "Bonjour ! Comment vous vous appelez ?",
+      "example_vi": "Xin chào! Bạn tên là gì?",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_20",
+      "term_fr": "Vous pouvez épeler, s'il vous plaît ?",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "Bạn có thể đánh vần được không, làm ơn?",
+      "ipa": "/vu pu.ve e.ple sil vu plɛ/",
+      "example_fr": "Pardon, vous pouvez épeler, s'il vous plaît ?",
+      "example_vi": "Xin lỗi, bạn có thể đánh vần giúp được không?",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_21",
+      "term_fr": "Je ne comprends pas.",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "Tôi không hiểu.",
+      "ipa": "/ʒə nə kɔ̃.pʁɑ̃ pa/",
+      "example_fr": "Pardon, je ne comprends pas.",
+      "example_vi": "Xin lỗi, tôi không hiểu.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_22",
+      "term_fr": "Vous pouvez répéter, s'il vous plaît ?",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "Bạn có thể nhắc lại được không, làm ơn?",
+      "ipa": "/vu pu.ve ʁe.pe.te sil vu plɛ/",
+      "example_fr": "Je ne comprends pas. Vous pouvez répéter, s'il vous plaît ?",
+      "example_vi": "Tôi không hiểu. Bạn có thể nhắc lại không?",
+      "source_ref": "Livre L0"
+    }
+  ],
+  "grammar_points": [
+    {
+      "id": "L0_gr_01",
+      "title_fr": "L'alphabet français (26 lettres)",
+      "title_vi": "Bảng chữ cái tiếng Pháp (26 chữ cái)",
+      "rule_vi": "Bảng chữ cái tiếng Pháp có 26 chữ cái giống tiếng Anh nhưng cách đọc khác hoàn toàn ở các nguyên âm (a, e, i, o, u, y) và một số phụ âm (g, j, q, r, w). Khi đọc tên riêng hoặc từ lạ, người Pháp thường hỏi: 'Vous pouvez épeler, s'il vous plaît ?'.",
+      "common_trap_vi": "Rất hay đọc ngược G [ʒe] thành J [ʒi] và ngược lại; hay đọc nhầm E [ə] thành I [i], hoặc đọc U [y] thành 'u' tiếng Việt.",
+      "examples": [
+        {
+          "fr": "A, E, I, O, U, Y",
+          "vi": "6 nguyên âm cơ bản trong tiếng Pháp."
+        },
+        {
+          "fr": "T-A-X-I : taxi.",
+          "vi": "Đánh vần từ 'taxi'."
+        },
+        {
+          "fr": "Vous pouvez épeler, s'il vous plaît ? — Oui : M-A-R-I-E.",
+          "vi": "Bạn đánh vần giúp được không? — Vâng: M-A-R-I-E."
+        }
+      ]
+    },
+    {
+      "id": "L0_gr_02",
+      "title_fr": "Les nombres de 1 à 20",
+      "title_vi": "Số đếm từ 1 đến 20",
+      "rule_vi": "Từ 1 đến 16 có tên riêng (1 un, 2 deux, 3 trois, 4 quatre, 5 cinq, 6 six, 7 sept, 8 huit, 9 neuf, 10 dix, 11 onze, 12 douze, 13 treize, 14 quatorze, 15 quinze, 16 seize). Từ 17 đến 19 ghép 'dix' + dấu gạch nối '-': dix-sept (17), dix-huit (18), dix-neuf (19). Số 20 là 'vingt' (chữ 'gt' ở cuối câm).",
+      "common_trap_vi": "Quên dấu gạch nối ở 17–19 (viết 'dix sept' là thiếu chuẩn), nhầm 'six' (6) với 'seize' (16), hoặc viết sai 'quatorze' / 'quinze'.",
+      "examples": [
+        {
+          "fr": "11 onze, 12 douze, 13 treize, 14 quatorze, 15 quinze, 16 seize",
+          "vi": "Các số từ 11 đến 16 đều có đuôi '-ze' (trừ 11–16 đều kết thúc bằng -ze)."
+        },
+        {
+          "fr": "17 dix-sept, 18 dix-huit, 19 dix-neuf",
+          "vi": "Từ 17 đến 19 bắt buộc có dấu gạch nối (-)."
+        },
+        {
+          "fr": "20 : vingt",
+          "vi": "Số 20 đọc là [vɛ̃], không đọc âm g và t cuối."
+        }
+      ]
+    },
+    {
+      "id": "L0_gr_03",
+      "title_fr": "Les phrases utiles en classe",
+      "title_vi": "Các câu giao tiếp lớp học thiết yếu",
+      "rule_vi": "Dùng đại từ lịch sự 'vous' và cụm 's'il vous plaît' (làm ơn) khi nhờ giáo viên hoặc người đối diện nhắc lại, đánh vần. Khi không hiểu, nói 'Je ne comprends pas.' (phủ định kẹp 'ne... pas' quanh động từ).",
+      "common_trap_vi": "Quên 's'il vous plaît' khi nhờ vả hoặc viết thiếu từ 'ne' trong 'Je ne comprends pas.' (nói tắt không được dùng trong văn viết).",
+      "examples": [
+        {
+          "fr": "Comment vous vous appelez ?",
+          "vi": "Bạn tên là gì?"
+        },
+        {
+          "fr": "Je ne comprends pas.",
+          "vi": "Tôi không hiểu."
+        },
+        {
+          "fr": "Vous pouvez répéter, s'il vous plaît ?",
+          "vi": "Bạn có thể nhắc lại được không, làm ơn?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L0_ex_01",
+      "lesson": 0,
+      "skill_tag": "numbers_1_69",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Comment écrit-on le nombre 16 en français ?",
+      "prompt_vi": "Số 16 viết bằng chữ tiếng Pháp như thế nào?",
+      "options": [
+        "six",
+        "seize",
+        "dix-six",
+        "treize"
+      ],
+      "answer": "seize",
+      "explanation_vi": "Các số từ 11 đến 16 có từ riêng: 11 onze, 12 douze, 13 treize, 14 quatorze, 15 quinze, 16 seize (không ghép 'dix-six').",
+      "source_ref": "Livre L0 - Les nombres"
+    },
+    {
+      "id": "L0_ex_02",
+      "lesson": 0,
+      "skill_tag": "numbers_1_69",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Quelle est l'écriture correcte du nombre 18 ?",
+      "prompt_vi": "Cách viết đúng của số 18 là gì?",
+      "options": [
+        "dix huit",
+        "dix-huit",
+        "huit-dix",
+        "dix-sept"
+      ],
+      "answer": "dix-huit",
+      "explanation_vi": "Các số 17, 18, 19 viết ghép với dấu gạch nối: dix-sept, dix-huit, dix-neuf.",
+      "source_ref": "Livre L0 - Les nombres"
+    },
+    {
+      "id": "L0_ex_03",
+      "lesson": 0,
+      "skill_tag": "phonetics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Dans l'alphabet français, quelle lettre se prononce [ʒe] ?",
+      "prompt_vi": "Trong bảng chữ cái tiếng Pháp, chữ cái nào đọc là [ʒe] (giống 'giê')?",
+      "options": [
+        "J",
+        "G",
+        "Z",
+        "Y"
+      ],
+      "answer": "G",
+      "explanation_vi": "G đọc là [ʒe] còn J đọc là [ʒi] — ngược hoàn toàn với tiếng Anh!",
+      "source_ref": "Livre L0 - L'alphabet"
+    },
+    {
+      "id": "L0_ex_04",
+      "lesson": 0,
+      "skill_tag": "phonetics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Quelle lettre se prononce [igʁɛk] en français ?",
+      "prompt_vi": "Chữ cái nào trong tiếng Pháp đọc là [igʁɛk] (i-gờ-réc)?",
+      "options": [
+        "I",
+        "U",
+        "Y",
+        "W"
+      ],
+      "answer": "Y",
+      "explanation_vi": "Chữ Y trong tiếng Pháp đọc là 'i grec' [igʁɛk].",
+      "source_ref": "Livre L0 - L'alphabet"
+    },
+    {
+      "id": "L0_ex_05",
+      "lesson": 0,
+      "skill_tag": "vocab_general",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Vous ne comprenez pas le professeur. Que dites-vous ?",
+      "prompt_vi": "Bạn không hiểu thầy/cô giáo nói gì. Bạn nói câu nào?",
+      "options": [
+        "Je ne comprends pas.",
+        "Voici un taxi.",
+        "Comment vous vous appelez ?",
+        "C'est le sport."
+      ],
+      "answer": "Je ne comprends pas.",
+      "explanation_vi": "'Je ne comprends pas.' có nghĩa là 'Tôi không hiểu.' — câu giao tiếp lớp học cơ bản ở Leçon 0.",
+      "source_ref": "Livre L0 - Phrases utiles"
+    },
+    {
+      "id": "L0_ex_06",
+      "lesson": 0,
+      "skill_tag": "numbers_1_69",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt_fr": "Complétez la suite : onze, douze, ___, quatorze.",
+      "prompt_vi": "Điền số còn thiếu vào dãy số: 11, 12, ___, 14.",
+      "answer": "treize",
+      "accepted_variants": [
+        "treize"
+      ],
+      "explanation_vi": "11 onze, 12 douze, 13 treize, 14 quatorze.",
+      "source_ref": "Livre L0 - Les nombres"
+    },
+    {
+      "id": "L0_ex_07",
+      "lesson": 0,
+      "skill_tag": "numbers_1_69",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Écrivez en lettres le nombre : 19",
+      "prompt_vi": "Viết số 19 bằng chữ tiếng Pháp:",
+      "answer": "dix-neuf",
+      "accepted_variants": [
+        "dix-neuf"
+      ],
+      "explanation_vi": "Số 19 viết là 'dix-neuf' (có dấu gạch nối giữa 'dix' và 'neuf').",
+      "source_ref": "Livre L0 - Les nombres"
+    },
+    {
+      "id": "L0_ex_08",
+      "lesson": 0,
+      "skill_tag": "numbers_1_69",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt_fr": "Écrivez en lettres le nombre : 20",
+      "prompt_vi": "Viết số 20 bằng chữ tiếng Pháp:",
+      "answer": "vingt",
+      "accepted_variants": [
+        "vingt"
+      ],
+      "explanation_vi": "Số 20 là 'vingt' (nhớ chữ 'g' và 't' ở cuối nhưng không phát âm).",
+      "source_ref": "Livre L0 - Les nombres"
+    },
+    {
+      "id": "L0_ex_09",
+      "lesson": 0,
+      "skill_tag": "vocab_general",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Vous pouvez ___, s'il vous plaît ? (nhắc lại)",
+      "prompt_vi": "Điền động từ nguyên mẫu có nghĩa 'nhắc lại' vào câu nhờ vả:",
+      "answer": "répéter",
+      "accepted_variants": [
+        "répéter"
+      ],
+      "explanation_vi": "Mẫu câu chuẩn trong lớp: 'Vous pouvez répéter, s'il vous plaît ?' (chú ý 2 dấu sắc é).",
+      "source_ref": "Livre L0 - Phrases utiles"
+    },
+    {
+      "id": "L0_ex_10",
+      "lesson": 0,
+      "skill_tag": "vocab_general",
+      "type": "matching",
+      "difficulty": "easy",
+      "prompt_fr": "Associez les mots français et leur traduction vietnamienne.",
+      "prompt_vi": "Nối các từ vựng quốc tế tiếng Pháp với nghĩa tiếng Việt tương ứng:",
+      "pairs": [
+        {
+          "left": "un hôtel",
+          "right": "khách sạn"
+        },
+        {
+          "left": "la musique",
+          "right": "âm nhạc"
+        },
+        {
+          "left": "une photo",
+          "right": "bức ảnh"
+        },
+        {
+          "left": "la mode",
+          "right": "thời trang"
+        }
+      ],
+      "explanation_vi": "Đây là các từ quốc tế (mots transparents) rất dễ đoán nghĩa từ bài mở đầu Leçon 0.",
+      "source_ref": "Livre L0 - Mots transparents"
+    },
+    {
+      "id": "L0_ex_11",
+      "lesson": 0,
+      "skill_tag": "numbers_1_69",
+      "type": "matching",
+      "difficulty": "easy",
+      "prompt_fr": "Associez chaque chiffre à son écriture en français.",
+      "prompt_vi": "Nối mỗi chữ số với cách viết bằng chữ tiếng Pháp:",
+      "pairs": [
+        {
+          "left": "8",
+          "right": "huit"
+        },
+        {
+          "left": "12",
+          "right": "douze"
+        },
+        {
+          "left": "15",
+          "right": "quinze"
+        },
+        {
+          "left": "17",
+          "right": "dix-sept"
+        }
+      ],
+      "explanation_vi": "Nhớ phân biệt: 12 douze, 15 quinze, 17 dix-sept (có gạch nối).",
+      "source_ref": "Livre L0 - Les nombres"
+    },
+    {
+      "id": "L0_ex_12",
+      "lesson": 0,
+      "skill_tag": "numbers_1_69",
+      "type": "ordering",
+      "difficulty": "easy",
+      "prompt_fr": "Mettez les nombres du plus petit au plus grand.",
+      "prompt_vi": "Sắp xếp các số sau theo thứ tự tăng dần:",
+      "items_in_correct_order": [
+        "onze",
+        "quatorze",
+        "quinze",
+        "dix-sept",
+        "vingt"
+      ],
+      "explanation_vi": "Thứ tự đúng: onze (11) < quatorze (14) < quinze (15) < dix-sept (17) < vingt (20).",
+      "source_ref": "Livre L0 - Les nombres"
+    },
+    {
+      "id": "L0_ex_13",
+      "lesson": 0,
+      "skill_tag": "vocab_general",
+      "type": "odd_one_out",
+      "difficulty": "easy",
+      "prompt_fr": "Trouvez l'intrus.",
+      "prompt_vi": "Chọn từ khác loại trong nhóm sau:",
+      "options": [
+        "cinq",
+        "douze",
+        "seize",
+        "cinéma"
+      ],
+      "answer": "cinéma",
+      "explanation_vi": "'cinq' (5), 'douze' (12), 'seize' (16) là số đếm; 'cinéma' là danh từ chỉ điện ảnh/rạp phim.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_ex_14",
+      "lesson": 0,
+      "skill_tag": "numbers_1_69",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt_fr": "Vrai ou Faux ? En français, le nombre 15 s'écrit « cinq-dix ».",
+      "prompt_vi": "Đúng hay Sai? Trong tiếng Pháp, số 15 viết là « cinq-dix ».",
+      "answer": false,
+      "explanation_vi": "Sai (Faux). Số 15 có từ riêng là 'quinze', không ghép từ 'cinq' và 'dix'.",
+      "source_ref": "Livre L0 - Les nombres"
+    },
+    {
+      "id": "L0_ex_15",
+      "lesson": 0,
+      "skill_tag": "accent_orthographe",
+      "type": "accent_fix",
+      "difficulty": "medium",
+      "prompt_fr": "Ajoutez les accents : un cafe, un hotel, le cinema, un numero special.",
+      "prompt_vi": "Thêm dấu tiếng Pháp còn thiếu cho các từ sau:",
+      "answer": "un café, un hôtel, le cinéma, un numéro spécial.",
+      "accepted_variants": [
+        "un café, un hôtel, le cinéma, un numéro spécial"
+      ],
+      "explanation_vi": "Các từ cần dấu: café (é), hôtel (ô), cinéma (é), numéro (é), spécial (é).",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_ex_16",
+      "lesson": 0,
+      "skill_tag": "reading_dialogue",
+      "type": "ordering",
+      "difficulty": "medium",
+      "prompt_fr": "Mettez le mini-dialogue en ordre.",
+      "prompt_vi": "Sắp xếp đoạn hội thoại ngắn trong lớp học theo đúng trình tự:",
+      "items_in_correct_order": [
+        "Comment vous vous appelez ?",
+        "Je m'appelle Lucas.",
+        "Vous pouvez épeler, s'il vous plaît ?",
+        "Oui : L-U-C-A-S."
+      ],
+      "explanation_vi": "Trình tự hợp lý: Hỏi tên → Trả lời tên → Nhờ đánh vần → Đánh vần từng chữ cái.",
+      "source_ref": "Livre L0 - Phrases utiles"
+    },
+    {
+      "id": "L0_ex_17",
+      "lesson": 0,
+      "skill_tag": "phonetics",
+      "type": "mcq",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Pour épeler le prénom « JULIE », quelles lettres se prononcent [ʒi] et [y] ?",
+      "prompt_vi": "Khi đánh vần tên « JULIE » bằng tiếng Pháp, chữ cái nào đọc là [ʒi] và chữ cái nào đọc là [y]?",
+      "options": [
+        "G [ʒi] và U [y]",
+        "J [ʒi] và U [y]",
+        "J [ʒi] và I [y]",
+        "G [ʒi] và E [y]"
+      ],
+      "answer": "J [ʒi] và U [y]",
+      "explanation_vi": "Trong tiếng Pháp: J đọc là [ʒi] (còn G là [ʒe] — ngược với tiếng Anh), và U đọc tròn môi là [y].",
+      "source_ref": "Livre L0 - L'alphabet"
+    },
+    {
+      "id": "L0_ex_18",
+      "lesson": 0,
+      "skill_tag": "numbers_1_69",
+      "type": "fill_blank",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Écrivez en lettres les nombres : 14 et 17 (séparés par une virgule).",
+      "prompt_vi": "Viết bằng chữ tiếng Pháp hai số 14 và 17 (ngăn cách bằng dấu phẩy):",
+      "answer": "quatorze, dix-sept",
+      "accepted_variants": [
+        "quatorze, dix-sept",
+        "quatorze , dix-sept"
+      ],
+      "explanation_vi": "14 có từ riêng là 'quatorze'; từ 17 đến 19 ghép với gạch nối: 'dix-sept'.",
+      "source_ref": "Livre L0 - Les nombres"
+    },
+    {
+      "id": "L0_ex_19",
+      "lesson": 0,
+      "skill_tag": "vocab_general",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Pardon, je ne ___ pas. Vous pouvez ___, s'il vous plaît ? (hiểu / đánh vần)",
+      "prompt_vi": "Điền 2 động từ còn thiếu vào cặp câu giao tiếp lớp học (ngăn cách bằng dấu phẩy):",
+      "answer": "comprends, épeler",
+      "accepted_variants": [
+        "comprends, épeler",
+        "comprends , épeler"
+      ],
+      "explanation_vi": "Hai câu lớp học chuẩn Leçon 0: 'Je ne comprends pas.' (nhớ chữ s cuối 'comprends') và 'Vous pouvez épeler, s'il vous plaît ?'.",
+      "source_ref": "Livre L0 - Phrases utiles"
+    },
+    {
+      "id": "L0_ex_20",
+      "lesson": 0,
+      "skill_tag": "accent_orthographe",
+      "type": "accent_fix",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Ajoutez les accents et les majuscules : vous pouvez repeter, s'il vous plait ? — oui, c'est un guide special sur le cinema.",
+      "prompt_vi": "Thêm dấu tiếng Pháp và viết hoa đúng chuẩn cho đoạn đối thoại sau:",
+      "answer": "Vous pouvez répéter, s'il vous plaît ? — Oui, c'est un guide spécial sur le cinéma.",
+      "accepted_variants": [
+        "Vous pouvez répéter, s'il vous plaît ? — Oui, c'est un guide spécial sur le cinéma",
+        "Vous pouvez répéter, s'il vous plaît ? - Oui, c'est un guide spécial sur le cinéma."
+      ],
+      "explanation_vi": "Các chữ cần dấu: répéter (é, é), plaît (î), spécial (é), cinéma (é); viết hoa đầu câu 'Vous' và 'Oui'.",
+      "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_ex_21",
+      "lesson": 0,
+      "skill_tag": "numbers_1_69",
+      "type": "odd_one_out",
+      "difficulty": "medium",
+      "prompt_fr": "Trouvez l'intrus (attention à l'écriture des nombres).",
+      "prompt_vi": "Chọn số viết SAI chính tả tiếng Pháp trong các lựa chọn sau:",
+      "options": [
+        "treize",
+        "quinze",
+        "dix-sept",
+        "dix-six"
+      ],
+      "answer": "dix-six",
+      "explanation_vi": "'dix-six' là cách viết sai — số 16 trong tiếng Pháp phải viết là 'seize'.",
+      "source_ref": "Livre L0 - Les nombres"
+    },
+    {
+      "id": "L0_ex_22",
+      "lesson": 0,
+      "skill_tag": "vocab_general",
+      "type": "matching",
+      "difficulty": "easy",
+      "prompt_fr": "Associez les mots transparents du magazine (Livre p. 12) à leur sens.",
+      "prompt_vi": "Nối các từ quốc tế trên trang tạp chí mở đầu sách giáo khoa với nghĩa tiếng Việt:",
+      "pairs": [
+        {
+          "left": "la beauté",
+          "right": "sắc đẹp"
+        },
+        {
+          "left": "le rock",
+          "right": "nhạc rock"
+        },
+        {
+          "left": "le guide",
+          "right": "sách hướng dẫn"
+        },
+        {
+          "left": "une interview",
+          "right": "cuộc phỏng vấn"
+        }
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 0 (trang 12): đây là những từ vựng quốc tế (mots transparents) xuất hiện ngay trên trang bìa các tạp chí.",
+      "source_ref": "Livre L0 - p.12, Ex.1"
+    },
+    {
+      "id": "L0_ex_23",
+      "lesson": 0,
+      "skill_tag": "phonetics",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Dans le dialogue du livre (p. 12) : « Maxime Joubert. — Oui : J - O - U - B - E - R - T. » Quelle question pose-t-on avant ?",
+      "prompt_vi": "Theo Livre de l'élève — Leçon 0 (trang 12), hoàn thành câu nhờ đánh vần: « Vous pouvez ___, s'il vous plaît ? »",
+      "answer": "épeler",
+      "accepted_variants": [
+        "épeler"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 0 (trang 12): khi chưa nghe rõ tên (như họ Joubert), ta hỏi 'Vous pouvez épeler, s'il vous plaît ?'.",
+      "source_ref": "Livre L0 - p.12, Ex.3"
+    },
+    {
+      "id": "L0_ex_24",
+      "lesson": 0,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "svg_preset": "cafe",
+      "image_caption_vi": "Tách cà phê nóng (danh từ giống đực — điền kèm mạo từ 'un' hoặc 'le')",
+      "prompt_fr": "Regardez l'image et écrivez le mot en français (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết từ tiếng Pháp kèm mạo từ (có dấu):",
+      "answer": "un café",
+      "accepted_variants": [
+        "un café",
+        "le café"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 0: 'un café' (danh từ giống đực, nhớ dấu sắc é).",
+      "source_ref": "Livre L0 - p.12"
+    },
+    {
+      "id": "L0_ex_25",
+      "lesson": 0,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "svg_preset": "hotel",
+      "image_caption_vi": "Tòa nhà khách sạn có biển chữ H (danh từ giống đực — chú ý dấu mũ ô)",
+      "prompt_fr": "Regardez l'image et écrivez le mot en français (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết từ tiếng Pháp kèm mạo từ (chú ý dấu mũ ô):",
+      "answer": "un hôtel",
+      "accepted_variants": [
+        "un hôtel",
+        "l'hôtel"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 0: 'un hôtel' / 'l'hôtel' (chữ h câm và chữ ô có dấu mũ).",
+      "source_ref": "Livre L0 - p.12"
+    },
+    {
+      "id": "L0_ex_26",
+      "lesson": 0,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "svg_preset": "taxi",
+      "image_caption_vi": "Xe taxi màu vàng (danh từ giống đực)",
+      "prompt_fr": "Regardez l'image et écrivez le mot en français (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết từ tiếng Pháp kèm mạo từ:",
+      "answer": "un taxi",
+      "accepted_variants": [
+        "un taxi",
+        "le taxi"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 0: 'un taxi' / 'le taxi' (giống đực).",
+      "source_ref": "Livre L0 - p.12"
+    },
+    {
+      "id": "L0_ex_27",
+      "lesson": 0,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "cinema",
+      "image_caption_vi": "Cuộn phim / rạp chiếu phim (danh từ giống đực — nhớ dấu sắc é)",
+      "prompt_fr": "Regardez l'image et écrivez le mot en français (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết từ tiếng Pháp kèm mạo từ:",
+      "answer": "le cinéma",
+      "accepted_variants": [
+        "le cinéma",
+        "un cinéma"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 0: 'le cinéma' / 'un cinéma' (nhớ dấu sắc é).",
+      "source_ref": "Livre L0 - p.12"
+    },
+    {
+      "id": "L0_ex_28",
+      "lesson": 0,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "svg_preset": "photo",
+      "image_caption_vi": "Bức ảnh chụp phong cảnh (danh từ giống cái)",
+      "prompt_fr": "Regardez l'image et écrivez le mot en français (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết từ tiếng Pháp kèm mạo từ:",
+      "answer": "une photo",
+      "accepted_variants": [
+        "une photo",
+        "la photo"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 0: 'une photo' / 'la photo' (danh từ giống cái).",
+      "source_ref": "Livre L0 - p.12"
+    }
+  ]
+}

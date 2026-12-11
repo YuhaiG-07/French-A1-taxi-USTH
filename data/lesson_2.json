@@ -1,0 +1,879 @@
+{
+  "lesson_id": 2,
+  "unit": 1,
+  "title_fr": "Leçon 2 : Qui est-ce ?",
+  "title_vi": "Bài 2: Nhận diện, Nghề nghiệp & Quốc gia",
+  "objectives": [
+    "Hỏi và giới thiệu nghề nghiệp, quốc tịch, nơi ở của một người (Qui est-ce ? / Il habite à...).",
+    "Sử dụng đúng mạo từ xác định số ít: le, la, l'.",
+    "Nắm vững quy tắc giống đực / giống cái của danh từ chỉ nghề nghiệp (bao gồm các danh từ bất biến như secrétaire, dentiste, photographe, và professeur luôn giống đực).",
+    "Dùng chính xác giới từ địa lý: en (nước giống cái/nguyên âm), au (nước giống đực), à (thành phố)."
+  ],
+  "phonetics_focus": {
+    "topic_fr": "La syllabation et l'enchaînement",
+    "topic_vi": "Tách âm tiết và nối âm tiết liền mạch",
+    "tips_vi": "Các âm tiết trong tiếng Pháp có độ dài đều nhau và ưu tiên kết thúc bằng nguyên âm. Phụ âm cuối của từ trước khi đọc thường nối sang nguyên âm đầu của từ sau (enchaînement) tạo thành âm tiết mới: 'Vous êtes étudiante' tách thành [vu / zɛt / e / ty / djɑ̃t].",
+    "examples": [
+      "Vou-sêtes é-tu-dian-te. (4–5 âm tiết đều nhau)",
+      "Il ha-bi-te à Pa-ris. (âm t của habite nối sang à)",
+      "U-ne as-sis-tan-te i-ta-lien-ne."
+    ]
+  },
+  "audio_tracks": [],
+  "vocabulary": [
+    {
+      "id": "L2_voc_01",
+      "term_fr": "un professeur",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "giáo viên / giáo sư (trong SGK L2 luôn dùng giống đực)",
+      "ipa": "/œ̃ pʁɔ.fe.sœʁ/",
+      "example_fr": "Madame Leblanc est professeur de français.",
+      "example_vi": "Bà Leblanc là giáo viên tiếng Pháp.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_02",
+      "term_fr": "un directeur",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "giám đốc (nam)",
+      "ipa": "/œ̃ di.ʁɛk.tœʁ/",
+      "example_fr": "C'est le directeur de l'institut.",
+      "example_vi": "Đây là giám đốc của học viện.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_voc_03",
+      "term_fr": "une directrice",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "giám đốc (nữ)",
+      "ipa": "/yn di.ʁɛk.tʁis/",
+      "example_fr": "La directrice s'appelle Claire.",
+      "example_vi": "Nữ giám đốc tên là Claire.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_voc_04",
+      "term_fr": "un assistant",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "trợ lý (nam)",
+      "ipa": "/œ̃.n‿a.sis.tɑ̃/",
+      "example_fr": "Il est assistant commercial.",
+      "example_vi": "Anh ấy là trợ lý thương mại.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_05",
+      "term_fr": "une assistante",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "trợ lý (nữ)",
+      "ipa": "/y.n‿a.sis.tɑ̃t/",
+      "example_fr": "L'assistante est japonaise.",
+      "example_vi": "Cô trợ lý là người Nhật.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_06",
+      "term_fr": "un secrétaire",
+      "article": "un",
+      "gender": "m/f",
+      "pos": "noun",
+      "meaning_vi": "thư ký (nam hoặc nữ dùng chung dạng, đổi mạo từ le/la)",
+      "ipa": "/œ̃ sə.kʁe.tɛʁ/",
+      "example_fr": "La secrétaire travaille à l'institut.",
+      "example_vi": "Cô thư ký làm việc tại học viện.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_07",
+      "term_fr": "un dentiste",
+      "article": "un",
+      "gender": "m/f",
+      "pos": "noun",
+      "meaning_vi": "nha sĩ (nam/nữ viết giống nhau: le/la dentiste)",
+      "ipa": "/œ̃ dɑ̃.tist/",
+      "example_fr": "La dentiste habite à Bruxelles.",
+      "example_vi": "Nữ nha sĩ sống ở Bruxelles.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_voc_08",
+      "term_fr": "un photographe",
+      "article": "un",
+      "gender": "m/f",
+      "pos": "noun",
+      "meaning_vi": "nhiếp ảnh gia (nam/nữ viết giống nhau: le/la photographe)",
+      "ipa": "/œ̃ fɔ.tɔ.ɡʁaf/",
+      "example_fr": "Mario est photographe.",
+      "example_vi": "Mario là nhiếp ảnh gia.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_09",
+      "term_fr": "un cours",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "khóa học / tiết học",
+      "ipa": "/œ̃ kuʁ/",
+      "example_fr": "C'est le cours d'allemand.",
+      "example_vi": "Đây là lớp học tiếng Đức.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_10",
+      "term_fr": "un institut",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "học viện / viện nghiên cứu",
+      "ipa": "/œ̃.n‿ɛ̃s.ti.ty/",
+      "example_fr": "L'institut est à Paris.",
+      "example_vi": "Học viện ở Paris.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_11",
+      "term_fr": "un bureau",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "văn phòng / bàn làm việc",
+      "ipa": "/œ̃ by.ʁo/",
+      "example_fr": "Le directeur est dans le bureau.",
+      "example_vi": "Giám đốc đang ở trong văn phòng.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_12",
+      "term_fr": "un badge",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "thẻ đeo / phù hiệu",
+      "ipa": "/œ̃ badʒ/",
+      "example_fr": "Voici le badge de Claudia.",
+      "example_vi": "Đây là thẻ đeo của Claudia.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_13",
+      "term_fr": "une carte de visite",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "danh thiếp",
+      "ipa": "/yn kaʁt də vi.zit/",
+      "example_fr": "C'est la carte de visite de Jun.",
+      "example_vi": "Đây là danh thiếp của Jun.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_voc_14",
+      "term_fr": "un rendez-vous",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "cuộc hẹn",
+      "ipa": "/œ̃ ʁɑ̃.de.vu/",
+      "example_fr": "J'ai un rendez-vous avec le directeur.",
+      "example_vi": "Tôi có một cuộc hẹn với giám đốc.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_15",
+      "term_fr": "un thé",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "trà",
+      "ipa": "/œ̃ te/",
+      "example_fr": "Un café ou un thé ?",
+      "example_vi": "Một ly cà phê hay một tách trà?",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_16",
+      "term_fr": "un poste téléphonique",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "số máy lẻ điện thoại nội bộ",
+      "ipa": "/œ̃ pɔst te.le.fɔ.nik/",
+      "example_fr": "Le poste téléphonique est le 14.",
+      "example_vi": "Số máy lẻ điện thoại là 14.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_17",
+      "term_fr": "habiter",
+      "article": null,
+      "gender": null,
+      "pos": "verb",
+      "meaning_vi": "sống, cư trú",
+      "ipa": "/a.bi.te/",
+      "example_fr": "J'habite à Paris, en France.",
+      "example_vi": "Tôi sống ở Paris, nước Pháp.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_18",
+      "term_fr": "sympa",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "dễ mến, thân thiện (bất biến ở số ít)",
+      "ipa": "/sɛ̃.pa/",
+      "example_fr": "Elle est sympa.",
+      "example_vi": "Cô ấy thật dễ mến.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_19",
+      "term_fr": "belge",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "(thuộc) Bỉ / người Bỉ (đực và cái giống nhau)",
+      "ipa": "/bɛlʒ/",
+      "example_fr": "Julie est belge.",
+      "example_vi": "Julie là người Bỉ.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_voc_20",
+      "term_fr": "japonais / japonaise",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "(thuộc) Nhật Bản / người Nhật",
+      "ipa": "/ʒa.pɔ.nɛ/ ; /ʒa.pɔ.nɛz/",
+      "example_fr": "Jun est japonais. Yumi est japonaise.",
+      "example_vi": "Jun là người Nhật. Yumi là người Nhật.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_21",
+      "term_fr": "chinois / chinoise",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "(thuộc) Trung Quốc / người Trung Quốc",
+      "ipa": "/ʃi.nwa/ ; /ʃi.nwaz/",
+      "example_fr": "Li est chinois. Mei est chinoise.",
+      "example_vi": "Li là người Trung Quốc. Mei là người Trung Quốc.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_22",
+      "term_fr": "la France",
+      "article": "la",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "nước Pháp (giống cái → en France)",
+      "ipa": "/la fʁɑ̃s/",
+      "example_fr": "Paris est en France.",
+      "example_vi": "Paris ở nước Pháp.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_23",
+      "term_fr": "le Japon",
+      "article": "le",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "nước Nhật Bản (giống đực → au Japon)",
+      "ipa": "/lə ʒa.pɔ̃/",
+      "example_fr": "Tokyo est au Japon.",
+      "example_vi": "Tokyo ở Nhật Bản.",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_voc_24",
+      "term_fr": "l'Italie",
+      "article": "l'",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "nước Ý (bắt đầu bằng nguyên âm → en Italie)",
+      "ipa": "/li.ta.li/",
+      "example_fr": "Rome est en Italie.",
+      "example_vi": "Rome ở nước Ý.",
+      "source_ref": "Livre L2"
+    }
+  ],
+  "grammar_points": [
+    {
+      "id": "L2_gr_01",
+      "title_fr": "Les articles définis au singulier : le, la, l'",
+      "title_vi": "Mạo từ xác định số ít: le, la, l'",
+      "rule_vi": "Dùng 'le' trước danh từ giống đực bắt đầu bằng phụ âm (le bureau, le Japon). Dùng 'la' trước danh từ giống cái bắt đầu bằng phụ âm (la France, la secrétaire). Bắt buộc rút gọn thành 'l'' trước mọi danh từ số ít (cả đực và cái) bắt đầu bằng nguyên âm (a, e, i, o, u, y) hoặc h câm (l'étudiant, l'étudiante, l'institut, l'hôtel).",
+      "common_trap_vi": "Quên rút gọn thành l' (viết 'la étudiante' hoặc 'le hôtel' là sai chính tả tiếng Pháp).",
+      "examples": [
+        {
+          "fr": "le directeur / la directrice",
+          "vi": "ông giám đốc / bà giám đốc"
+        },
+        {
+          "fr": "l'étudiant / l'étudiante",
+          "vi": "nam sinh viên / nữ sinh viên"
+        },
+        {
+          "fr": "l'institut / l'hôtel",
+          "vi": "học viện / khách sạn"
+        }
+      ]
+    },
+    {
+      "id": "L2_gr_02",
+      "title_fr": "Le féminin des noms de professions",
+      "title_vi": "Giống đực và giống cái của danh từ nghề nghiệp",
+      "rule_vi": "1) Quy tắc chung: thêm '-e' (un assistant → une assistante, un étudiant → une étudiante). 2) Đuôi '-teur' đổi thành '-trice' (un directeur → une directrice). 3) Đuôi '-e' giữ nguyên cả 2 giống, chỉ đổi mạo từ (le/la secrétaire, le/la dentiste, le/la photographe). 4) Danh từ 'le professeur' luôn dùng dạng giống đực trong L2. Lưu ý: khi nói nghề nghiệp trực tiếp sau 'être', không dùng mạo từ (Elle est photographe).",
+      "common_trap_vi": "Thêm mạo từ sau động từ 'être' khi nói nghề nghiệp (*Il est un dentiste* là sai; phải nói *Il est dentiste* hoặc *C'est un dentiste*).",
+      "examples": [
+        {
+          "fr": "Il est directeur. / Elle est directrice.",
+          "vi": "Anh ấy là giám đốc. / Cô ấy là giám đốc."
+        },
+        {
+          "fr": "Mario est photographe. / Claire est secrétaire.",
+          "vi": "Mario là nhiếp ảnh gia. / Claire là thư ký."
+        },
+        {
+          "fr": "Madame Dupont est professeur.",
+          "vi": "Bà Dupont là giáo viên."
+        }
+      ]
+    },
+    {
+      "id": "L2_gr_03",
+      "title_fr": "Les prépositions avec les pays et les villes : en, au, à",
+      "title_vi": "Giới từ đi với tên quốc gia và thành phố: en, au, à",
+      "rule_vi": "• Dùng 'à' trước tên thành phố (à Paris, à Tokyo, à Bruxelles, à Genève, à Rome). • Dùng 'en' trước tên quốc gia giống cái (thường kết thúc bằng -e: en France, en Belgique, en Suisse, en Chine, en Pologne) hoặc quốc gia bắt đầu bằng nguyên âm (en Italie, en Espagne, en Allemagne, en Autriche). • Dùng 'au' trước tên quốc gia giống đực bắt đầu bằng phụ âm (au Japon, au Canada, au Mexique, au Portugal, au Sénégal, au Brésil).",
+      "common_trap_vi": "'le Mexique' kết thúc bằng -e nhưng là giống đực nên phải dùng 'au Mexique' (không dùng 'en Mexique'). Ngược lại 'en Italie / en Espagne' luôn dùng 'en'.",
+      "examples": [
+        {
+          "fr": "J'habite à Paris, en France.",
+          "vi": "Tôi sống ở Paris, nước Pháp."
+        },
+        {
+          "fr": "Jun habite à Tokyo, au Japon.",
+          "vi": "Jun sống ở Tokyo, nước Nhật Bản."
+        },
+        {
+          "fr": "Carlos habite au Mexique et Sofia habite en Italie.",
+          "vi": "Carlos sống ở Mexico và Sofia sống ở Ý."
+        }
+      ]
+    },
+    {
+      "id": "L2_gr_04",
+      "title_fr": "Le verbe « habiter » (groupe 1) et la carte de visite",
+      "title_vi": "Động từ « habiter » (nhóm 1) và cách đọc danh thiếp",
+      "rule_vi": "Động từ nhóm 1 tận cùng bằng '-er' chia theo ngôi số ít và vous: j'habite (chữ h câm nên je rút gọn thành j'), tu habites, il/elle habite, vous habitez. Khi đọc danh thiếp (carte de visite), ta có thể nhận diện họ tên, chức danh, tên học viện/công ty và địa chỉ liên hệ.",
+      "common_trap_vi": "Quên rút gọn 'je habite' thành 'j'habite' (sai chính tả vì h câm trong habiter).",
+      "examples": [
+        {
+          "fr": "J'habite à Bruxelles, en Belgique.",
+          "vi": "Tôi sống ở Bruxelles, nước Bỉ."
+        },
+        {
+          "fr": "Tu habites à Madrid ?",
+          "vi": "Bạn sống ở Madrid à?"
+        },
+        {
+          "fr": "Vous habitez à Genève, en Suisse.",
+          "vi": "Ông/Bà sống ở Genève, Thụy Sĩ."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2_ex_01",
+      "lesson": 2,
+      "skill_tag": "country_preposition",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Jun habite à Tokyo, ___ Japon.",
+      "prompt_vi": "Chọn giới từ đúng trước quốc gia 'le Japon':",
+      "options": [
+        "en",
+        "au",
+        "à",
+        "dans"
+      ],
+      "answer": "au",
+      "explanation_vi": "'le Japon' là quốc gia giống đực bắt đầu bằng phụ âm → dùng giới từ 'au' (au Japon).",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_ex_02",
+      "lesson": 2,
+      "skill_tag": "country_preposition",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Diego est mexicain. Il habite ___ Mexique.",
+      "prompt_vi": "Chọn giới từ đúng trước quốc gia 'le Mexique' (lưu ý ngoại lệ):",
+      "options": [
+        "en",
+        "au",
+        "à",
+        "la"
+      ],
+      "answer": "au",
+      "explanation_vi": "Mặc dù kết thúc bằng -e, 'le Mexique' là danh từ giống đực nên phải dùng 'au Mexique'.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_ex_03",
+      "lesson": 2,
+      "skill_tag": "country_preposition",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Claudia habite ___ Rome, ___ Italie.",
+      "prompt_vi": "Chọn cặp giới từ đúng cho thành phố Rome và nước Ý (l'Italie):",
+      "options": [
+        "en / à",
+        "à / en",
+        "à / au",
+        "au / en"
+      ],
+      "answer": "à / en",
+      "explanation_vi": "Trước thành phố dùng 'à' (à Rome). Trước quốc gia bắt đầu bằng nguyên âm dùng 'en' (en Italie).",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_ex_04",
+      "lesson": 2,
+      "skill_tag": "article_choice",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Voici ___ assistante du directeur.",
+      "prompt_vi": "Chọn mạo từ xác định đúng trước danh từ 'assistante':",
+      "options": [
+        "la",
+        "le",
+        "l'",
+        "un"
+      ],
+      "answer": "l'",
+      "explanation_vi": "'assistante' bắt đầu bằng nguyên âm 'a', nên mạo từ xác định 'la' phải rút gọn thành 'l''.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_ex_05",
+      "lesson": 2,
+      "skill_tag": "gender_agreement",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Julie est ___ et elle est ___.",
+      "prompt_vi": "Chọn cặp từ chỉ quốc tịch Bỉ và nghề nghiệp thư ký cho Julie:",
+      "options": [
+        "belge / secrétaire",
+        "belge / secrétaresse",
+        "belge / un secrétaire",
+        "belgienne / secrétaire"
+      ],
+      "answer": "belge / secrétaire",
+      "explanation_vi": "'belge' và 'secrétaire' là tính từ/danh từ bất biến (đực và cái giống nhau), và không dùng mạo từ sau 'être' khi nói nghề nghiệp.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_ex_06",
+      "lesson": 2,
+      "skill_tag": "article_choice",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt_fr": "Complétez avec le, la ou l' : ___ institut et ___ carte de visite.",
+      "prompt_vi": "Điền 2 mạo từ xác định thích hợp (ngăn cách bằng dấu phẩy):",
+      "answer": "l', la",
+      "accepted_variants": [
+        "l', la",
+        "l',la"
+      ],
+      "explanation_vi": "'institut' bắt đầu bằng nguyên âm 'i' → 'l'institut'. 'carte' là giống cái → 'la carte de visite'.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_ex_07",
+      "lesson": 2,
+      "skill_tag": "vocab_general",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt_fr": "___ à Varsovie, en Pologne. (je + habiter)",
+      "prompt_vi": "Chia động từ 'habiter' với ngôi 'je' ở thì hiện tại (chú ý rút gọn trước h câm):",
+      "answer": "J'habite",
+      "accepted_variants": [
+        "j'habite",
+        "J'habite"
+      ],
+      "explanation_vi": "Vì chữ 'h' trong 'habiter' là h câm, 'je' bắt buộc rút gọn thành 'j'': J'habite.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_ex_08",
+      "lesson": 2,
+      "skill_tag": "gender_agreement",
+      "type": "transform",
+      "difficulty": "medium",
+      "prompt_fr": "Mettez au masculin : C'est la directrice chinoise.",
+      "prompt_vi": "Chuyển câu sau sang giống đực:",
+      "answer": "C'est le directeur chinois.",
+      "accepted_variants": [
+        "C'est le directeur chinois"
+      ],
+      "explanation_vi": "la → le ; directrice (-trice) → directeur (-teur) ; chinoise → chinois.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_ex_09",
+      "lesson": 2,
+      "skill_tag": "gender_agreement",
+      "type": "transform",
+      "difficulty": "medium",
+      "prompt_fr": "Mettez au féminin : C'est l'assistant japonais.",
+      "prompt_vi": "Chuyển câu sau sang giống cái:",
+      "answer": "C'est l'assistante japonaise.",
+      "accepted_variants": [
+        "C'est l'assistante japonaise"
+      ],
+      "explanation_vi": "l' giữ nguyên trước nguyên âm 'a'; assistant → assistante ; japonais → japonaise.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_ex_10",
+      "lesson": 2,
+      "skill_tag": "country_preposition",
+      "type": "matching",
+      "difficulty": "easy",
+      "prompt_fr": "Associez chaque ville à son pays avec la bonne préposition.",
+      "prompt_vi": "Nối mỗi thành phố với quốc gia và giới từ đúng:",
+      "pairs": [
+        {
+          "left": "à Lisbonne",
+          "right": "au Portugal"
+        },
+        {
+          "left": "à Vienne",
+          "right": "en Autriche"
+        },
+        {
+          "left": "à Dakar",
+          "right": "au Sénégal"
+        },
+        {
+          "left": "à Genève",
+          "right": "en Suisse"
+        }
+      ],
+      "explanation_vi": "Portugal, Sénégal là giống đực (au); Autriche bắt đầu bằng nguyên âm (en); Suisse là giống cái (en).",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_ex_11",
+      "lesson": 2,
+      "skill_tag": "reading_dialogue",
+      "type": "ordering",
+      "difficulty": "medium",
+      "prompt_fr": "Mettez le dialogue en ordre.",
+      "prompt_vi": "Sắp xếp đoạn hội thoại hỏi thăm danh tính theo đúng trình tự:",
+      "items_in_correct_order": [
+        "Qui est-ce ?",
+        "C'est Julie Dominique.",
+        "Julie, c'est son prénom ?",
+        "Oui, et Dominique, c'est son nom.",
+        "Elle est française ?",
+        "Non, elle est belge. Elle habite à Bruxelles."
+      ],
+      "explanation_vi": "Trình tự logic: Hỏi là ai → Trả lời họ tên → Xác nhận tên/họ → Hỏi quốc tịch → Đính chính quốc tịch và nơi ở.",
+      "source_ref": "Cahier L2 - Ex.6"
+    },
+    {
+      "id": "L2_ex_12",
+      "lesson": 2,
+      "skill_tag": "vocab_general",
+      "type": "odd_one_out",
+      "difficulty": "easy",
+      "prompt_fr": "Trouvez l'intrus.",
+      "prompt_vi": "Chọn từ khác loại trong nhóm sau:",
+      "options": [
+        "dentiste",
+        "secrétaire",
+        "photographe",
+        "rendez-vous"
+      ],
+      "answer": "rendez-vous",
+      "explanation_vi": "'dentiste', 'secrétaire', 'photographe' là danh từ chỉ nghề nghiệp; 'rendez-vous' nghĩa là cuộc hẹn.",
+      "source_ref": "Cahier L2 - Ex.2"
+    },
+    {
+      "id": "L2_ex_13",
+      "lesson": 2,
+      "skill_tag": "reading_dialogue",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt_fr": "Carte de visite : « Claire Moreau — Directrice, Institut Francophonie, 12 rue Victor-Hugo, Genève, Suisse ». Vrai ou Faux ? Claire habite en France.",
+      "prompt_vi": "Đọc danh thiếp trên. Đúng hay Sai? Claire sống ở Pháp.",
+      "answer": false,
+      "explanation_vi": "Sai (Faux). Trên danh thiếp ghi Genève, Suisse (Thụy Sĩ), nên Claire sống 'en Suisse'.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_ex_14",
+      "lesson": 2,
+      "skill_tag": "accent_orthographe",
+      "type": "accent_fix",
+      "difficulty": "medium",
+      "prompt_fr": "Ajoutez les accents : la secretaire a un the au bureau et le poste telephonique est la.",
+      "prompt_vi": "Thêm dấu tiếng Pháp và viết hoa đầu câu cho câu sau:",
+      "answer": "La secrétaire a un thé au bureau et le poste téléphonique est là.",
+      "accepted_variants": [
+        "La secrétaire a un thé au bureau et le poste téléphonique est là"
+      ],
+      "explanation_vi": "Các từ cần dấu: secrétaire (é), thé (é), téléphonique (é, é), là (à). Viết hoa đầu câu 'La'.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_ex_15",
+      "lesson": 2,
+      "skill_tag": "country_preposition",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Carlos habite à Barcelone, ___ Espagne.",
+      "prompt_vi": "Điền giới từ đúng trước quốc gia 'l'Espagne':",
+      "answer": "en",
+      "accepted_variants": [
+        "en"
+      ],
+      "explanation_vi": "'l'Espagne' bắt đầu bằng nguyên âm 'E' (và là giống cái) nên luôn dùng giới từ 'en' (en Espagne).",
+      "source_ref": "Livre L2"
+    },
+    {
+      "id": "L2_ex_16",
+      "lesson": 2,
+      "skill_tag": "phonetics",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt_fr": "Vrai ou Faux ? En français, la consonne finale d'un mot s'enchaîne souvent avec la voyelle du mot suivant : « il habite à Paris ».",
+      "prompt_vi": "Đúng hay Sai? Trong tiếng Pháp, phụ âm cuối của một từ thường nối liền sang nguyên âm đầu của từ tiếp theo (enchaînement).",
+      "answer": true,
+      "explanation_vi": "Đúng (Vrai). Hiện tượng nối âm tiết (enchaînement) giúp câu tiếng Pháp trôi chảy và đều âm tiết.",
+      "source_ref": "Livre L2 - Prononcez"
+    },
+    {
+      "id": "L2_ex_17",
+      "lesson": 2,
+      "skill_tag": "country_preposition",
+      "type": "mcq",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Linh habite à Hanoi, ___ Vietnam, et John habite ___ États-Unis.",
+      "prompt_vi": "[Ví dụ bổ sung] Chọn cặp giới từ địa lý đúng trước 'Vietnam' (đực ít) và 'États-Unis' (số nhiều):",
+      "options": [
+        "en / aux",
+        "au / aux",
+        "au / en",
+        "à / au"
+      ],
+      "answer": "au / aux",
+      "explanation_vi": "[Ví dụ bổ sung] 'le Vietnam' là quốc gia giống đực số ít → 'au Vietnam'; 'les États-Unis' là danh từ số nhiều → 'aux États-Unis' (à + les = aux).",
+      "source_ref": "Cahier L1 & L2 [Ví dụ bổ sung]"
+    },
+    {
+      "id": "L2_ex_18",
+      "lesson": 2,
+      "skill_tag": "country_preposition",
+      "type": "fill_blank",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Hans habite ___ Vienne, ___ Autriche, et Carlos habite ___ Mexico, ___ Mexique.",
+      "prompt_vi": "Điền 4 giới từ địa lý (à / en / au) thích hợp (ngăn cách bằng dấu phẩy):",
+      "answer": "à, en, à, au",
+      "accepted_variants": [
+        "à, en, à, au",
+        "à , en , à , au"
+      ],
+      "explanation_vi": "Thành phố (Vienne, Mexico) dùng 'à'; 'l'Autriche' (nguyên âm) dùng 'en'; 'le Mexique' (giống đực ngoại lệ đuôi -e) dùng 'au'.",
+      "source_ref": "Livre & Cahier L2"
+    },
+    {
+      "id": "L2_ex_19",
+      "lesson": 2,
+      "skill_tag": "article_choice",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Quelle série d'articles définis est 100 % correcte devant : étudiante, secrétaire, institut, professeur ?",
+      "prompt_vi": "Chọn dãy mạo từ xác định đúng 100% cho 4 danh từ (nữ sinh viên, nữ thư ký, học viện, giáo viên):",
+      "options": [
+        "la / la / le / le",
+        "l' / la / l' / le",
+        "l' / le / l' / la",
+        "la / l' / l' / le"
+      ],
+      "answer": "l' / la / l' / le",
+      "explanation_vi": "étudiante (nguyên âm) → l'; secrétaire (nữ, phụ âm) → la; institut (nguyên âm) → l'; professeur (luôn giống đực ở L2) → le.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_ex_20",
+      "lesson": 2,
+      "skill_tag": "gender_agreement",
+      "type": "transform",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Mettez au masculin : C'est la photographe belge. Elle est sympa.",
+      "prompt_vi": "Chuyển câu sau sang giống đực (chú ý các từ bất biến):",
+      "answer": "C'est le photographe belge. Il est sympa.",
+      "accepted_variants": [
+        "C'est le photographe belge. Il est sympa"
+      ],
+      "explanation_vi": "'photographe', 'belge' và 'sympa' giữ nguyên dạng cho cả nam và nữ; chỉ đổi la → le và Elle → Il.",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_ex_21",
+      "lesson": 2,
+      "skill_tag": "reading_dialogue",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt_fr": "Carte de visite : « Kenji Sato — Assistant commercial, Institut Tokyo-Paris, Tokyo, Japon ». Vrai ou Faux ? On dit : « Kenji habite à Tokyo, en Japon. »",
+      "prompt_vi": "Đọc danh thiếp trên. Đúng hay Sai? Câu « Kenji habite à Tokyo, en Japon. » viết đúng ngữ pháp.",
+      "answer": false,
+      "explanation_vi": "Sai (Faux). 'le Japon' là quốc gia giống đực nên phải nói 'au Japon' (không dùng 'en Japon').",
+      "source_ref": "Cahier L2"
+    },
+    {
+      "id": "L2_ex_22",
+      "lesson": 2,
+      "skill_tag": "article_choice",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Complétez avec le, la ou l' (Cahier L2 - Ex.3) : ___ professeur d'allemand est une femme, et ___ amie de Sandra est dentiste.",
+      "prompt_vi": "Theo Cahier d'exercices — Leçon 2 (Ex.3), điền mạo từ xác định đúng (ngăn cách bằng dấu phẩy):",
+      "answer": "le, l'",
+      "accepted_variants": [
+        "le, l'",
+        "le , l'",
+        "Le, l'"
+      ],
+      "explanation_vi": "Theo Cahier d'exercices — Leçon 2 (trang 7, Ex.3): 'professeur' luôn dùng giống đực (le professeur), còn 'amie' bắt đầu bằng nguyên âm nên rút gọn thành l' (l'amie).",
+      "source_ref": "Cahier L2 - p.7, Ex.3"
+    },
+    {
+      "id": "L2_ex_23",
+      "lesson": 2,
+      "skill_tag": "reading_dialogue",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Carte de visite (Cahier L2 - Ex.7) : « Anna Angelini — Via Bogino, 5 — 00186 Rome (Italie) ». Complétez : Anna Angelini est italienne. Elle habite ___ Rome, ___ Italie.",
+      "prompt_vi": "Theo Cahier d'exercices — Leçon 2 (Ex.7), điền giới từ thành phố và quốc gia (ngăn cách bằng dấu phẩy):",
+      "answer": "à, en",
+      "accepted_variants": [
+        "à, en",
+        "à , en"
+      ],
+      "explanation_vi": "Theo Cahier d'exercices — Leçon 2 (trang 8, Ex.7): trước thành phố dùng 'à' (à Rome), trước quốc gia bắt đầu bằng nguyên âm dùng 'en' (en Italie).",
+      "source_ref": "Cahier L2 - p.8, Ex.7"
+    },
+    {
+      "id": "L2_ex_24",
+      "lesson": 2,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "svg_preset": "flag_france",
+      "image_caption_vi": "Quốc kỳ ba màu Xanh - Trắng - Đỏ và Tháp Eiffel (tên quốc gia kèm mạo từ xác định)",
+      "prompt_fr": "Regardez l'image et écrivez le nom du pays (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết tên quốc gia bằng tiếng Pháp kèm mạo từ:",
+      "answer": "la France",
+      "accepted_variants": [
+        "la France",
+        "France"
+      ],
+      "explanation_vi": "Theo Livre & Cahier — Leçon 2: 'la France' (quốc gia giống cái → dùng 'en France').",
+      "source_ref": "Livre L2 - p.16"
+    },
+    {
+      "id": "L2_ex_25",
+      "lesson": 2,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "svg_preset": "flag_japon",
+      "image_caption_vi": "Quốc kỳ nền trắng chấm tròn đỏ và núi Phú Sĩ (quốc gia giống đực)",
+      "prompt_fr": "Regardez l'image et écrivez le nom du pays (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết tên quốc gia bằng tiếng Pháp kèm mạo từ:",
+      "answer": "le Japon",
+      "accepted_variants": [
+        "le Japon",
+        "Japon"
+      ],
+      "explanation_vi": "Theo Livre & Cahier — Leçon 2: 'le Japon' (quốc gia giống đực → dùng 'au Japon').",
+      "source_ref": "Livre L2 - p.16"
+    },
+    {
+      "id": "L2_ex_26",
+      "lesson": 2,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "photographe",
+      "image_caption_vi": "Người cầm máy ảnh (nghề nghiệp — điền kèm mạo từ 'un' hoặc 'le')",
+      "prompt_fr": "Regardez l'image et écrivez la profession en français (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết tên nghề nghiệp kèm mạo từ:",
+      "answer": "un photographe",
+      "accepted_variants": [
+        "un photographe",
+        "le photographe",
+        "une photographe",
+        "la photographe"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 2 (trang 16–17): 'un/une photographe' (danh từ viết giống nhau cho cả nam và nữ).",
+      "source_ref": "Livre L2 - p.17"
+    },
+    {
+      "id": "L2_ex_27",
+      "lesson": 2,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "dentiste",
+      "image_caption_vi": "Bác sĩ nha khoa khám răng (nghề nghiệp — điền kèm mạo từ 'un' hoặc 'le')",
+      "prompt_fr": "Regardez l'image et écrivez la profession en français (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết tên nghề nghiệp kèm mạo từ:",
+      "answer": "un dentiste",
+      "accepted_variants": [
+        "un dentiste",
+        "le dentiste",
+        "une dentiste",
+        "la dentiste"
+      ],
+      "explanation_vi": "Theo Livre & Cahier — Leçon 2: 'un/une dentiste' (nhớ hình thức giống nhau cho cả 2 giống).",
+      "source_ref": "Livre L2 - p.16"
+    },
+    {
+      "id": "L2_ex_28",
+      "lesson": 2,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "carte_visite",
+      "image_caption_vi": "Tấm danh thiếp ghi thông tin liên hệ (danh từ giống cái)",
+      "prompt_fr": "Regardez l'image et écrivez le nom de l'objet (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết cụm từ tiếng Pháp chỉ 'tấm danh thiếp' kèm mạo từ:",
+      "answer": "une carte de visite",
+      "accepted_variants": [
+        "une carte de visite",
+        "la carte de visite"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 2 (trang 17, Ex.3): 'une carte de visite' (danh thiếp).",
+      "source_ref": "Livre L2 - p.17"
+    }
+  ]
+}

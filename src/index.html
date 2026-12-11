@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>En Route ! Ôn thi Tiếng Pháp A1 (Leçon 0 – Leçon 6)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=4">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#dashboard">
+        <span class="brand-ico" aria-hidden="true">🚕</span>
+        <span><b>En Route A1</b> <small>Leçon 0–6</small></span>
+      </a>
+      <nav class="nav" aria-label="Điều hướng chính">
+        <a class="nav-link" data-route="dashboard" href="#dashboard">Dashboard</a>
+        <a class="nav-link" data-route="lesson" href="#lesson/0">Bài học</a>
+        <a class="nav-link" data-route="exam" href="#exam">Phòng thi</a>
+        <a class="nav-link" data-route="tools" href="#tools">Công cụ</a>
+        <a class="nav-link" data-route="analytics" href="#analytics">Tiến độ</a>
+      </nav>
+      <div class="hdr-stats" aria-label="Thống kê nhanh">
+        <span class="pill pill-streak" title="Chuỗi ngày học liên tiếp">🔥 <b id="hdr-streak">0</b></span>
+        <span class="pill pill-xp" title="Tổng điểm kinh nghiệm">⭐ <b id="hdr-xp">0</b> XP</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="container" tabindex="-1"></main>
+  <div id="drawer" class="drawer" aria-live="polite"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <script src="js/store.js?v=4"></script>
+  <script src="js/speech.js?v=4"></script>
+  <script src="js/grader.js?v=4"></script>
+  <script src="js/components.js?v=4"></script>
+  <script src="js/app.js?v=4"></script>
+</body>
+</html>

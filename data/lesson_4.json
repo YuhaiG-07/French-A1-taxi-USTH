@@ -1,0 +1,879 @@
+{
+  "lesson_id": 4,
+  "unit": 1,
+  "title_fr": "Leçon 4 : Arrêt sur... correspond@nce.com",
+  "title_vi": "Bài 4: Sở thích, Gia đình, Cộng đồng Pháp ngữ & E-mail",
+  "objectives": [
+    "Diễn đạt sở thích cá nhân và mức độ bằng 'aimer (+ beaucoup / un peu)' kết hợp mạo từ xác định.",
+    "Chia thành thạo các động từ nhóm 1 cơ bản (aimer, chercher, parler, habiter) ở hiện tại.",
+    "Nắm vững quy tắc viết dấu phụ tiếng Pháp (é, è, ê, à, â, ô, ç) và quy tắc viết hoa (majuscules).",
+    "Đọc hiểu và viết được một e-mail tự giới thiệu bản thân kiểu correspond@nce.com."
+  ],
+  "phonetics_focus": {
+    "topic_fr": "Les accents et les majuscules",
+    "topic_vi": "Quy tắc dấu phụ tiếng Pháp và viết hoa",
+    "tips_vi": "Dấu phụ không chỉ giúp phân biệt nghĩa (a = động từ avoir vs à = giới từ ở/tại) mà còn thay đổi cách đọc nguyên âm: é [e] khép miệng (étudiant), è/ê [ɛ] mở miệng (père, être). Dấu móc ç [s] giúp c đọc thành /s/ trước a, o, u (français, garçon). Về viết hoa: viết hoa đầu câu, tên riêng, thành phố, quốc gia; KHÔNG viết hoa tính từ chỉ quốc tịch.",
+    "examples": [
+      "Accent aigu (é) : étudiant, secrétaire, téléphone, Sénégal, Montréal",
+      "Accent grave (è, à) : père, mère, frère, à Paris, à Berne",
+      "Accent circonflexe (â, ê, ô) : âge, être, hôtel",
+      "Cédille (ç) : français, garçon, ça va"
+    ]
+  },
+  "audio_tracks": [],
+  "vocabulary": [
+    {
+      "id": "L4_voc_01",
+      "term_fr": "la lecture",
+      "article": "la",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "việc đọc sách",
+      "ipa": "/la lɛk.tyʁ/",
+      "example_fr": "J'aime beaucoup la lecture.",
+      "example_vi": "Tôi rất thích đọc sách.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_02",
+      "term_fr": "la littérature",
+      "article": "la",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "văn học",
+      "ipa": "/la li.te.ʁa.tyʁ/",
+      "example_fr": "Elle aime la littérature française.",
+      "example_vi": "Cô ấy thích văn học Pháp.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_03",
+      "term_fr": "la nature",
+      "article": "la",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "thiên nhiên",
+      "ipa": "/la na.tyʁ/",
+      "example_fr": "Nous aimons la nature.",
+      "example_vi": "Chúng tôi yêu thiên nhiên.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_04",
+      "term_fr": "la musique classique",
+      "article": "la",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "nhạc cổ điển",
+      "ipa": "/la my.zik kla.sik/",
+      "example_fr": "Mon père aime la musique classique.",
+      "example_vi": "Bố tôi thích nhạc cổ điển.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_05",
+      "term_fr": "le volley-ball",
+      "article": "le",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "bóng chuyền",
+      "ipa": "/lə vɔ.lɛ.bɔl/",
+      "example_fr": "J'aime le volley-ball.",
+      "example_vi": "Tôi thích bóng chuyền.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_06",
+      "term_fr": "le golf",
+      "article": "le",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "môn gôn",
+      "ipa": "/lə ɡɔlf/",
+      "example_fr": "Il aime un peu le golf.",
+      "example_vi": "Anh ấy hơi thích môn gôn.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_07",
+      "term_fr": "le football",
+      "article": "le",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "bóng đá",
+      "ipa": "/lə fut.bɔl/",
+      "example_fr": "Mon frère aime beaucoup le football.",
+      "example_vi": "Anh trai tôi rất thích bóng đá.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_08",
+      "term_fr": "la danse",
+      "article": "la",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "khiêu vũ / múa",
+      "ipa": "/la dɑ̃s/",
+      "example_fr": "Ma sœur aime la danse.",
+      "example_vi": "Em gái tôi thích nhảy múa.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_09",
+      "term_fr": "la photographie",
+      "article": "la",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "nhiếp ảnh",
+      "ipa": "/la fɔ.tɔ.ɡʁa.fi/",
+      "example_fr": "J'aime la photographie et le cinéma.",
+      "example_vi": "Tôi thích nhiếp ảnh và điện ảnh.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_10",
+      "term_fr": "un père",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "người bố / cha",
+      "ipa": "/œ̃ pɛʁ/",
+      "example_fr": "Mon père est boulanger.",
+      "example_vi": "Bố tôi là thợ làm bánh.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_11",
+      "term_fr": "une mère",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "người mẹ",
+      "ipa": "/yn mɛʁ/",
+      "example_fr": "Ma mère est secrétaire.",
+      "example_vi": "Mẹ tôi là thư ký.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_12",
+      "term_fr": "un frère",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "anh trai / em trai",
+      "ipa": "/œ̃ fʁɛʁ/",
+      "example_fr": "J'ai un frère, il s'appelle Thomas.",
+      "example_vi": "Tôi có một người anh/em trai, tên là Thomas.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_13",
+      "term_fr": "une sœur",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "chị gái / em gái (chữ ghép œ)",
+      "ipa": "/yn sœʁ/",
+      "example_fr": "Ma sœur a dix-huit ans.",
+      "example_vi": "Em gái tôi 18 tuổi.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_14",
+      "term_fr": "un correspondant",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "bạn trao đổi qua thư (nam)",
+      "ipa": "/œ̃ kɔ.ʁɛs.pɔ̃.dɑ̃/",
+      "example_fr": "Je cherche un correspondant francophone.",
+      "example_vi": "Tôi đang tìm một người bạn qua thư nói tiếng Pháp.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_15",
+      "term_fr": "une correspondante",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "bạn trao đổi qua thư (nữ)",
+      "ipa": "/yn kɔ.ʁɛs.pɔ̃.dɑ̃t/",
+      "example_fr": "Amélie cherche une correspondante.",
+      "example_vi": "Amélie đang tìm một người bạn nữ qua thư.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_16",
+      "term_fr": "un boulanger",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "thợ làm bánh mì (nam)",
+      "ipa": "/œ̃ bu.lɑ̃.ʒe/",
+      "example_fr": "Son père est boulanger à Berne.",
+      "example_vi": "Bố bạn ấy là thợ làm bánh ở Berne.",
+      "source_ref": "Cahier L4"
+    },
+    {
+      "id": "L4_voc_17",
+      "term_fr": "une boulangère",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "thợ làm bánh mì (nữ)",
+      "ipa": "/yn bu.lɑ̃.ʒɛʁ/",
+      "example_fr": "Elle est boulangère.",
+      "example_vi": "Cô ấy là thợ làm bánh.",
+      "source_ref": "Cahier L4"
+    },
+    {
+      "id": "L4_voc_18",
+      "term_fr": "un serveur",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "nhân viên phục vụ (nam)",
+      "ipa": "/œ̃ sɛʁ.vœʁ/",
+      "example_fr": "Luc est serveur dans un bar.",
+      "example_vi": "Luc là nhân viên phục vụ trong một quán bar.",
+      "source_ref": "Cahier L4"
+    },
+    {
+      "id": "L4_voc_19",
+      "term_fr": "une serveuse",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "nhân viên phục vụ (nữ)",
+      "ipa": "/yn sɛʁ.vøz/",
+      "example_fr": "Marie est serveuse.",
+      "example_vi": "Marie là nhân viên phục vụ.",
+      "source_ref": "Cahier L4"
+    },
+    {
+      "id": "L4_voc_20",
+      "term_fr": "aimer",
+      "article": null,
+      "gender": null,
+      "pos": "verb",
+      "meaning_vi": "thích, yêu thích",
+      "ipa": "/ɛ.me/",
+      "example_fr": "J'aime le cinéma et le sport.",
+      "example_vi": "Tôi thích điện ảnh và thể thao.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_21",
+      "term_fr": "chercher",
+      "article": null,
+      "gender": null,
+      "pos": "verb",
+      "meaning_vi": "tìm kiếm",
+      "ipa": "/ʃɛʁ.ʃe/",
+      "example_fr": "Je cherche un correspondant.",
+      "example_vi": "Tôi đang tìm một người bạn qua thư.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_22",
+      "term_fr": "beaucoup",
+      "article": null,
+      "gender": null,
+      "pos": "adv",
+      "meaning_vi": "rất, nhiều",
+      "ipa": "/bo.ku/",
+      "example_fr": "J'aime beaucoup la musique.",
+      "example_vi": "Tôi rất thích âm nhạc.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_23",
+      "term_fr": "à bientôt",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "hẹn gặp lại sớm (kết thúc e-mail)",
+      "ipa": "/a bjɛ̃.to/",
+      "example_fr": "Merci et à bientôt !",
+      "example_vi": "Cảm ơn và hẹn sớm gặp lại!",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_24",
+      "term_fr": "moi aussi",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "tôi cũng vậy",
+      "ipa": "/mwa o.si/",
+      "example_fr": "J'aime le cinéma. — Moi aussi !",
+      "example_vi": "Tôi thích điện ảnh. — Tôi cũng vậy!",
+      "source_ref": "Livre L4"
+    }
+  ],
+  "grammar_points": [
+    {
+      "id": "L4_gr_01",
+      "title_fr": "Exprimer ses goûts : aimer + article défini (le, la, l')",
+      "title_vi": "Nói về sở thích: aimer + mạo từ xác định (le, la, l')",
+      "rule_vi": "Để nói thích một lĩnh vực hay môn gì đó nói chung, dùng động từ 'aimer' (hoặc phủ định 'ne... pas aimer') đi kèm mạo từ xác định le / la / l' / les. Trạng từ chỉ mức độ đứng ngay sau động từ: 'J'aime beaucoup...' (rất thích), 'J'aime un peu...' (hơi thích).",
+      "common_trap_vi": "Quên mạo từ xác định sau 'aimer' do ảnh hưởng tiếng Anh/tiếng Việt (*J'aime musique* là sai; bắt buộc phải là *J'aime la musique*).",
+      "examples": [
+        {
+          "fr": "J'aime beaucoup le cinéma et la lecture.",
+          "vi": "Tôi rất thích điện ảnh và đọc sách."
+        },
+        {
+          "fr": "Tu aimes la danse ?",
+          "vi": "Bạn có thích nhảy múa không?"
+        },
+        {
+          "fr": "Il n'aime pas le golf.",
+          "vi": "Anh ấy không thích môn gôn."
+        }
+      ]
+    },
+    {
+      "id": "L4_gr_02",
+      "title_fr": "Les verbes du 1er groupe en -er (aimer, chercher, parler, habiter)",
+      "title_vi": "Chia động từ nhóm 1 đuôi -er ở thì hiện tại",
+      "rule_vi": "Bỏ đuôi '-er' lấy gốc động từ và thêm đuôi theo 6 ngôi: je -e, tu -es, il/elle -e, nous -ons, vous -ez, ils/elles -ent. Chú ý: các đuôi -e, -es, -ent đọc giống nhau (âm câm). Trước nguyên âm hoặc h câm, 'je' rút gọn thành 'j'' (j'aime, j'habite).",
+      "common_trap_vi": "Quên rút gọn 'je aime' thành 'j'aime', hoặc đọc âm '-ent' ở ngôi 'ils/elles' thành 'en-tơ' (đuôi -ent của động từ luôn câm).",
+      "examples": [
+        {
+          "fr": "J'aime / Tu aimes / Il aime / Nous aimons / Vous aimez / Ils aiment",
+          "vi": "Bảng chia động từ aimer (6 ngôi)."
+        },
+        {
+          "fr": "Je cherche une correspondante.",
+          "vi": "Tôi đang tìm một người bạn nữ qua thư."
+        },
+        {
+          "fr": "Nous habitons à Montréal et nous parlons français.",
+          "vi": "Chúng tôi sống ở Montréal và chúng tôi nói tiếng Pháp."
+        }
+      ]
+    },
+    {
+      "id": "L4_gr_03",
+      "title_fr": "Les accents (é, è, ê, à, â, ô, ç) et les majuscules",
+      "title_vi": "Quy tắc dấu tiếng Pháp và viết hoa (Cahier L4)",
+      "rule_vi": "• Dấu sắc (é): étudiant, secrétaire, téléphone, Sénégal, Montréal, Bénin. • Dấu huyền (è, à): père, mère, frère, à Berne, à côté. • Dấu mũ (â, ê, ô): âge, être, hôtel, bientôt. • Chữ ghép œ: sœur. • Viết hoa: đầu câu, tên riêng (Amélie Morin), tên thành phố (Berne, Dakar, Bruxelles), tên quốc gia (Suisse, Sénégal, Maroc, Canada). Không viết hoa tính từ quốc tịch hoặc nghề nghiệp.",
+      "common_trap_vi": "Hay nhầm giữa 'a' (động từ avoir: Il a 20 ans) và 'à' (giới từ: J'habite à Paris); hay viết thiếu dấu ở 'père, mère, frère, étudiante, secrétaire'.",
+      "examples": [
+        {
+          "fr": "Je suis étudiante et j'habite à Berne.",
+          "vi": "Tôi là nữ sinh viên và tôi sống ở Berne."
+        },
+        {
+          "fr": "Mon père est boulanger et ma mère est secrétaire.",
+          "vi": "Bố tôi là thợ làm bánh và mẹ tôi là thư ký."
+        },
+        {
+          "fr": "Ma sœur s'appelle Amélie. Elle est sénégalaise.",
+          "vi": "Em gái tôi tên là Amélie. Em ấy là người Sénégal."
+        }
+      ]
+    },
+    {
+      "id": "L4_gr_04",
+      "title_fr": "L'e-mail de présentation (correspond@nce.com) et la francophonie",
+      "title_vi": "Cấu trúc e-mail kết bạn & Cộng đồng Pháp ngữ",
+      "rule_vi": "Một e-mail tìm bạn qua thư (correspond@nce.com) chuẩn A1 gồm 5 ý: (1) Lời chào (Bonjour ! / Salut !), (2) Tên, tuổi, quốc tịch, nơi ở (Sénégal/Dakar, Suisse/Lausanne-Berne, Belgique/Bruxelles, Québec-Canada/Montréal, Maroc/Rabat, Guyane/Cayenne, France/Paris-Bordeaux), (3) Nghề nghiệp và gia đình (père, mère, frère, sœur), (4) Ngôn ngữ nói được và sở thích (J'aime...), (5) Lời kết (À bientôt !).",
+      "common_trap_vi": "Dùng sai giới từ trước các vùng/quốc gia Pháp ngữ: 'au Sénégal', 'au Maroc', 'au Canada' (giống đực) vs 'en Suisse', 'en Belgique', 'en France', 'en Guyane' (giống cái).",
+      "examples": [
+        {
+          "fr": "Bonjour ! Je m'appelle Amadou. J'ai vingt ans et j'habite à Dakar, au Sénégal.",
+          "vi": "Xin chào! Tôi tên là Amadou. Tôi 20 tuổi và sống ở Dakar, nước Sénégal."
+        },
+        {
+          "fr": "Je parle français et anglais. J'aime beaucoup la musique et le football.",
+          "vi": "Tôi nói tiếng Pháp và tiếng Anh. Tôi rất thích âm nhạc và bóng đá."
+        },
+        {
+          "fr": "Je cherche un correspondant. À bientôt !",
+          "vi": "Tôi đang tìm một người bạn qua thư. Hẹn sớm gặp lại!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4_ex_01",
+      "lesson": 4,
+      "skill_tag": "accent_orthographe",
+      "type": "accent_fix",
+      "difficulty": "medium",
+      "prompt_fr": "Ajoutez les accents et les majuscules : bonjour ! je suis etudiante et j'habite a berne. mon pere est boulanger et ma mere est secretaire.",
+      "prompt_vi": "Khôi phục dấu tiếng Pháp và viết hoa đúng chuẩn cho đoạn e-mail sau:",
+      "answer": "Bonjour ! Je suis étudiante et j'habite à Berne. Mon père est boulanger et ma mère est secrétaire.",
+      "accepted_variants": [
+        "Bonjour ! Je suis étudiante et j'habite à Berne. Mon père est boulanger et ma mère est secrétaire"
+      ],
+      "explanation_vi": "Cần thêm dấu ở: étudiante (é), à (à), père (è), mère (è), secrétaire (é); viết hoa đầu câu và tên thành phố Berne.",
+      "source_ref": "Cahier L4 - Ex.1"
+    },
+    {
+      "id": "L4_ex_02",
+      "lesson": 4,
+      "skill_tag": "accent_orthographe",
+      "type": "accent_fix",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Ajoutez les accents et les majuscules : mon frere habite a montreal, au canada. il a vingt-trois ans et il est francais.",
+      "prompt_vi": "Thêm dấu tiếng Pháp và viết hoa đúng chuẩn cho câu sau:",
+      "answer": "Mon frère habite à Montréal, au Canada. Il a vingt-trois ans et il est français.",
+      "accepted_variants": [
+        "Mon frère habite à Montréal, au Canada. Il a vingt-trois ans et il est français"
+      ],
+      "explanation_vi": "Các chữ cần dấu: frère (è), à (à), Montréal (é), français (ç). Viết hoa: Mon, Montréal, Canada, Il; KHÔNG viết hoa 'français'.",
+      "source_ref": "Cahier L4 - Ex.1"
+    },
+    {
+      "id": "L4_ex_03",
+      "lesson": 4,
+      "skill_tag": "accent_orthographe",
+      "type": "accent_fix",
+      "difficulty": "medium",
+      "prompt_fr": "Ajoutez les accents : ma sœur aime la litterature et le cinema. a bientot !",
+      "prompt_vi": "Thêm dấu tiếng Pháp và viết hoa đầu câu cho đoạn sau:",
+      "answer": "Ma sœur aime la littérature et le cinéma. À bientôt !",
+      "accepted_variants": [
+        "Ma sœur aime la littérature et le cinéma. À bientôt !",
+        "Ma sœur aime la littérature et le cinéma. À bientôt"
+      ],
+      "explanation_vi": "Cần thêm dấu: littérature (é), cinéma (é), À (viết hoa có dấu huyền), bientôt (ô).",
+      "source_ref": "Cahier L4"
+    },
+    {
+      "id": "L4_ex_04",
+      "lesson": 4,
+      "skill_tag": "article_choice",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "J'aime beaucoup ___ littérature et ___ sport.",
+      "prompt_vi": "Chọn cặp mạo từ xác định đúng sau động từ 'aimer':",
+      "options": [
+        "la / le",
+        "une / un",
+        "de / du",
+        "le / la"
+      ],
+      "answer": "la / le",
+      "explanation_vi": "Sau 'aimer' (nói sở thích) luôn dùng mạo từ xác định: 'la littérature' (giống cái) và 'le sport' (giống đực).",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_ex_05",
+      "lesson": 4,
+      "skill_tag": "country_preposition",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Amadou habite à Dakar, ___ Sénégal, et Sophie habite à Lausanne, ___ Suisse.",
+      "prompt_vi": "Chọn cặp giới từ đúng cho hai quốc gia Pháp ngữ (le Sénégal và la Suisse):",
+      "options": [
+        "au / en",
+        "en / au",
+        "à / en",
+        "au / à"
+      ],
+      "answer": "au / en",
+      "explanation_vi": "'le Sénégal' là quốc gia giống đực → 'au Sénégal'. 'la Suisse' là quốc gia giống cái → 'en Suisse'.",
+      "source_ref": "Livre L4 - Francophonie"
+    },
+    {
+      "id": "L4_ex_06",
+      "lesson": 4,
+      "skill_tag": "gender_agreement",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Mon père est boulanger et ma mère est ___.",
+      "prompt_vi": "Chọn dạng giống cái đúng của nghề 'boulanger' (thợ làm bánh):",
+      "options": [
+        "boulangère",
+        "boulangere",
+        "boulanger",
+        "boulangèreuse"
+      ],
+      "answer": "boulangère",
+      "explanation_vi": "Danh từ nghề nghiệp đuôi '-er' đổi sang giống cái thành '-ère' (có dấu huyền è): boulanger → boulangère.",
+      "source_ref": "Cahier L4"
+    },
+    {
+      "id": "L4_ex_07",
+      "lesson": 4,
+      "skill_tag": "vocab_general",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt_fr": "Nous ___ la musique classique et nous ___ à Paris. (aimer / habiter)",
+      "prompt_vi": "Chia 2 động từ 'aimer' và 'habiter' với ngôi 'nous' (ngăn cách bằng dấu phẩy):",
+      "answer": "aimons, habitons",
+      "accepted_variants": [
+        "aimons, habitons",
+        "aimons , habitons"
+      ],
+      "explanation_vi": "Động từ nhóm 1 với ngôi 'nous' thêm đuôi '-ons': aimons, habitons.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_ex_08",
+      "lesson": 4,
+      "skill_tag": "vocab_general",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt_fr": "Je ___ un correspondant francophone sur correspond@nce.com. (chercher)",
+      "prompt_vi": "Chia động từ 'chercher' ở hiện tại với ngôi 'je':",
+      "answer": "cherche",
+      "accepted_variants": [
+        "cherche"
+      ],
+      "explanation_vi": "Nhóm 1 với ngôi 'je' bỏ '-er' thêm '-e': je cherche.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_ex_09",
+      "lesson": 4,
+      "skill_tag": "gender_agreement",
+      "type": "transform",
+      "difficulty": "medium",
+      "prompt_fr": "Mettez au féminin : Mon frère est serveur et il cherche un correspondant.",
+      "prompt_vi": "Chuyển câu sau sang giống cái (đổi anh trai → em gái, nam phục vụ → nữ phục vụ, bạn nam → bạn nữ):",
+      "answer": "Ma sœur est serveuse et elle cherche une correspondante.",
+      "accepted_variants": [
+        "Ma sœur est serveuse et elle cherche une correspondante"
+      ],
+      "explanation_vi": "Mon frère → Ma sœur ; serveur → serveuse ; il → elle ; un correspondant → une correspondante.",
+      "source_ref": "Cahier L4"
+    },
+    {
+      "id": "L4_ex_10",
+      "lesson": 4,
+      "skill_tag": "country_preposition",
+      "type": "matching",
+      "difficulty": "easy",
+      "prompt_fr": "Associez chaque ville francophone à son pays ou territoire.",
+      "prompt_vi": "Nối các thành phố trong Cộng đồng Pháp ngữ với quốc gia/vùng tương ứng:",
+      "pairs": [
+        {
+          "left": "Montréal",
+          "right": "au Canada (Québec)"
+        },
+        {
+          "left": "Dakar",
+          "right": "au Sénégal"
+        },
+        {
+          "left": "Rabat",
+          "right": "au Maroc"
+        },
+        {
+          "left": "Cayenne",
+          "right": "en Guyane"
+        }
+      ],
+      "explanation_vi": "Đây là 4 điểm tiêu biểu trong mục La francophonie (Leçon 4 SGK).",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_ex_11",
+      "lesson": 4,
+      "skill_tag": "reading_dialogue",
+      "type": "ordering",
+      "difficulty": "medium",
+      "prompt_fr": "Mettez les phrases de l'e-mail d'Amélie en ordre logique.",
+      "prompt_vi": "Sắp xếp các câu trong e-mail tự giới thiệu của Amélie theo trình tự hợp lý:",
+      "items_in_correct_order": [
+        "Bonjour !",
+        "Je m'appelle Amélie Morin et j'ai vingt-deux ans.",
+        "J'habite à Bordeaux, en France.",
+        "J'aime beaucoup la lecture et la danse.",
+        "Je cherche un correspondant. À bientôt !"
+      ],
+      "explanation_vi": "Cấu trúc e-mail chuẩn: Lời chào → Tên & tuổi → Nơi ở → Sở thích → Mục đích tìm bạn & Lời kết.",
+      "source_ref": "Cahier L4"
+    },
+    {
+      "id": "L4_ex_12",
+      "lesson": 4,
+      "skill_tag": "vocab_general",
+      "type": "odd_one_out",
+      "difficulty": "easy",
+      "prompt_fr": "Trouvez l'intrus.",
+      "prompt_vi": "Chọn từ khác loại trong nhóm sau:",
+      "options": [
+        "le père",
+        "la mère",
+        "le frère",
+        "le football"
+      ],
+      "answer": "le football",
+      "explanation_vi": "'le père', 'la mère', 'le frère' là thành viên gia đình; 'le football' là môn thể thao.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_ex_13",
+      "lesson": 4,
+      "skill_tag": "reading_dialogue",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt_fr": "E-mail : « Salut ! Je m'appelle Nadia. J'ai 19 ans et j'habite à Rabat, au Maroc. J'ai un frère et une sœur. J'aime la musique classique et le volley-ball. Je n'aime pas le golf. » Vrai ou Faux ? Nadia aime le golf.",
+      "prompt_vi": "Đọc e-mail trên. Đúng hay Sai? Nadia thích môn gôn.",
+      "answer": false,
+      "explanation_vi": "Sai (Faux). Trong e-mail Nadia viết: 'Je n'aime pas le golf.' (Tôi không thích môn gôn).",
+      "source_ref": "Livre L4 - correspond@nce.com"
+    },
+    {
+      "id": "L4_ex_14",
+      "lesson": 4,
+      "skill_tag": "reading_dialogue",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt_fr": "Selon le même e-mail de Nadia : « J'ai un frère et une sœur. J'habite à Rabat, au Maroc. » Vrai ou Faux ? Nadia habite au Maroc et elle a une sœur.",
+      "prompt_vi": "Theo e-mail của Nadia ở câu trên. Đúng hay Sai? Nadia sống ở Maroc và có một người chị/em gái.",
+      "answer": true,
+      "explanation_vi": "Đúng (Vrai). Nadia sống ở Rabat, au Maroc và có một anh/em trai cùng một chị/em gái.",
+      "source_ref": "Livre L4 - correspond@nce.com"
+    },
+    {
+      "id": "L4_ex_15",
+      "lesson": 4,
+      "skill_tag": "accent_orthographe",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Dans la phrase « Mon père habite à Bordeaux », quelle est la fonction de « à » avec un accent grave ?",
+      "prompt_vi": "Trong câu « Mon père habite à Bordeaux », chữ « à » có dấu huyền là gì?",
+      "options": [
+        "Một giới từ chỉ địa điểm (ở/tại)",
+        "Động từ avoir ở ngôi il/elle",
+        "Mạo từ xác định giống cái",
+        "Tính từ sở hữu"
+      ],
+      "answer": "Một giới từ chỉ địa điểm (ở/tại)",
+      "explanation_vi": "'à' (có dấu huyền) là giới từ chỉ nơi chốn; còn 'a' (không dấu) là động từ avoir chia ở ngôi il/elle.",
+      "source_ref": "Cahier L4"
+    },
+    {
+      "id": "L4_ex_16",
+      "lesson": 4,
+      "skill_tag": "vocab_general",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Paul dit : « J'aime la photographie ! » Vous aimez la photographie vous aussi. Que répondez-vous ?",
+      "prompt_vi": "Paul nói: « Tớ thích nhiếp ảnh! » Bạn cũng thích giống vậy. Bạn đáp lại ngắn gọn thế nào?",
+      "options": [
+        "Moi aussi !",
+        "Au revoir !",
+        "Je ne comprends pas.",
+        "Voici mon père."
+      ],
+      "answer": "Moi aussi !",
+      "explanation_vi": "'Moi aussi !' có nghĩa là 'Tôi cũng vậy!' — mẫu câu đồng tình tự nhiên ở Leçon 4.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_ex_17",
+      "lesson": 4,
+      "skill_tag": "accent_orthographe",
+      "type": "accent_fix",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Ajoutez les accents et les majuscules : amadou habite a dakar, au senegal. il cherche une correspondante en suisse.",
+      "prompt_vi": "Thêm dấu tiếng Pháp và viết hoa đúng chuẩn cho đoạn văn sau (chú ý tên người, thành phố, quốc gia):",
+      "answer": "Amadou habite à Dakar, au Sénégal. Il cherche une correspondante en Suisse.",
+      "accepted_variants": [
+        "Amadou habite à Dakar, au Sénégal. Il cherche une correspondante en Suisse"
+      ],
+      "explanation_vi": "Cần thêm dấu: à (à), Sénégal (é, é). Viết hoa: Amadou, Dakar, Sénégal, Il, Suisse.",
+      "source_ref": "Cahier L4 - Ex.1"
+    },
+    {
+      "id": "L4_ex_18",
+      "lesson": 4,
+      "skill_tag": "vocab_general",
+      "type": "fill_blank",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Tu ___ le cinéma ? — Oui, et mes parents ___ la lecture. (aimer)",
+      "prompt_vi": "Chia động từ 'aimer' cho ngôi 'tu' và ngôi số nhiều 'mes parents' (= ils) (ngăn cách bằng dấu phẩy):",
+      "answer": "aimes, aiment",
+      "accepted_variants": [
+        "aimes, aiment",
+        "aimes , aiment"
+      ],
+      "explanation_vi": "tu → aimes (-es) ; mes parents (= ils) → aiment (-ent).",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_ex_19",
+      "lesson": 4,
+      "skill_tag": "article_choice",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Mon frère aime ___ football, ___ danse et ___ photographie.",
+      "prompt_vi": "Chọn dãy mạo từ xác định đúng sau động từ 'aimer':",
+      "options": [
+        "un / une / une",
+        "le / la / la",
+        "du / de la / de la",
+        "le / le / la"
+      ],
+      "answer": "le / la / la",
+      "explanation_vi": "Sau 'aimer' (nói sở thích) luôn dùng mạo từ xác định: le football, la danse, la photographie.",
+      "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_ex_20",
+      "lesson": 4,
+      "skill_tag": "country_preposition",
+      "type": "mcq",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Claire habite à Cayenne, ___ Guyane, et Rachid habite à Rabat, ___ Maroc.",
+      "prompt_vi": "Chọn cặp giới từ đúng cho hai địa danh trong Cộng đồng Pháp ngữ (la Guyane và le Maroc):",
+      "options": [
+        "au / en",
+        "en / au",
+        "à / au",
+        "en / à"
+      ],
+      "answer": "en / au",
+      "explanation_vi": "'la Guyane' là giống cái → 'en Guyane'; 'le Maroc' là giống đực → 'au Maroc'.",
+      "source_ref": "Livre L4 - La francophonie"
+    },
+    {
+      "id": "L4_ex_21",
+      "lesson": 4,
+      "skill_tag": "gender_agreement",
+      "type": "transform",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Mettez au masculin : Ma mère est boulangère et ma sœur est serveuse.",
+      "prompt_vi": "Chuyển câu sau sang giống đực:",
+      "answer": "Mon père est boulanger et mon frère est serveur.",
+      "accepted_variants": [
+        "Mon père est boulanger et mon frère est serveur"
+      ],
+      "explanation_vi": "Ma mère → Mon père ; boulangère → boulanger ; ma sœur → mon frère ; serveuse → serveur.",
+      "source_ref": "Cahier L4"
+    },
+    {
+      "id": "L4_ex_22",
+      "lesson": 4,
+      "skill_tag": "reading_dialogue",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "D'après l'e-mail de Marco (Livre p. 21) : « J'habite au Brésil. Mon père est dentiste et ma mère est professeur. Ma sœur Julia a 23 ans, elle est étudiante en France. » Qui habite en France ?",
+      "prompt_vi": "Theo e-mail của Marco trong Livre de l'élève — Leçon 4 (trang 21), ai đang học tập ở Pháp?",
+      "options": [
+        "Marco",
+        "Son frère Ricardo",
+        "Sa sœur Julia",
+        "Son père"
+      ],
+      "answer": "Sa sœur Julia",
+      "explanation_vi": "Theo Livre de l'élève — Leçon 4 (trang 21): 'Ma sœur, Julia, a vingt-trois ans. Elle est étudiante en France.'",
+      "source_ref": "Livre L4 - p.21, Ex.4"
+    },
+    {
+      "id": "L4_ex_23",
+      "lesson": 4,
+      "skill_tag": "reading_dialogue",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Fiche d'Andréa Santi (Livre p. 22) : « Prénom : Andréa · Nom : Santi · Âge : 23 ans · Nationalité : italienne · Adresse : 15, rue Mazarine, 75006 Paris ». Complétez : Elle est ___ et elle habite ___ Paris.",
+      "prompt_vi": "Theo Savoir-faire Unité 1 (Livre trang 22), điền quốc tịch và giới từ nơi ở của Andréa (ngăn cách bằng dấu phẩy):",
+      "answer": "italienne, à",
+      "accepted_variants": [
+        "italienne, à",
+        "italienne , à"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Savoir-faire (trang 22, Ex.3): quốc tịch nữ là 'italienne' (không viết hoa), trước thành phố Paris dùng 'à'.",
+      "source_ref": "Livre L4 - p.22, Ex.3"
+    },
+    {
+      "id": "L4_ex_24",
+      "lesson": 4,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "svg_preset": "email_screen",
+      "image_caption_vi": "Màn hình gửi thư điện tử 'De: ... À: ...' trên correspond@nce.com",
+      "prompt_fr": "Regardez l'image et écrivez le mot français pour le message électronique (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết từ tiếng Pháp chỉ 'thư điện tử' kèm mạo từ:",
+      "answer": "un e-mail",
+      "accepted_variants": [
+        "un e-mail",
+        "l'e-mail",
+        "un courriel",
+        "le courriel"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 4 (trang 20–21): 'un e-mail' (hoặc từ thuần Pháp 'un courriel').",
+      "source_ref": "Livre L4 - p.21"
+    },
+    {
+      "id": "L4_ex_25",
+      "lesson": 4,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "svg_preset": "lecture",
+      "image_caption_vi": "Quyển sách mở ra (sở thích đọc sách — giống cái, dùng mạo từ 'la')",
+      "prompt_fr": "Regardez l'image et écrivez le nom du loisir (avec l'article « la »).",
+      "prompt_vi": "Nhìn hình minh họa và viết từ chỉ sở thích 'việc đọc sách' kèm mạo từ 'la':",
+      "answer": "la lecture",
+      "accepted_variants": [
+        "la lecture"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 4 (trang 20): 'J'aime la lecture.' (danh từ giống cái).",
+      "source_ref": "Livre L4 - p.20"
+    },
+    {
+      "id": "L4_ex_26",
+      "lesson": 4,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "svg_preset": "football",
+      "image_caption_vi": "Quả bóng đá tròn đen trắng (môn thể thao giống đực, dùng mạo từ 'le')",
+      "prompt_fr": "Regardez l'image et écrivez le nom du sport (avec l'article « le »).",
+      "prompt_vi": "Nhìn hình minh họa và viết tên môn 'bóng đá' bằng tiếng Pháp kèm mạo từ 'le':",
+      "answer": "le football",
+      "accepted_variants": [
+        "le football"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 4 (trang 21): 'le football' (giống đực).",
+      "source_ref": "Livre L4 - p.21"
+    },
+    {
+      "id": "L4_ex_27",
+      "lesson": 4,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "boulanger",
+      "image_caption_vi": "Thợ làm bánh mì cầm ổ bánh baguette (nghề nghiệp giống đực)",
+      "prompt_fr": "Regardez l'image et écrivez la profession au masculin (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết tên nghề 'thợ làm bánh mì' kèm mạo từ:",
+      "answer": "un boulanger",
+      "accepted_variants": [
+        "un boulanger",
+        "le boulanger"
+      ],
+      "explanation_vi": "Theo Cahier d'exercices — Leçon 4 (trang 10, Ex.1): 'Mon père est boulanger' ('un boulanger').",
+      "source_ref": "Cahier L4 - p.10"
+    },
+    {
+      "id": "L4_ex_28",
+      "lesson": 4,
+      "skill_tag": "accent_orthographe",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "famille_soeur",
+      "image_caption_vi": "Người chị/em gái (nhớ chữ ghép 'œ' trong tiếng Pháp!)",
+      "prompt_fr": "Regardez l'image et écrivez le mot de la famille en français (avec l'article « une » ou « la »).",
+      "prompt_vi": "Nhìn hình minh họa và viết từ 'chị/em gái' kèm mạo từ (chú ý chữ ghép œ):",
+      "answer": "une sœur",
+      "accepted_variants": [
+        "une sœur",
+        "la sœur"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 4 (trang 21): 'une sœur' viết với chữ ghép 'œ' (bấm nút œ trên thanh gõ dấu).",
+      "source_ref": "Livre L4 - p.21"
+    }
+  ]
+}

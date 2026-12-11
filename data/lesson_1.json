@@ -1,0 +1,891 @@
+{
+  "lesson_id": 1,
+  "unit": 1,
+  "title_fr": "Leçon 1 : Bienvenue !",
+  "title_vi": "Bài 1: Chào hỏi, Tự giới thiệu & Quốc tịch",
+  "objectives": [
+    "Chào hỏi lịch sự bằng 'Bonjour, monsieur / madame' và tự giới thiệu tên, họ.",
+    "Chia động từ 'être' và 's'appeler' ở thì hiện tại (các ngôi số ít và 'vous').",
+    "Nhận diện và chia đúng giống đực / giống cái cho các tính từ chỉ quốc tịch.",
+    "Đặt câu hỏi nhận diện người với 'Qui est-ce ?' và phân biệt 'C'est...' với 'Il/Elle est...'."
+  ],
+  "phonetics_focus": {
+    "topic_fr": "L'intonation montante et descendante",
+    "topic_vi": "Ngữ điệu đi lên (câu hỏi) và đi xuống (câu khẳng định)",
+    "tips_vi": "Trong câu khẳng định, giọng đi xuống nhẹ ở âm tiết cuối (Vous êtes français. ↘). Trong câu hỏi không có từ để hỏi, giọng phải đi lên rõ rệt ở cuối câu để người nghe nhận biết đây là câu hỏi (Il s'appelle Paul ? ↗).",
+    "examples": [
+      "Vous êtes français. (↘) — Câu khẳng định",
+      "Vous êtes français ? (↗) — Câu hỏi lên giọng cuối câu",
+      "Il s'appelle Paul ? (↗) — Oui, il s'appelle Paul. (↘)"
+    ]
+  },
+  "audio_tracks": [
+    {
+      "id": "L1_tr07",
+      "title": "Leçon 1 — Club Océan : Dialogue 3 (Tốc độ chuẩn)",
+      "src": "../assets/audio/L1_track07_club_ocean_d3.mp3",
+      "page_ref": "Livre p. 14"
+    },
+    {
+      "id": "L1_tr08",
+      "title": "Leçon 1 — Club Océan : Dialogue 3 (Tốc độ chậm)",
+      "src": "../assets/audio/L1_track08_club_ocean_d3_lent.mp3",
+      "page_ref": "Livre p. 14"
+    },
+    {
+      "id": "L1_tr09",
+      "title": "Leçon 1 — Club Océan : Dialogue 4 (Tốc độ chuẩn)",
+      "src": "../assets/audio/L1_track09_club_ocean_d4.mp3",
+      "page_ref": "Livre p. 14"
+    },
+    {
+      "id": "L1_tr10",
+      "title": "Leçon 1 — Club Océan : Dialogue 4 (Tốc độ chậm)",
+      "src": "../assets/audio/L1_track10_club_ocean_d4_lent.mp3",
+      "page_ref": "Livre p. 14"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "L1_voc_01",
+      "term_fr": "bonjour",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "xin chào (ban ngày, lịch sự)",
+      "ipa": "/bɔ̃.ʒuʁ/",
+      "example_fr": "Bonjour, madame Doucet.",
+      "example_vi": "Xin chào, bà Doucet.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_02",
+      "term_fr": "monsieur",
+      "article": null,
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "ông / ngài / anh (xưng hô lịch sự)",
+      "ipa": "/mə.sjø/",
+      "example_fr": "Bonjour, monsieur Falco.",
+      "example_vi": "Xin chào, ông Falco.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_03",
+      "term_fr": "madame",
+      "article": null,
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "bà / cô / chị (xưng hô lịch sự)",
+      "ipa": "/ma.dam/",
+      "example_fr": "Vous êtes madame Doucet ?",
+      "example_vi": "Bà là bà Doucet phải không ạ?",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_04",
+      "term_fr": "un nom",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "họ (tên họ gia đình)",
+      "ipa": "/œ̃ nɔ̃/",
+      "example_fr": "Mon nom est Falco.",
+      "example_vi": "Họ của tôi là Falco.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_05",
+      "term_fr": "un prénom",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "tên gọi (tên riêng)",
+      "ipa": "/œ̃ pʁe.nɔ̃/",
+      "example_fr": "Aldo, c'est son prénom.",
+      "example_vi": "Aldo là tên riêng của ông ấy.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_06",
+      "term_fr": "un mari",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "người chồng",
+      "ipa": "/œ̃ ma.ʁi/",
+      "example_fr": "Voici Aldo, mon mari.",
+      "example_vi": "Đây là Aldo, chồng của tôi.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_07",
+      "term_fr": "une femme",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "người vợ / người phụ nữ",
+      "ipa": "/yn fam/",
+      "example_fr": "Voici ma femme, Alice.",
+      "example_vi": "Đây là vợ tôi, Alice.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_08",
+      "term_fr": "un homme",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "người đàn ông",
+      "ipa": "/œ̃.n‿ɔm/",
+      "example_fr": "C'est un homme italien.",
+      "example_vi": "Đó là một người đàn ông Ý.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_09",
+      "term_fr": "un étudiant",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "nam sinh viên",
+      "ipa": "/œ̃.n‿e.ty.djɑ̃/",
+      "example_fr": "Paul est un étudiant français.",
+      "example_vi": "Paul là một nam sinh viên người Pháp.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_10",
+      "term_fr": "une étudiante",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "nữ sinh viên",
+      "ipa": "/y.n‿e.ty.djɑ̃t/",
+      "example_fr": "Clara est une étudiante espagnole.",
+      "example_vi": "Clara là một nữ sinh viên Tây Ban Nha.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_11",
+      "term_fr": "un voisin",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "người hàng xóm (nam)",
+      "ipa": "/œ̃ vwa.zɛ̃/",
+      "example_fr": "Voici Lucas, un voisin.",
+      "example_vi": "Đây là Lucas, một người hàng xóm.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_12",
+      "term_fr": "une voisine",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "người hàng xóm (nữ)",
+      "ipa": "/yn vwa.zin/",
+      "example_fr": "Nicole est une voisine sympa.",
+      "example_vi": "Nicole là một người hàng xóm dễ mến.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_13",
+      "term_fr": "être",
+      "article": null,
+      "gender": null,
+      "pos": "verb",
+      "meaning_vi": "thì, là, ở",
+      "ipa": "/ɛtʁ/",
+      "example_fr": "Je suis Alice Doucet.",
+      "example_vi": "Tôi là Alice Doucet.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_14",
+      "term_fr": "s'appeler",
+      "article": null,
+      "gender": null,
+      "pos": "verb",
+      "meaning_vi": "tên là (tự gọi tên)",
+      "ipa": "/sa.ple/",
+      "example_fr": "Je m'appelle Nicole Falco.",
+      "example_vi": "Tôi tên là Nicole Falco.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_15",
+      "term_fr": "français / française",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "(thuộc) Pháp / người Pháp",
+      "ipa": "/fʁɑ̃.sɛ/ ; /fʁɑ̃.sɛz/",
+      "example_fr": "Il est français. Elle est française.",
+      "example_vi": "Anh ấy là người Pháp. Cô ấy là người Pháp.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_16",
+      "term_fr": "italien / italienne",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "(thuộc) Ý / người Ý",
+      "ipa": "/i.ta.ljɛ̃/ ; /i.ta.ljɛn/",
+      "example_fr": "Aldo est italien. Sofia est italienne.",
+      "example_vi": "Aldo là người Ý. Sofia là người Ý.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_17",
+      "term_fr": "espagnol / espagnole",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "(thuộc) Tây Ban Nha",
+      "ipa": "/ɛs.pa.ɲɔl/",
+      "example_fr": "Carlos est espagnol. Maria est espagnole.",
+      "example_vi": "Carlos là người Tây Ban Nha. Maria là người Tây Ban Nha.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_18",
+      "term_fr": "allemand / allemande",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "(thuộc) Đức / người Đức",
+      "ipa": "/al.mɑ̃/ ; /al.mɑ̃d/",
+      "example_fr": "Il est allemand. Elle est allemande.",
+      "example_vi": "Anh ấy là người Đức. Cô ấy là người Đức.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_19",
+      "term_fr": "polonais / polonaise",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "(thuộc) Ba Lan / người Ba Lan",
+      "ipa": "/pɔ.lɔ.nɛ/ ; /pɔ.lɔ.nɛz/",
+      "example_fr": "Elle est polonaise.",
+      "example_vi": "Cô ấy là người Ba Lan.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_20",
+      "term_fr": "américain / américaine",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "(thuộc) Mỹ / người Mỹ",
+      "ipa": "/a.me.ʁi.kɛ̃/ ; /a.me.ʁi.kɛn/",
+      "example_fr": "John est américain. Kate est américaine.",
+      "example_vi": "John là người Mỹ. Kate là người Mỹ.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_21",
+      "term_fr": "voici / voilà",
+      "article": null,
+      "gender": null,
+      "pos": "prep",
+      "meaning_vi": "đây là / kia là",
+      "ipa": "/vwa.si/ ; /vwa.la/",
+      "example_fr": "Voici Aldo, mon mari.",
+      "example_vi": "Đây là Aldo, chồng tôi.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_22",
+      "term_fr": "Qui est-ce ?",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "Đây là ai? / Ai vậy?",
+      "ipa": "/ki ɛs/",
+      "example_fr": "Qui est-ce ? — C'est Aldo Falco.",
+      "example_vi": "Đây là ai? — Đó là Aldo Falco.",
+      "source_ref": "Livre L1"
+    }
+  ],
+  "grammar_points": [
+    {
+      "id": "L1_gr_01",
+      "title_fr": "Le verbe « être » (au singulier + vous)",
+      "title_vi": "Động từ « être » ở hiện tại (số ít + vous)",
+      "rule_vi": "Trong tiếng Pháp, động từ chia luôn bắt buộc có đại từ chủ ngữ đi kèm: je suis (tôi là), tu es (bạn là), il/elle est (anh ấy/cô ấy là), vous êtes (ông/bà/các bạn là). Dùng 'vous' để xưng hô lịch sự với người lạ, cấp trên hoặc nói với nhiều người.",
+      "common_trap_vi": "Lược bỏ đại từ chủ ngữ giống tiếng Việt (viết 'Suis français' là sai), hoặc dùng nhầm 'vous est' thay vì 'vous êtes' (nhớ dấu mũ ê).",
+      "examples": [
+        {
+          "fr": "Je suis Alice Doucet.",
+          "vi": "Tôi là Alice Doucet."
+        },
+        {
+          "fr": "Vous êtes français, monsieur ?",
+          "vi": "Ông là người Pháp phải không ạ?"
+        },
+        {
+          "fr": "Il est italien et elle est française.",
+          "vi": "Anh ấy là người Ý và cô ấy là người Pháp."
+        }
+      ]
+    },
+    {
+      "id": "L1_gr_02",
+      "title_fr": "Le verbe « s'appeler » (au singulier + vous)",
+      "title_vi": "Động từ phản thân « s'appeler » (tên là)",
+      "rule_vi": "Công thức: je m'appelle, tu t'appelles, il/elle s'appelle, vous vous appelez. Lưu ý: nhân đôi chữ 'l' (-ll-) ở các ngôi số ít (m'appelle, t'appelles, s'appelle), nhưng ngôi 'vous' chỉ có 1 chữ 'l' (vous vous appelez).",
+      "common_trap_vi": "Quên đại từ phản thân (viết 'Je appelle'), quên gấp đôi 'l' ở 'je m'appelle', hoặc viết thừa 2 chữ 'l' ở 'vous vous appellez' (sai).",
+      "examples": [
+        {
+          "fr": "Je m'appelle Nicole Falco.",
+          "vi": "Tôi tên là Nicole Falco."
+        },
+        {
+          "fr": "Comment vous vous appelez ?",
+          "vi": "Ông/Bà tên là gì ạ?"
+        },
+        {
+          "fr": "Il s'appelle Aldo et elle s'appelle Alice.",
+          "vi": "Ông ấy tên là Aldo và bà ấy tên là Alice."
+        }
+      ]
+    },
+    {
+      "id": "L1_gr_03",
+      "title_fr": "Le masculin et le féminin des adjectifs de nationalité",
+      "title_vi": "Giống đực và giống cái của tính từ quốc tịch",
+      "rule_vi": "Quy tắc chung: thêm '-e' vào cuối dạng giống đực (français → française, espagnol → espagnole, allemand → allemande). Các tính từ tận cùng bằng '-ien' nhân đôi 'n' rồi thêm '-e': italien → italienne, autrichien → autrichienne. Ngoại lệ: grec (không đổi ở L1 hoặc grecque). Lưu ý: KHÔNG viết hoa tính từ quốc tịch.",
+      "common_trap_vi": "Viết hoa tính từ quốc tịch theo thói quen tiếng Anh (*Il est Français* là sai chuẩn viết văn bản, phải viết *Il est français*), hoặc quên nhân đôi 'n' ở *italienne / autrichienne*.",
+      "examples": [
+        {
+          "fr": "Paul est français. / Marie est française.",
+          "vi": "Paul là người Pháp. / Marie là người Pháp."
+        },
+        {
+          "fr": "Marco est italien. / Giulia est italienne.",
+          "vi": "Marco là người Ý. / Giulia là người Ý."
+        },
+        {
+          "fr": "Hans est autrichien. / Anna est autrichienne.",
+          "vi": "Hans là người Áo. / Anna là người Áo."
+        }
+      ]
+    },
+    {
+      "id": "L1_gr_04",
+      "title_fr": "Identifier quelqu'un : « Qui est-ce ? — C'est... »",
+      "title_vi": "Hỏi và giới thiệu nhận diện người: « Qui est-ce ? »",
+      "rule_vi": "Để hỏi 'Đây là ai?', dùng 'Qui est-ce ?'. Để trả lời hoặc giới thiệu người với tên riêng hoặc danh từ có mạo từ, dùng 'C'est + tên / mạo từ + danh từ' (C'est Aldo / C'est un étudiant). Khi mô tả tính từ quốc tịch không có mạo từ, dùng 'Il est / Elle est + tính từ' (Il est italien).",
+      "common_trap_vi": "Nhầm lẫn nói *Il est un étudiant* thay vì *C'est un étudiant* ở cấp độ A1, hoặc dùng *C'est français* khi muốn nói *Anh ấy là người Pháp*.",
+      "examples": [
+        {
+          "fr": "Qui est-ce ? — C'est Aldo Falco.",
+          "vi": "Đây là ai? — Đó là Aldo Falco."
+        },
+        {
+          "fr": "C'est une étudiante. Elle est polonaise.",
+          "vi": "Đó là một nữ sinh viên. Cô ấy là người Ba Lan."
+        },
+        {
+          "fr": "Voici Nicole, c'est ma voisine.",
+          "vi": "Đây là Nicole, cô ấy là hàng xóm của tôi."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1_ex_01",
+      "lesson": 1,
+      "skill_tag": "conj_etre_avoir",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt_fr": "Bonjour, madame. Vous ___ française ?",
+      "prompt_vi": "Điền dạng đúng của động từ 'être' ở hiện tại:",
+      "answer": "êtes",
+      "accepted_variants": [
+        "êtes"
+      ],
+      "explanation_vi": "Ngôi 'vous' đi với động từ 'être' chia là 'êtes' (có dấu mũ ê).",
+      "source_ref": "Cahier L1"
+    },
+    {
+      "id": "L1_ex_02",
+      "lesson": 1,
+      "skill_tag": "conj_sappeler_aller",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Je ___ Alice Doucet.",
+      "prompt_vi": "Chọn dạng đúng của động từ 's'appeler' với ngôi 'je':",
+      "options": [
+        "m'appelle",
+        "appelle",
+        "m'appelez",
+        "t'appelles"
+      ],
+      "answer": "m'appelle",
+      "explanation_vi": "Với 'je', động từ phản thân s'appeler chia là 'm'appelle' (có đại từ m' và hai chữ l).",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_ex_03",
+      "lesson": 1,
+      "skill_tag": "conj_sappeler_aller",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Comment vous vous ___ , monsieur ?",
+      "prompt_vi": "Chọn dạng đúng của động từ 's'appeler' với ngôi 'vous':",
+      "options": [
+        "appelez",
+        "appellez",
+        "appelle",
+        "appelles"
+      ],
+      "answer": "appelez",
+      "explanation_vi": "Với ngôi 'vous', động từ s'appeler chỉ giữ 1 chữ 'l': 'vous vous appelez'.",
+      "source_ref": "Cahier L1"
+    },
+    {
+      "id": "L1_ex_04",
+      "lesson": 1,
+      "skill_tag": "gender_agreement",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Sofia habite à Rome. Elle est ___.",
+      "prompt_vi": "Chọn tính từ quốc tịch giống cái đúng:",
+      "options": [
+        "italien",
+        "italienne",
+        "italiene",
+        "Italienne"
+      ],
+      "answer": "italienne",
+      "explanation_vi": "'italien' khi chuyển sang giống cái nhân đôi 'n' và thêm '-e': 'italienne' (và không viết hoa).",
+      "source_ref": "Cahier L1"
+    },
+    {
+      "id": "L1_ex_05",
+      "lesson": 1,
+      "skill_tag": "gender_agreement",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Anna est ___. (nước Áo)",
+      "prompt_vi": "Chọn tính từ quốc tịch giống cái đúng cho 'nước Áo':",
+      "options": [
+        "autrichien",
+        "autrichienne",
+        "allemande",
+        "américaine"
+      ],
+      "answer": "autrichienne",
+      "explanation_vi": "Tính từ chỉ người Áo giống đực là 'autrichien', giống cái là 'autrichienne'.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_ex_06",
+      "lesson": 1,
+      "skill_tag": "vocab_general",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "___ est-ce ? — C'est Aldo Falco.",
+      "prompt_vi": "Chọn từ để hỏi người phù hợp:",
+      "options": [
+        "Qui",
+        "Quel",
+        "Comment",
+        "Où"
+      ],
+      "answer": "Qui",
+      "explanation_vi": "Dùng 'Qui est-ce ?' để hỏi nhận diện người ('Đây là ai?').",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_ex_07",
+      "lesson": 1,
+      "skill_tag": "conj_etre_avoir",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt_fr": "Bonjour ! Je ___ Paul. Et vous, vous ___ monsieur Martin ?",
+      "prompt_vi": "Điền 2 dạng chia của động từ 'être' (ngăn cách bằng dấu phẩy):",
+      "answer": "suis, êtes",
+      "accepted_variants": [
+        "suis, êtes",
+        "suis , êtes"
+      ],
+      "explanation_vi": "Ngôi 'je' → 'suis' ; ngôi 'vous' → 'êtes'.",
+      "source_ref": "Cahier L1"
+    },
+    {
+      "id": "L1_ex_08",
+      "lesson": 1,
+      "skill_tag": "gender_agreement",
+      "type": "transform",
+      "difficulty": "medium",
+      "prompt_fr": "Mettez au masculin : Elle est étudiante et elle est mexicaine.",
+      "prompt_vi": "Chuyển câu sau sang giống đực:",
+      "answer": "Il est étudiant et il est mexicain.",
+      "accepted_variants": [
+        "Il est étudiant et il est mexicain"
+      ],
+      "explanation_vi": "elle → il ; étudiante → étudiant ; mexicaine → mexicain.",
+      "source_ref": "Cahier L1"
+    },
+    {
+      "id": "L1_ex_09",
+      "lesson": 1,
+      "skill_tag": "gender_agreement",
+      "type": "transform",
+      "difficulty": "medium",
+      "prompt_fr": "Mettez au féminin : Il est polonais et il est voisin.",
+      "prompt_vi": "Chuyển câu sau sang giống cái:",
+      "answer": "Elle est polonaise et elle est voisine.",
+      "accepted_variants": [
+        "Elle est polonaise et elle est voisine"
+      ],
+      "explanation_vi": "il → elle ; polonais → polonaise ; voisin → voisine.",
+      "source_ref": "Cahier L1"
+    },
+    {
+      "id": "L1_ex_10",
+      "lesson": 1,
+      "skill_tag": "register_tu_vous",
+      "type": "matching",
+      "difficulty": "easy",
+      "prompt_fr": "Associez chaque question à la réponse qui convient.",
+      "prompt_vi": "Nối câu hỏi với câu trả lời phù hợp:",
+      "pairs": [
+        {
+          "left": "Qui est-ce ?",
+          "right": "C'est Nicole Falco."
+        },
+        {
+          "left": "Vous êtes français ?",
+          "right": "Oui, je suis français."
+        },
+        {
+          "left": "Il s'appelle Paul ?",
+          "right": "Non, il s'appelle Aldo."
+        },
+        {
+          "left": "Comment vous vous appelez ?",
+          "right": "Je m'appelle Alice Doucet."
+        }
+      ],
+      "explanation_vi": "Chú ý sự tương ứng chủ ngữ hỏi–đáp: vous → je ; il → il ; Qui est-ce ? → C'est...",
+      "source_ref": "Cahier L1"
+    },
+    {
+      "id": "L1_ex_11",
+      "lesson": 1,
+      "skill_tag": "reading_dialogue",
+      "type": "ordering",
+      "difficulty": "medium",
+      "prompt_fr": "Mettez le dialogue au Club Océan en ordre.",
+      "prompt_vi": "Sắp xếp đoạn hội thoại làm quen theo đúng thứ tự:",
+      "items_in_correct_order": [
+        "Bonjour, madame.",
+        "Bonjour, monsieur. Comment vous vous appelez ?",
+        "Je m'appelle Aldo Falco. Et voici ma femme, Nicole.",
+        "Enchantée ! Vous êtes italiens ?"
+      ],
+      "explanation_vi": "Trình tự tự nhiên: Chào hỏi → Hỏi tên → Tự giới thiệu và giới thiệu vợ → Hỏi quốc tịch.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_ex_12",
+      "lesson": 1,
+      "skill_tag": "gender_agreement",
+      "type": "odd_one_out",
+      "difficulty": "easy",
+      "prompt_fr": "Trouvez l'intrus (attention au genre).",
+      "prompt_vi": "Tìm từ khác loại (chú ý giống đực / giống cái):",
+      "options": [
+        "italienne",
+        "espagnole",
+        "allemand",
+        "française"
+      ],
+      "answer": "allemand",
+      "explanation_vi": "'italienne', 'espagnole', 'française' đều ở giống cái; 'allemand' ở giống đực.",
+      "source_ref": "Cahier L1"
+    },
+    {
+      "id": "L1_ex_13",
+      "lesson": 1,
+      "skill_tag": "register_tu_vous",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt_fr": "Vrai ou Faux ? On dit « Bonjour monsieur, tu t'appelles Paul ? » à un inconnu dans un contexte formel.",
+      "prompt_vi": "Đúng hay Sai? Ta nói « Bonjour monsieur, tu t'appelles Paul ? » với người lạ trong ngữ cảnh lịch sự.",
+      "answer": false,
+      "explanation_vi": "Sai (Faux). Không được trộn 'monsieur' (lịch sự) với 'tu' (thân mật). Phải dùng 'vous vous appelez'.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_ex_14",
+      "lesson": 1,
+      "skill_tag": "accent_orthographe",
+      "type": "accent_fix",
+      "difficulty": "medium",
+      "prompt_fr": "Ajoutez les accents : vous etes etudiante francaise ? — oui, et voici mon prenom.",
+      "prompt_vi": "Thêm dấu tiếng Pháp và viết hoa đúng chuẩn cho câu sau:",
+      "answer": "Vous êtes étudiante française ? — Oui, et voici mon prénom.",
+      "accepted_variants": [
+        "Vous êtes étudiante française ? — Oui, et voici mon prénom",
+        "Vous êtes étudiante française ? - Oui, et voici mon prénom."
+      ],
+      "explanation_vi": "Các chữ cần dấu: êtes (ê), étudiante (é), française (ç), prénom (é). Viết hoa đầu câu 'Vous' và 'Oui'.",
+      "source_ref": "Cahier L1"
+    },
+    {
+      "id": "L1_ex_15",
+      "lesson": 1,
+      "skill_tag": "phonetics",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt_fr": "Vrai ou Faux ? Dans la question « Il est espagnol ? », l'intonation monte à la fin de la phrase.",
+      "prompt_vi": "Đúng hay Sai? Trong câu hỏi « Il est espagnol ? », ngữ điệu đi lên ở cuối câu.",
+      "answer": true,
+      "explanation_vi": "Đúng (Vrai). Câu hỏi không có từ để hỏi bắt buộc lên giọng ở cuối câu để phân biệt với câu khẳng định.",
+      "source_ref": "Livre L1 - Prononcez"
+    },
+    {
+      "id": "L1_ex_16",
+      "lesson": 1,
+      "skill_tag": "vocab_general",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Voici Aldo, mon ___, et Alice, ma femme.",
+      "prompt_vi": "Điền danh từ tiếng Pháp có nghĩa 'chồng':",
+      "answer": "mari",
+      "accepted_variants": [
+        "mari"
+      ],
+      "explanation_vi": "'mon mari' = chồng tôi ; 'ma femme' = vợ tôi.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_ex_17",
+      "lesson": 1,
+      "skill_tag": "conj_etre_avoir",
+      "type": "fill_blank",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Bonjour ! Je ___ Nicole Falco. Et lui, c'___ Aldo : il ___ italien. (être)",
+      "prompt_vi": "Điền 3 dạng chia đúng của động từ 'être' (ngăn cách bằng dấu phẩy):",
+      "answer": "suis, est, est",
+      "accepted_variants": [
+        "suis, est, est",
+        "suis , est , est"
+      ],
+      "explanation_vi": "je → suis ; c'est (ce + est) ; il → est.",
+      "source_ref": "Livre & Cahier L1"
+    },
+    {
+      "id": "L1_ex_18",
+      "lesson": 1,
+      "skill_tag": "conj_sappeler_aller",
+      "type": "fill_blank",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Tu t'___ comment ? — Je m'___ Clara, et vous, comment vous vous ___ ? (s'appeler)",
+      "prompt_vi": "Chia động từ 's'appeler' cho 3 ngôi tu, je, vous (ngăn cách bằng dấu phẩy):",
+      "answer": "appelles, appelle, appelez",
+      "accepted_variants": [
+        "appelles, appelle, appelez",
+        "appelles , appelle , appelez"
+      ],
+      "explanation_vi": "tu t'appelles (2 chữ l + s) ; je m'appelle (2 chữ l) ; vous vous appelez (1 chữ l + ez).",
+      "source_ref": "Cahier L1"
+    },
+    {
+      "id": "L1_ex_19",
+      "lesson": 1,
+      "skill_tag": "gender_agreement",
+      "type": "mcq",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Quelle phrase est 100 % correcte (attention à l'accord et aux majuscules) ?",
+      "prompt_vi": "Chọn câu giới thiệu đúng 100% ngữ pháp và quy tắc viết hoa tiếng Pháp:",
+      "options": [
+        "Elle est Américaine et elle s'appelle Kate.",
+        "Elle est américaine et elle s'appelle Kate.",
+        "Elle est américain et elle s'appelle Kate.",
+        "C'est américaine et elle s'appelle Kate."
+      ],
+      "answer": "Elle est américaine et elle s'appelle Kate.",
+      "explanation_vi": "1) Tính từ quốc tịch KHÔNG viết hoa ('américaine', không phải 'Américaine'); 2) Hợp giống cái ('américaine'); 3) Không dùng 'C'est + tính từ'.",
+      "source_ref": "Cahier L1"
+    },
+    {
+      "id": "L1_ex_20",
+      "lesson": 1,
+      "skill_tag": "article_choice",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Qui est-ce ? — ___ Aldo Falco, et ___ un voisin sympa.",
+      "prompt_vi": "Chọn cụm từ đúng khi giới thiệu tên riêng và danh từ có mạo từ:",
+      "options": [
+        "Il est / Il est",
+        "C'est / c'est",
+        "C'est / il est",
+        "Il est / c'est"
+      ],
+      "answer": "C'est / c'est",
+      "explanation_vi": "Trước tên riêng ('Aldo Falco') và danh từ có mạo từ ('un voisin') luôn dùng 'C'est...', không dùng 'Il est...'.",
+      "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_ex_21",
+      "lesson": 1,
+      "skill_tag": "register_tu_vous",
+      "type": "transform",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Mettez au masculin : Voici madame Doucet : elle est étudiante, elle est française.",
+      "prompt_vi": "Chuyển câu sau sang giống đực (madame → monsieur):",
+      "answer": "Voici monsieur Doucet : il est étudiant, il est français.",
+      "accepted_variants": [
+        "Voici monsieur Doucet : il est étudiant, il est français"
+      ],
+      "explanation_vi": "madame → monsieur ; elle → il ; étudiante → étudiant ; française → français.",
+      "source_ref": "Cahier L1"
+    },
+    {
+      "id": "L1_ex_22",
+      "lesson": 1,
+      "skill_tag": "conj_etre_avoir",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Complétez avec être ou s'appeler : C'___ ma femme. Elle ___ Laura.",
+      "prompt_vi": "Theo Cahier d'exercices — Leçon 1 (Ex.5), điền dạng chia đúng của 'être' và 's'appeler' (ngăn cách bằng dấu phẩy):",
+      "answer": "est, s'appelle",
+      "accepted_variants": [
+        "est, s'appelle",
+        "est , s'appelle"
+      ],
+      "explanation_vi": "Theo Cahier d'exercices — Leçon 1 (trang 5, Ex.5): 'C'est ma femme. Elle s'appelle Laura.'",
+      "source_ref": "Cahier L1 - p.5, Ex.5"
+    },
+    {
+      "id": "L1_ex_23",
+      "lesson": 1,
+      "skill_tag": "vocab_general",
+      "type": "matching",
+      "difficulty": "easy",
+      "prompt_fr": "Associez chaque personne à son pays (Cahier L1 - Ex.2B).",
+      "prompt_vi": "Theo Cahier d'exercices — Leçon 1 (Ex.2B), nối từng nhân vật với tên quốc gia tương ứng:",
+      "pairs": [
+        {
+          "left": "Caterina, l'Italienne",
+          "right": "l'Italie"
+        },
+        {
+          "left": "Marlen, l'Allemande",
+          "right": "l'Allemagne"
+        },
+        {
+          "left": "Junko, la Japonaise",
+          "right": "le Japon"
+        },
+        {
+          "left": "Bill, l'Américain",
+          "right": "les États-Unis"
+        }
+      ],
+      "explanation_vi": "Theo Cahier d'exercices — Leçon 1 (trang 4, Ex.2B): lưu ý viết hoa tên quốc gia và danh từ chỉ người quốc tịch (l'Italienne, l'Allemande).",
+      "source_ref": "Cahier L1 - p.4, Ex.2B"
+    },
+    {
+      "id": "L1_ex_24",
+      "lesson": 1,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "svg_preset": "bonjour",
+      "image_caption_vi": "Hai người gặp nhau và bắt tay chào hỏi lịch sự ban ngày",
+      "prompt_fr": "Regardez l'image et écrivez la salutation en français.",
+      "prompt_vi": "Nhìn hình minh họa và viết lời chào tiếng Pháp:",
+      "answer": "bonjour",
+      "accepted_variants": [
+        "bonjour",
+        "Bonjour",
+        "Bonjour !"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 1 (trang 14–15): lời chào ban ngày lịch sự là 'Bonjour'.",
+      "source_ref": "Livre L1 - p.14"
+    },
+    {
+      "id": "L1_ex_25",
+      "lesson": 1,
+      "skill_tag": "gender_agreement",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "etudiant_m",
+      "image_caption_vi": "Một nam sinh viên cầm sách (giống đực — dùng mạo từ 'un')",
+      "prompt_fr": "Regardez l'image et écrivez le mot en français (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết từ 'nam sinh viên' kèm mạo từ không xác định:",
+      "answer": "un étudiant",
+      "accepted_variants": [
+        "un étudiant",
+        "l'étudiant"
+      ],
+      "explanation_vi": "Theo Livre & Cahier — Leçon 1: nam sinh viên là 'un étudiant' (nhớ dấu sắc é).",
+      "source_ref": "Cahier L1 - p.4"
+    },
+    {
+      "id": "L1_ex_26",
+      "lesson": 1,
+      "skill_tag": "gender_agreement",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "etudiante_f",
+      "image_caption_vi": "Một nữ sinh viên cầm sách (giống cái — dùng mạo từ 'une')",
+      "prompt_fr": "Regardez l'image et écrivez le mot en français (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết từ 'nữ sinh viên' kèm mạo từ không xác định:",
+      "answer": "une étudiante",
+      "accepted_variants": [
+        "une étudiante",
+        "l'étudiante"
+      ],
+      "explanation_vi": "Theo Cahier d'exercices — Leçon 1 (trang 4, Ex.1): nữ sinh viên thêm -e thành 'une étudiante'.",
+      "source_ref": "Cahier L1 - p.4"
+    },
+    {
+      "id": "L1_ex_27",
+      "lesson": 1,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "svg_preset": "mari_femme",
+      "image_caption_vi": "Cặp vợ chồng (viết cặp danh từ: người chồng et người vợ)",
+      "prompt_fr": "Regardez l'image et écrivez : un ___ et une ___.",
+      "prompt_vi": "Nhìn hình minh họa và viết cụm 'một người chồng và một người vợ' (bằng tiếng Pháp):",
+      "answer": "un mari et une femme",
+      "accepted_variants": [
+        "un mari et une femme",
+        "le mari et la femme"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 1 (trang 14): 'un mari' (người chồng) và 'une femme' (người vợ).",
+      "source_ref": "Livre L1 - p.14"
+    },
+    {
+      "id": "L1_ex_28",
+      "lesson": 1,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "svg_preset": "badge_nom",
+      "image_caption_vi": "Thẻ tên ghi chữ 'PRÉNOM : Alice' (danh từ chỉ tên riêng, giống đực)",
+      "prompt_fr": "Regardez l'image et écrivez le mot désignant le petit nom (avec l'article).",
+      "prompt_vi": "Nhìn hình thẻ tên và viết từ tiếng Pháp chỉ 'tên gọi / tên riêng' kèm mạo từ:",
+      "answer": "un prénom",
+      "accepted_variants": [
+        "un prénom",
+        "le prénom"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 1 (trang 15): 'un prénom' là tên riêng (nhớ dấu sắc é), phân biệt với 'un nom' (họ).",
+      "source_ref": "Livre L1 - p.15"
+    }
+  ]
+}

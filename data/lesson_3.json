@@ -1,0 +1,928 @@
+{
+  "lesson_id": 3,
+  "unit": 1,
+  "title_fr": "Leçon 3 : Ça va bien ?",
+  "title_vi": "Bài 3: Hỏi thăm sức khỏe, Thông tin cá nhân & Số đếm 21–69",
+  "objectives": [
+    "Phân biệt và sử dụng nhất quán cách xưng hô thân mật (tu) và lịch sự (vous) khi hỏi thăm sức khỏe.",
+    "Chia động từ 'aller' và 'avoir' ở thì hiện tại (số ít + vous); dùng đúng 'avoir' để nói tuổi.",
+    "Sử dụng đúng tính từ sở hữu số ít (mon/ma, ton/ta, son/sa, votre), đặc biệt bẫy nguyên âm (mon amie, son adresse).",
+    "Đặt câu hỏi thông tin cá nhân với 'Quel / Quelle' và đếm/viết số từ 21 đến 69 cùng số điện thoại kiểu Pháp."
+  ],
+  "phonetics_focus": {
+    "topic_fr": "L'accent tonique en fin de groupe",
+    "topic_vi": "Trọng âm ở âm tiết cuối cùng của mỗi nhóm từ",
+    "tips_vi": "Khác với tiếng Anh (nhấn trọng âm từng từ), tiếng Pháp chỉ nhấn nhẹ và kéo dài ở âm tiết cuối cùng của cả một cụm từ hoặc nhóm ý: 'Paul Dufaut // a une adresse e-mail.' (nhấn ở 'faut' và 'mail').",
+    "examples": [
+      "Paul Du-FAUT // a une adresse e-MAIL.",
+      "Comment allez-VOUS ?",
+      "J'ai vingt-deux ANS."
+    ]
+  },
+  "audio_tracks": [
+    {
+      "id": "L3_tr24",
+      "title": "Leçon 3 — Qui a la parole ? (Dialogues p. 18)",
+      "src": "../assets/audio/L3_track24_qui_a_la_parole.mp3",
+      "page_ref": "Livre p. 18"
+    },
+    {
+      "id": "L3_tr25",
+      "title": "Leçon 3 — Bingo ! Nombres de 21 à 62",
+      "src": "../assets/audio/L3_track25_nombres_bingo.mp3",
+      "page_ref": "Livre p. 19"
+    },
+    {
+      "id": "L3_tr27",
+      "title": "Leçon 3 — Prononcez : L'accent tonique",
+      "src": "../assets/audio/L3_track27_accent_tonique.mp3",
+      "page_ref": "Livre p. 19"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "L3_voc_01",
+      "term_fr": "salut",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "chào / tạm biệt (thân mật với bạn bè, dùng với 'tu')",
+      "ipa": "/sa.ly/",
+      "example_fr": "Salut ! Tu vas bien ?",
+      "example_vi": "Chào cậu! Cậu khỏe không?",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_02",
+      "term_fr": "ça va bien",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "khỏe / ổn cả",
+      "ipa": "/sa va bjɛ̃/",
+      "example_fr": "Oui, ça va bien, merci. Et toi ?",
+      "example_vi": "Ừ, tớ khỏe, cảm ơn. Còn cậu?",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_03",
+      "term_fr": "bonne journée",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "chúc một ngày tốt lành",
+      "ipa": "/bɔn ʒuʁ.ne/",
+      "example_fr": "Au revoir, monsieur, bonne journée !",
+      "example_vi": "Chào ông ạ, chúc ông một ngày tốt lành!",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_04",
+      "term_fr": "bonsoir",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "chào buổi tối",
+      "ipa": "/bɔ̃.swaʁ/",
+      "example_fr": "Bonsoir, madame !",
+      "example_vi": "Chào buổi tối, bà!",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_05",
+      "term_fr": "bonne nuit",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "chúc ngủ ngon",
+      "ipa": "/bɔn nɥi/",
+      "example_fr": "Bonne nuit, les amis !",
+      "example_vi": "Chúc ngủ ngon nhé!",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_06",
+      "term_fr": "au revoir",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "tạm biệt",
+      "ipa": "/o ʁə.vwaʁ/",
+      "example_fr": "Au revoir et à bientôt !",
+      "example_vi": "Tạm biệt và hẹn gặp lại sớm!",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_07",
+      "term_fr": "un âge",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "tuổi tác",
+      "ipa": "/œ̃.n‿ɑʒ/",
+      "example_fr": "Il a quel âge maintenant ?",
+      "example_vi": "Bây giờ cậu ấy bao nhiêu tuổi?",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_08",
+      "term_fr": "un an",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "năm / tuổi",
+      "ipa": "/œ̃.n‿ɑ̃/",
+      "example_fr": "J'ai vingt-cinq ans.",
+      "example_vi": "Tôi 25 tuổi.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_09",
+      "term_fr": "une adresse",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "địa chỉ (giống cái nhưng bắt đầu bằng nguyên âm → mon/ton/son adresse)",
+      "ipa": "/y.n‿a.dʁɛs/",
+      "example_fr": "Quelle est ton adresse ?",
+      "example_vi": "Địa chỉ của bạn là gì?",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_10",
+      "term_fr": "un e-mail",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "thư điện tử / địa chỉ e-mail",
+      "ipa": "/œ̃.n‿i.mɛl/",
+      "example_fr": "J'ai votre adresse e-mail.",
+      "example_vi": "Tôi có địa chỉ e-mail của ông/bà.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_11",
+      "term_fr": "un numéro de téléphone",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "số điện thoại",
+      "ipa": "/œ̃ ny.me.ʁo də te.le.fɔn/",
+      "example_fr": "Quel est votre numéro de téléphone ?",
+      "example_vi": "Số điện thoại của ông/bà là gì?",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_12",
+      "term_fr": "une clé",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "chìa khóa",
+      "ipa": "/yn kle/",
+      "example_fr": "Voici la clé de votre chambre.",
+      "example_vi": "Đây là chìa khóa phòng của ông/bà.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_13",
+      "term_fr": "une chambre d'hôtel",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "phòng khách sạn",
+      "ipa": "/yn ʃɑ̃bʁ do.tɛl/",
+      "example_fr": "Vous avez la chambre vingt-trois.",
+      "example_vi": "Ông/Bà ở phòng số 23.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_14",
+      "term_fr": "un bébé",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "em bé",
+      "ipa": "/œ̃ be.be/",
+      "example_fr": "Elle a un bébé.",
+      "example_vi": "Cô ấy có một em bé.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_15",
+      "term_fr": "un garçon",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "cậu bé / con trai",
+      "ipa": "/œ̃ ɡaʁ.sɔ̃/",
+      "example_fr": "C'est un petit garçon.",
+      "example_vi": "Đó là một cậu bé.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_16",
+      "term_fr": "une fille",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "cô gái / con gái",
+      "ipa": "/yn fij/",
+      "example_fr": "Votre fille va bien ?",
+      "example_vi": "Con gái ông/bà khỏe chứ?",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_17",
+      "term_fr": "un fils",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "con trai (của bố mẹ; đọc âm s cuối [fis])",
+      "ipa": "/œ̃ fis/",
+      "example_fr": "Voici son fils, Romain.",
+      "example_vi": "Đây là con trai của ông ấy, Romain.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_18",
+      "term_fr": "un ami / une amie",
+      "article": "un",
+      "gender": "m/f",
+      "pos": "noun",
+      "meaning_vi": "người bạn (nam/nữ; trước nguyên âm luôn dùng mon/ton/son amie)",
+      "ipa": "/œ̃.n‿a.mi/ ; /y.n‿a.mi/",
+      "example_fr": "Voici mon amie Claire.",
+      "example_vi": "Đây là bạn của tôi, Claire.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_19",
+      "term_fr": "aller",
+      "article": null,
+      "gender": null,
+      "pos": "verb",
+      "meaning_vi": "đi / (hỏi thăm) khỏe, ổn",
+      "ipa": "/a.le/",
+      "example_fr": "Comment allez-vous ? — Je vais bien.",
+      "example_vi": "Ông/Bà có khỏe không? — Tôi khỏe.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_20",
+      "term_fr": "avoir",
+      "article": null,
+      "gender": null,
+      "pos": "verb",
+      "meaning_vi": "có (dùng để nói tuổi)",
+      "ipa": "/a.vwaʁ/",
+      "example_fr": "Tu as quel âge ? — J'ai trente ans.",
+      "example_vi": "Bạn bao nhiêu tuổi? — Tôi 30 tuổi.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_21",
+      "term_fr": "parler",
+      "article": null,
+      "gender": null,
+      "pos": "verb",
+      "meaning_vi": "nói (ngôn ngữ)",
+      "ipa": "/paʁ.le/",
+      "example_fr": "Je parle français et anglais.",
+      "example_vi": "Tôi nói tiếng Pháp và tiếng Anh.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_22",
+      "term_fr": "vingt et un",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 21 (dùng 'et', không dùng gạch nối)",
+      "ipa": "/vɛ̃.t‿e œ̃/",
+      "example_fr": "Il a vingt et un ans.",
+      "example_vi": "Anh ấy 21 tuổi.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_voc_23",
+      "term_fr": "soixante et un",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 61",
+      "ipa": "/swa.sɑ̃.t‿e œ̃/",
+      "example_fr": "Numéro soixante et un.",
+      "example_vi": "Số sáu mươi mốt.",
+      "source_ref": "Cahier L3"
+    },
+    {
+      "id": "L3_voc_24",
+      "term_fr": "soixante-neuf",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 69 (mốc giới hạn số đếm phạm vi L0–L6)",
+      "ipa": "/swa.sɑ̃t nœf/",
+      "example_fr": "Chambre soixante-neuf.",
+      "example_vi": "Phòng 69.",
+      "source_ref": "Livre L3"
+    }
+  ],
+  "grammar_points": [
+    {
+      "id": "L3_gr_01",
+      "title_fr": "Les verbes « aller » et « avoir » (singulier + vous)",
+      "title_vi": "Động từ « aller » và « avoir » (số ít + vous)",
+      "rule_vi": "• Aller (sức khỏe): je vais, tu vas, il/elle va, vous allez. • Avoir (sở hữu & tuổi): j'ai, tu as, il/elle a, vous avez. Trong tiếng Pháp, nói tuổi BẮT BUỘC dùng động từ 'avoir': 'J'ai 20 ans.'",
+      "common_trap_vi": "Rất hay nhầm nói tuổi bằng 'être' giống tiếng Anh (*Je suis 20 ans* là sai hoàn toàn, phải là *J'ai 20 ans*).",
+      "examples": [
+        {
+          "fr": "Comment allez-vous ? — Je vais très bien, merci.",
+          "vi": "Ông/Bà khỏe không? — Tôi rất khỏe, cảm ơn."
+        },
+        {
+          "fr": "Tu vas bien ? — Oui, et toi ?",
+          "vi": "Cậu khỏe chứ? — Ừ, còn cậu?"
+        },
+        {
+          "fr": "Il a trente-deux ans.",
+          "vi": "Anh ấy 32 tuổi."
+        }
+      ]
+    },
+    {
+      "id": "L3_gr_02",
+      "title_fr": "Les adjectifs possessifs au singulier (et le piège des voyelles)",
+      "title_vi": "Tính từ sở hữu số ít & Bẫy nguyên âm",
+      "rule_vi": "• Chủ sở hữu 'je': mon (đực), ma (cái) • 'tu': ton (đực), ta (cái) • 'il/elle': son (đực), sa (cái) • 'vous': votre (cả đực và cái). QUY TẮC BẮT BUỘC: Trước danh từ giống cái bắt đầu bằng nguyên âm hoặc h câm (amie, adresse, étudiante), KHÔNG dùng ma/ta/sa mà phải đổi sang mon/ton/son để dễ phát âm.",
+      "common_trap_vi": "Viết 'ma amie', 'ta adresse', 'sa adresse' là lỗi sai rất phổ biến. Phải viết 'mon amie', 'ton adresse', 'son adresse'.",
+      "examples": [
+        {
+          "fr": "mon mari / ma femme / mon amie",
+          "vi": "chồng tôi / vợ tôi / bạn gái của tôi"
+        },
+        {
+          "fr": "Quelle est ton adresse ?",
+          "vi": "Địa chỉ của bạn là gì?"
+        },
+        {
+          "fr": "Voici votre clé et votre chambre.",
+          "vi": "Đây là chìa khóa và phòng của ông/bà."
+        }
+      ]
+    },
+    {
+      "id": "L3_gr_03",
+      "title_fr": "Les articles indéfinis : un, une",
+      "title_vi": "Mạo từ không xác định số ít: un, une",
+      "rule_vi": "Dùng 'un' trước danh từ giống đực số ít (un garçon, un âge, un numéro), và dùng 'une' trước danh từ giống cái số ít (une fille, une clé, une adresse). Không rút gọn 'un/une' trước nguyên âm.",
+      "common_trap_vi": "Nhầm giống danh từ (như 'une adresse' là giống cái, không phải 'un adresse'; 'un âge' là giống đực).",
+      "examples": [
+        {
+          "fr": "un garçon et une fille",
+          "vi": "một cậu bé và một cô bé"
+        },
+        {
+          "fr": "Vous avez une clé ?",
+          "vi": "Ông/Bà có chìa khóa không?"
+        },
+        {
+          "fr": "J'ai un numéro de téléphone.",
+          "vi": "Tôi có một số điện thoại."
+        }
+      ]
+    },
+    {
+      "id": "L3_gr_04",
+      "title_fr": "L'interrogatif « Quel / Quelle » et le registre Tu / Vous",
+      "title_vi": "Từ hỏi « Quel / Quelle » và phân biệt xưng hô Tu / Vous",
+      "rule_vi": "Dùng 'Quel' trước danh từ giống đực (Quel est votre nom / âge / numéro ?) và 'Quelle' trước danh từ giống cái (Quelle est ton adresse ?). Khi giao tiếp, phải nhất quán: dùng 'Tu / Salut / ton / ta / Et toi ?' cho bạn bè, người thân; dùng 'Vous / Bonjour monsieur-madame / votre / Et vous ?' cho người lạ, lễ tân, cấp trên.",
+      "common_trap_vi": "Hỏi 'Quel est votre adresse ?' (sai giống, phải là Quelle) hoặc trộn 'Bonjour monsieur, tu vas bien ?' trong cùng một câu.",
+      "examples": [
+        {
+          "fr": "Quel est votre numéro de téléphone ?",
+          "vi": "Số điện thoại của ông/bà là gì?"
+        },
+        {
+          "fr": "Quelle est son adresse e-mail ?",
+          "vi": "Địa chỉ e-mail của anh/cô ấy là gì?"
+        },
+        {
+          "fr": "Salut Paul ! Tu vas bien ? — Oui, et toi ?",
+          "vi": "Chào Paul! Cậu khỏe không? — Ừ, còn cậu?"
+        }
+      ]
+    },
+    {
+      "id": "L3_gr_05",
+      "title_fr": "Les nombres de 21 à 69 et le numéro de téléphone",
+      "title_vi": "Số đếm 21–69 và cách đọc số điện thoại Pháp",
+      "rule_vi": "Các số tròn chục: 20 vingt, 30 trente, 40 quarante, 50 cinquante, 60 soixante. Các số lẻ 1 (21, 31, 41, 51, 61) bắt buộc dùng từ nối 'et' không gạch nối (vingt et un, trente et un, soixante et un). Các số ghép còn lại từ 22 đến 69 dùng gạch nối '-' (vingt-deux, quarante-huit, soixante-neuf). Số điện thoại Pháp gồm 10 chữ số đọc theo từng cặp 2 số (01 42 35 61 18).",
+      "common_trap_vi": "Viết 'vingt-et-un' có gạch nối (theo chuẩn truyền thống trong sách phải viết 'vingt et un' tách rời) hoặc quên gạch nối ở 'quarante huit' (phải là 'quarante-huit').",
+      "examples": [
+        {
+          "fr": "21 vingt et un, 31 trente et un, 41 quarante et un, 51 cinquante et un, 61 soixante et un",
+          "vi": "Các số đuôi 1 dùng 'et' tách rời."
+        },
+        {
+          "fr": "28 vingt-huit, 45 quarante-cinq, 69 soixante-neuf",
+          "vi": "Các số ghép còn lại dùng dấu gạch nối '-'."
+        },
+        {
+          "fr": "01 42 35 61 18 : zéro un, quarante-deux, trente-cinq, soixante et un, dix-huit.",
+          "vi": "Cách đọc số điện thoại kiểu Pháp theo từng cặp hai số."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3_ex_01",
+      "lesson": 3,
+      "skill_tag": "possessive_vowel_trap",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Romain est à Bruxelles ? — Oui, j'ai ___ adresse.",
+      "prompt_vi": "Chọn tính từ sở hữu đúng (chú ý 'adresse' là giống cái bắt đầu bằng nguyên âm):",
+      "options": [
+        "sa",
+        "son",
+        "ses",
+        "ma"
+      ],
+      "answer": "son",
+      "explanation_vi": "Tuy 'adresse' là danh từ giống cái, nhưng bắt đầu bằng nguyên âm 'a' nên bắt buộc dùng 'son' thay cho 'sa' (son adresse).",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_ex_02",
+      "lesson": 3,
+      "skill_tag": "possessive_vowel_trap",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Voici Claire, c'est ___ amie.",
+      "prompt_vi": "Chọn tính từ sở hữu đúng cho ngôi 'je' trước danh từ 'amie':",
+      "options": [
+        "ma",
+        "mon",
+        "ta",
+        "mes"
+      ],
+      "answer": "mon",
+      "explanation_vi": "'amie' (bạn gái) là giống cái bắt đầu bằng nguyên âm 'a' → phải dùng 'mon amie' (không dùng 'ma amie').",
+      "source_ref": "Cahier L3"
+    },
+    {
+      "id": "L3_ex_03",
+      "lesson": 3,
+      "skill_tag": "conj_etre_avoir",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Quel âge a Lucas ? — Il ___ vingt-quatre ans.",
+      "prompt_vi": "Chọn động từ đúng để nói tuổi của Lucas:",
+      "options": [
+        "est",
+        "a",
+        "va",
+        "as"
+      ],
+      "answer": "a",
+      "explanation_vi": "Trong tiếng Pháp, nói tuổi luôn dùng động từ 'avoir' (il a 24 ans), không dùng 'être'.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_ex_04",
+      "lesson": 3,
+      "skill_tag": "gender_agreement",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "___ est votre adresse e-mail, madame ?",
+      "prompt_vi": "Chọn từ nghi vấn 'Quel' hoặc 'Quelle' phù hợp với 'adresse':",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Qui",
+        "Comment"
+      ],
+      "answer": "Quelle",
+      "explanation_vi": "'une adresse' là danh từ giống cái nên dùng 'Quelle est votre adresse... ?'.",
+      "source_ref": "Cahier L3"
+    },
+    {
+      "id": "L3_ex_05",
+      "lesson": 3,
+      "skill_tag": "numbers_1_69",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Comment écrit-on le nombre 41 en lettres ?",
+      "prompt_vi": "Số 41 viết bằng chữ tiếng Pháp như thế nào?",
+      "options": [
+        "quarante-un",
+        "quarante et un",
+        "quarante-et-un",
+        "quatre-un"
+      ],
+      "answer": "quarante et un",
+      "explanation_vi": "Các số có đuôi 1 từ 21 đến 61 dùng từ nối 'et' tách rời: quarante et un.",
+      "source_ref": "Cahier L3"
+    },
+    {
+      "id": "L3_ex_06",
+      "lesson": 3,
+      "skill_tag": "conj_sappeler_aller",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt_fr": "Bonjour monsieur ! Comment ___ -vous ? — Je ___ très bien, merci.",
+      "prompt_vi": "Điền 2 dạng chia của động từ 'aller' (ngăn cách bằng dấu phẩy):",
+      "answer": "allez, vais",
+      "accepted_variants": [
+        "allez, vais",
+        "allez , vais"
+      ],
+      "explanation_vi": "vous → allez (Comment allez-vous ?) ; je → vais (Je vais très bien).",
+      "source_ref": "Cahier L3"
+    },
+    {
+      "id": "L3_ex_07",
+      "lesson": 3,
+      "skill_tag": "conj_etre_avoir",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Votre fille ___ bien ? — Oui, et elle ___ un bébé.",
+      "prompt_vi": "Điền dạng đúng của 'aller' và 'avoir' cho ngôi 'elle' (ngăn cách bằng dấu phẩy):",
+      "answer": "va, a",
+      "accepted_variants": [
+        "va, a",
+        "va , a"
+      ],
+      "explanation_vi": "'Votre fille' tương ứng ngôi 'elle': aller → va ; avoir → a.",
+      "source_ref": "Cahier L3"
+    },
+    {
+      "id": "L3_ex_08",
+      "lesson": 3,
+      "skill_tag": "numbers_1_69",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Écrivez en lettres le nombre : 61",
+      "prompt_vi": "Viết số 61 bằng chữ tiếng Pháp:",
+      "answer": "soixante et un",
+      "accepted_variants": [
+        "soixante et un"
+      ],
+      "explanation_vi": "Số 61 viết là 'soixante et un' (dùng 'et', không dùng gạch nối).",
+      "source_ref": "Cahier L3"
+    },
+    {
+      "id": "L3_ex_09",
+      "lesson": 3,
+      "skill_tag": "numbers_1_69",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Écrivez en chiffres le numéro de téléphone : zéro six, quarante-huit, trente-deux, cinquante et un, dix-neuf.",
+      "prompt_vi": "Viết dãy số điện thoại trên bằng chữ số (cách nhau bởi dấu cách, VD: 01 23 45 67 89):",
+      "answer": "06 48 32 51 19",
+      "accepted_variants": [
+        "0648325119",
+        "06.48.32.51.19",
+        "06 48 32 51 19"
+      ],
+      "explanation_vi": "zéro six (06), quarante-huit (48), trente-deux (32), cinquante et un (51), dix-neuf (19).",
+      "source_ref": "Cahier L3"
+    },
+    {
+      "id": "L3_ex_10",
+      "lesson": 3,
+      "skill_tag": "register_tu_vous",
+      "type": "transform",
+      "difficulty": "medium",
+      "prompt_fr": "Passez du « tu » au « vous » : Salut ! Tu vas bien ? Quel est ton numéro de téléphone ?",
+      "prompt_vi": "Chuyển đoạn hỏi thăm thân mật sau sang cách nói lịch sự dùng 'vous' (Bonjour !...):",
+      "answer": "Bonjour ! Vous allez bien ? Quel est votre numéro de téléphone ?",
+      "accepted_variants": [
+        "Bonjour ! Vous allez bien ? Quel est votre numéro de téléphone",
+        "Bonjour, vous allez bien ? Quel est votre numéro de téléphone ?",
+        "Bonjour ! Comment allez-vous ? Quel est votre numéro de téléphone ?"
+      ],
+      "explanation_vi": "Salut → Bonjour ; Tu vas → Vous allez ; ton → votre.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_ex_11",
+      "lesson": 3,
+      "skill_tag": "vocab_general",
+      "type": "matching",
+      "difficulty": "easy",
+      "prompt_fr": "Associez chaque question à la réponse correspondante.",
+      "prompt_vi": "Nối câu hỏi thông tin cá nhân với câu trả lời phù hợp:",
+      "pairs": [
+        {
+          "left": "Il a quel âge ?",
+          "right": "Il a trente-cinq ans."
+        },
+        {
+          "left": "Quelle est ton adresse ?",
+          "right": "15 rue Pasteur, à Lyon."
+        },
+        {
+          "left": "Quel est votre numéro ?",
+          "right": "01 45 62 31 18."
+        },
+        {
+          "left": "Tu vas bien ?",
+          "right": "Oui, ça va bien, merci !"
+        }
+      ],
+      "explanation_vi": "Dựa vào từ khóa hỏi: quel âge → số tuổi (ans); adresse → số nhà/tên đường; numéro → số điện thoại.",
+      "source_ref": "Cahier L3"
+    },
+    {
+      "id": "L3_ex_12",
+      "lesson": 3,
+      "skill_tag": "reading_dialogue",
+      "type": "ordering",
+      "difficulty": "medium",
+      "prompt_fr": "Mettez le dialogue à la réception de l'hôtel en ordre.",
+      "prompt_vi": "Sắp xếp đoạn hội thoại tại quầy lễ tân khách sạn theo đúng thứ tự:",
+      "items_in_correct_order": [
+        "Bonjour, monsieur. Comment allez-vous ?",
+        "Très bien, merci. J'ai une chambre à l'hôtel.",
+        "Quel est votre nom, s'il vous plaît ?",
+        "Dufaut, Paul Dufaut.",
+        "Voici la clé de votre chambre : numéro 23."
+      ],
+      "explanation_vi": "Trình tự tại quầy lễ tân: Chào hỏi → Thông báo đặt phòng → Hỏi tên → Trả lời tên → Trao chìa khóa phòng.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_ex_13",
+      "lesson": 3,
+      "skill_tag": "numbers_1_69",
+      "type": "odd_one_out",
+      "difficulty": "easy",
+      "prompt_fr": "Trouvez l'intrus (attention à la formation des nombres).",
+      "prompt_vi": "Chọn số khác loại trong nhóm sau (xét quy tắc dùng 'et'):",
+      "options": [
+        "21",
+        "31",
+        "45",
+        "61"
+      ],
+      "answer": "45",
+      "explanation_vi": "21 (vingt et un), 31 (trente et un), 61 (soixante et un) đều dùng 'et'; riêng 45 (quarante-cinq) dùng gạch nối.",
+      "source_ref": "Cahier L3"
+    },
+    {
+      "id": "L3_ex_14",
+      "lesson": 3,
+      "skill_tag": "register_tu_vous",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt_fr": "Vrai ou Faux ? La phrase « Bonjour madame, comment va ton fils ? » est correcte pour parler à une cliente.",
+      "prompt_vi": "Đúng hay Sai? Câu « Bonjour madame, comment va ton fils ? » phù hợp khi nói với khách hàng.",
+      "answer": false,
+      "explanation_vi": "Sai (Faux). Đã gọi 'madame' (lịch sự) thì phải dùng 'votre fils', không trộn với 'ton' (của ngôi tu).",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_ex_15",
+      "lesson": 3,
+      "skill_tag": "accent_orthographe",
+      "type": "accent_fix",
+      "difficulty": "medium",
+      "prompt_fr": "Ajoutez les accents : quel est son age et son numero de telephone ? voici la cle de la chambre d'hotel.",
+      "prompt_vi": "Thêm dấu tiếng Pháp và viết hoa đúng chuẩn cho các câu sau:",
+      "answer": "Quel est son âge et son numéro de téléphone ? Voici la clé de la chambre d'hôtel.",
+      "accepted_variants": [
+        "Quel est son âge et son numéro de téléphone ? Voici la clé de la chambre d'hôtel"
+      ],
+      "explanation_vi": "Các từ cần dấu: âge (â), numéro (é), téléphone (é, é), clé (é), hôtel (ô). Viết hoa đầu hai câu: Quel, Voici.",
+      "source_ref": "Cahier L3"
+    },
+    {
+      "id": "L3_ex_16",
+      "lesson": 3,
+      "skill_tag": "vocab_general",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt_fr": "À l'hôtel, je cherche la ___ de ma chambre. (chìa khóa)",
+      "prompt_vi": "Điền danh từ tiếng Pháp có nghĩa 'chìa khóa':",
+      "answer": "clé",
+      "accepted_variants": [
+        "clé"
+      ],
+      "explanation_vi": "'la clé' (hoặc clef) là chìa khóa (có dấu sắc é).",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_ex_17",
+      "lesson": 3,
+      "skill_tag": "possessive_vowel_trap",
+      "type": "mcq",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Voici ___ école de français et ___ amie Claire. (chủ sở hữu: tu)",
+      "prompt_vi": "[Ví dụ bổ sung] Chọn tính từ sở hữu đúng cho ngôi 'tu' trước 'école' và 'amie' (đều là giống cái bắt đầu bằng nguyên âm):",
+      "options": [
+        "ta / ta",
+        "ton / ta",
+        "ton / ton",
+        "tes / ton"
+      ],
+      "answer": "ton / ton",
+      "explanation_vi": "[Ví dụ bổ sung] Dù 'école' và 'amie' đều là giống cái, nhưng bắt đầu bằng nguyên âm (é, a) nên ngôi 'tu' phải dùng 'ton' (ton école, ton amie).",
+      "source_ref": "Livre & Cahier L3 [Ví dụ bổ sung]"
+    },
+    {
+      "id": "L3_ex_18",
+      "lesson": 3,
+      "skill_tag": "conj_etre_avoir",
+      "type": "fill_blank",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Bonjour monsieur, vous ___ quel âge ? — J' ___ cinquante-deux ans.",
+      "prompt_vi": "Điền 2 dạng chia đúng của động từ 'avoir' để hỏi và trả lời tuổi (ngăn cách bằng dấu phẩy):",
+      "answer": "avez, ai",
+      "accepted_variants": [
+        "avez, ai",
+        "avez , ai"
+      ],
+      "explanation_vi": "Nói tuổi luôn dùng 'avoir' (tuyệt đối không dùng être): vous avez / j'ai.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_ex_19",
+      "lesson": 3,
+      "skill_tag": "gender_agreement",
+      "type": "fill_blank",
+      "difficulty": "exam_ready",
+      "prompt_fr": "___ est ton âge, ___ est ton adresse et ___ est ton numéro ? (Quel / Quelle)",
+      "prompt_vi": "Điền 3 từ nghi vấn 'Quel' hoặc 'Quelle' thích hợp (ngăn cách bằng dấu phẩy):",
+      "answer": "Quel, Quelle, Quel",
+      "accepted_variants": [
+        "Quel, Quelle, Quel",
+        "Quel , Quelle , Quel"
+      ],
+      "explanation_vi": "'un âge' (đực) → Quel ; 'une adresse' (cái) → Quelle ; 'un numéro' (đực) → Quel.",
+      "source_ref": "Cahier L3"
+    },
+    {
+      "id": "L3_ex_20",
+      "lesson": 3,
+      "skill_tag": "register_tu_vous",
+      "type": "transform",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Passez du « vous » au « tu » : Bonjour ! Comment allez-vous ? Quel est votre âge ?",
+      "prompt_vi": "Chuyển đoạn hỏi thăm lịch sự sau sang cách nói thân mật dùng 'tu' (Salut !...):",
+      "answer": "Salut ! Comment vas-tu ? Quel est ton âge ?",
+      "accepted_variants": [
+        "Salut ! Comment vas-tu ? Quel est ton âge",
+        "Salut ! Tu vas bien ? Quel est ton âge ?",
+        "Salut, comment vas-tu ? Quel est ton âge ?"
+      ],
+      "explanation_vi": "Bonjour → Salut ; allez-vous → vas-tu ; votre → ton.",
+      "source_ref": "Livre L3"
+    },
+    {
+      "id": "L3_ex_21",
+      "lesson": 3,
+      "skill_tag": "numbers_1_69",
+      "type": "fill_blank",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Écrivez en lettres : 21, 38, 51 (séparés par des virgules).",
+      "prompt_vi": "Viết bằng chữ tiếng Pháp 3 số: 21, 38, 51 (ngăn cách bằng dấu phẩy):",
+      "answer": "vingt et un, trente-huit, cinquante et un",
+      "accepted_variants": [
+        "vingt et un, trente-huit, cinquante et un",
+        "vingt et un , trente-huit , cinquante et un"
+      ],
+      "explanation_vi": "21 và 51 dùng 'et' tách rời (vingt et un, cinquante et un); 38 dùng gạch nối (trente-huit).",
+      "source_ref": "Cahier L3"
+    },
+    {
+      "id": "L3_ex_22",
+      "lesson": 3,
+      "skill_tag": "possessive_vowel_trap",
+      "type": "mcq",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Cahier L3 (Ex.3) : « — C'est l'amie de ___ fille. — Quelle est ___ adresse ? »",
+      "prompt_vi": "Theo Cahier d'exercices — Leçon 3 (Ex.3), chọn cặp tính từ sở hữu đúng:",
+      "options": [
+        "mon / sa",
+        "ma / sa",
+        "ma / son",
+        "mon / son"
+      ],
+      "answer": "ma / son",
+      "explanation_vi": "Theo Cahier d'exercices — Leçon 3 (trang 9, Ex.3): 'fille' (cái, phụ âm f) → 'ma fille'; 'adresse' (cái, nguyên âm a) → bắt buộc đổi sang 'son adresse'.",
+      "source_ref": "Cahier L3 - p.9, Ex.3"
+    },
+    {
+      "id": "L3_ex_23",
+      "lesson": 3,
+      "skill_tag": "conj_etre_avoir",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Complétez avec s'appeler, avoir ou être (Cahier L3 - Ex.5) : Je ___ Martine Durand. J' ___ 23 ans. Je ___ belge.",
+      "prompt_vi": "Theo Cahier d'exercices — Leçon 3 (Ex.5), chia 3 động từ ở ngôi 'je' (ngăn cách bằng dấu phẩy):",
+      "answer": "m'appelle, ai, suis",
+      "accepted_variants": [
+        "m'appelle, ai, suis",
+        "m'appelle , ai , suis"
+      ],
+      "explanation_vi": "Theo Cahier d'exercices — Leçon 3 (trang 10, Ex.5): Je m'appelle (tên), J'ai 23 ans (tuổi dùng avoir), Je suis belge (quốc tịch dùng être).",
+      "source_ref": "Cahier L3 - p.10, Ex.5"
+    },
+    {
+      "id": "L3_ex_24",
+      "lesson": 3,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "svg_preset": "cle_hotel",
+      "image_caption_vi": "Chiếc chìa khóa phòng (danh từ giống cái — nhớ dấu sắc é)",
+      "prompt_fr": "Regardez l'image et écrivez le mot en français (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết từ tiếng Pháp kèm mạo từ:",
+      "answer": "une clé",
+      "accepted_variants": [
+        "une clé",
+        "la clé",
+        "une clef",
+        "la clef"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 3 (trang 19): 'une clé' / 'la clé' (chìa khóa, nhớ dấu sắc é).",
+      "source_ref": "Livre L3 - p.19"
+    },
+    {
+      "id": "L3_ex_25",
+      "lesson": 3,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "chambre_hotel",
+      "image_caption_vi": "Phòng ngủ ở khách sạn có biển số 23 (danh từ giống cái)",
+      "prompt_fr": "Regardez l'image et écrivez le mot pour la pièce d'hôtel (avec l'article).",
+      "prompt_vi": "Nhìn hình minh họa và viết từ chỉ 'căn phòng (khách sạn)' kèm mạo từ:",
+      "answer": "une chambre",
+      "accepted_variants": [
+        "une chambre",
+        "la chambre",
+        "une chambre d'hôtel",
+        "la chambre d'hôtel"
+      ],
+      "explanation_vi": "Theo Livre & Cahier — Leçon 3: 'une chambre' (hoặc 'une chambre d'hôtel').",
+      "source_ref": "Cahier L3 - p.9"
+    },
+    {
+      "id": "L3_ex_26",
+      "lesson": 3,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "telephone_num",
+      "image_caption_vi": "Điện thoại kèm dãy số 01 47 52 40 36 (cụm từ: un ___ de ___)",
+      "prompt_fr": "Regardez l'image et écrivez l'expression (avec l'article) : un ___ de ___.",
+      "prompt_vi": "Nhìn hình minh họa và viết cụm 'số điện thoại' bằng tiếng Pháp kèm mạo từ:",
+      "answer": "un numéro de téléphone",
+      "accepted_variants": [
+        "un numéro de téléphone",
+        "le numéro de téléphone"
+      ],
+      "explanation_vi": "Theo Livre & Cahier — Leçon 3: 'un numéro de téléphone' (nhớ cả 3 dấu sắc é).",
+      "source_ref": "Livre L3 - p.19"
+    },
+    {
+      "id": "L3_ex_27",
+      "lesson": 3,
+      "skill_tag": "numbers_1_69",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "number_21",
+      "image_caption_vi": "Số 21 (nhớ quy tắc dùng 'et' tách rời, không dùng gạch nối)",
+      "prompt_fr": "Regardez le nombre sur l'image et écrivez-le en lettres.",
+      "prompt_vi": "Nhìn con số trên hình và viết bằng chữ tiếng Pháp:",
+      "answer": "vingt et un",
+      "accepted_variants": [
+        "vingt et un"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 3 (trang 19, Bingo): số 21 viết là 'vingt et un' (dùng 'et').",
+      "source_ref": "Livre L3 - p.19"
+    },
+    {
+      "id": "L3_ex_28",
+      "lesson": 3,
+      "skill_tag": "numbers_1_69",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "number_48",
+      "image_caption_vi": "Số 48 (nhớ dùng dấu gạch nối '-')",
+      "prompt_fr": "Regardez le nombre sur l'image et écrivez-le en lettres.",
+      "prompt_vi": "Nhìn con số trên hình và viết bằng chữ tiếng Pháp:",
+      "answer": "quarante-huit",
+      "accepted_variants": [
+        "quarante-huit"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 3 (trang 19, Bingo): số 48 viết là 'quarante-huit' (có dấu gạch nối '-').",
+      "source_ref": "Livre L3 - p.19"
+    }
+  ]
+}

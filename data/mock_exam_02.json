@@ -1,0 +1,631 @@
+{
+  "exam_id": "mock_exam_02",
+  "title": "Đề thi thử Tổng hợp Tiếng Pháp A1 — Đề số 02 (Trọng tâm Giao tiếp, Nghề nghiệp, Quốc tịch, Tuổi & Sở hữu)",
+  "duration_minutes": 45,
+  "total_points": 100,
+  "lessons_covered": [0, 1, 2, 3, 4, 5, 6],
+  "sections": [
+    {
+      "section_id": "comprehension_ecrits",
+      "name_fr": "Partie 1 : Compréhension des écrits",
+      "name_vi": "Phần 1: Đọc hiểu (25 điểm — 2 văn bản)",
+      "max_points": 25,
+      "reading_passage_fr": "=== TEXTE 1 : À la réception de l'hôtel (Genève) ===\nRéceptionniste : Bonjour, madame. Comment allez-vous ?\nCliente : Très bien, merci. Je m'appelle Nadia Mansouri. J'ai une chambre à l'hôtel.\nRéceptionniste : Votre nom, vous pouvez épeler, s'il vous plaît ?\nCliente : Oui : M-A-N-S-O-U-R-I.\nRéceptionniste : Merci. Vous êtes marocaine ?\nCliente : Oui, j'habite à Rabat, au Maroc, mais je travaille à Genève maintenant. Je suis dentiste.\nRéceptionniste : Quel est votre numéro de téléphone ?\nCliente : C'est le 02 41 35 61 19.\nRéceptionniste : Parfait ! Voici la clé de votre chambre : numéro quarante-deux.\n\n=== TEXTE 2 : E-mail de Dakar (correspond@nce.com) ===\nSalut !\nJe m'appelle Amadou Diouf et j'ai vingt-quatre ans. Je suis sénégalais et j'habite à Dakar, au Sénégal. Mon père est boulanger et ma mère est directrice d'école. J'ai une sœur, Fatou : elle a dix-neuf ans et elle est étudiante à Bordeaux, en France. Elle habite dans une petite chambre. Dans sa chambre, il y a un lit contre le mur et des livres sur une étagère. J'aime beaucoup le football, le cinéma et la photographie. Je cherche un correspondant ou une correspondante. À bientôt !",
+      "questions": [
+        {
+          "id": "M2_ce_01",
+          "lesson_ref": 3,
+          "skill_tag": "register_tu_vous",
+          "points": 2.5,
+          "type": "true_false",
+          "prompt_fr": "[Texte 1] Vrai ou Faux ? La cliente et le réceptionniste se parlent avec « tu ».",
+          "prompt_vi": "[Văn bản 1] Đúng hay Sai? Khách và lễ tân nói chuyện với nhau bằng ngôi thân mật « tu ».",
+          "answer": false,
+          "explanation_vi": "Sai (Faux). Họ xưng hô lịch sự bằng 'madame', 'vous', 'Comment allez-vous ?', 'votre numéro'."
+        },
+        {
+          "id": "M2_ce_02",
+          "lesson_ref": 2,
+          "skill_tag": "vocab_general",
+          "points": 2.5,
+          "type": "mcq",
+          "prompt_fr": "[Texte 1] Quelle est la profession de Nadia Mansouri ?",
+          "prompt_vi": "[Văn bản 1] Nghề nghiệp của bà Nadia Mansouri là gì?",
+          "options": [
+            "secrétaire",
+            "dentiste",
+            "directrice",
+            "serveuse"
+          ],
+          "answer": "dentiste",
+          "explanation_vi": "Trong hội thoại bà Nadia nói: 'Je suis dentiste.'"
+        },
+        {
+          "id": "M2_ce_03",
+          "lesson_ref": 2,
+          "skill_tag": "country_preposition",
+          "points": 2.5,
+          "type": "mcq",
+          "prompt_fr": "[Texte 1] Où travaille Nadia maintenant ?",
+          "prompt_vi": "[Văn bản 1] Hiện tại bà Nadia làm việc ở thành phố nào?",
+          "options": [
+            "À Rabat, au Maroc",
+            "À Genève, en Suisse",
+            "À Paris, en France",
+            "À Dakar, au Sénégal"
+          ],
+          "answer": "À Genève, en Suisse",
+          "explanation_vi": "Bà Nadia nói: 'j'habite à Rabat, au Maroc, mais je travaille à Genève maintenant' (Genève thuộc Thụy Sĩ)."
+        },
+        {
+          "id": "M2_ce_04",
+          "lesson_ref": 3,
+          "skill_tag": "numbers_1_69",
+          "points": 2.5,
+          "type": "fill_blank",
+          "prompt_fr": "[Texte 1] Écrivez en chiffres le numéro de la chambre de Nadia : ___",
+          "prompt_vi": "[Văn bản 1] Viết bằng chữ số số phòng khách sạn của bà Nadia:",
+          "answer": "42",
+          "accepted_variants": [
+            "42"
+          ],
+          "explanation_vi": "Lễ tân nói: 'numéro quarante-deux' → số 42."
+        },
+        {
+          "id": "M2_ce_05",
+          "lesson_ref": 3,
+          "skill_tag": "numbers_1_69",
+          "points": 2.5,
+          "type": "true_false",
+          "prompt_fr": "[Texte 1] Vrai ou Faux ? Le numéro de téléphone de Nadia est le 02 41 35 61 19.",
+          "prompt_vi": "[Văn bản 1] Đúng hay Sai? Số điện thoại của bà Nadia là 02 41 35 61 19.",
+          "answer": true,
+          "explanation_vi": "Đúng (Vrai). Bà Nadia trả lời: 'C'est le 02 41 35 61 19.'"
+        },
+        {
+          "id": "M2_ce_06",
+          "lesson_ref": 4,
+          "skill_tag": "numbers_1_69",
+          "points": 2.5,
+          "type": "mcq",
+          "prompt_fr": "[Texte 2] Quel âge a la sœur d'Amadou ?",
+          "prompt_vi": "[Văn bản 2] Em gái của Amadou bao nhiêu tuổi?",
+          "options": [
+            "18 ans",
+            "19 ans",
+            "24 ans",
+            "29 ans"
+          ],
+          "answer": "19 ans",
+          "explanation_vi": "Amadou viết: 'J'ai une sœur, Fatou : elle a dix-neuf ans' (19 tuổi; còn Amadou 24 tuổi)."
+        },
+        {
+          "id": "M2_ce_07",
+          "lesson_ref": 4,
+          "skill_tag": "vocab_general",
+          "points": 2.5,
+          "type": "mcq",
+          "prompt_fr": "[Texte 2] Quelle est la profession du père d'Amadou ?",
+          "prompt_vi": "[Văn bản 2] Bố của Amadou làm nghề gì?",
+          "options": [
+            "directeur",
+            "photographe",
+            "boulanger",
+            "professeur"
+          ],
+          "answer": "boulanger",
+          "explanation_vi": "Trong e-mail ghi: 'Mon père est boulanger et ma mère est directrice d'école.'"
+        },
+        {
+          "id": "M2_ce_08",
+          "lesson_ref": 4,
+          "skill_tag": "reading_dialogue",
+          "points": 2.5,
+          "type": "true_false",
+          "prompt_fr": "[Texte 2] Vrai ou Faux ? Fatou habite à Dakar avec Amadou.",
+          "prompt_vi": "[Văn bản 2] Đúng hay Sai? Fatou sống ở Dakar cùng với Amadou.",
+          "answer": false,
+          "explanation_vi": "Sai (Faux). Trong bài viết Fatou là sinh viên ở Bordeaux, nước Pháp ('elle est étudiante à Bordeaux, en France')."
+        },
+        {
+          "id": "M2_ce_09",
+          "lesson_ref": 5,
+          "skill_tag": "preposition_location",
+          "points": 2.5,
+          "type": "true_false",
+          "prompt_fr": "[Texte 2] Vrai ou Faux ? Dans la chambre de Fatou, les livres sont sur une étagère.",
+          "prompt_vi": "[Văn bản 2] Đúng hay Sai? Trong phòng của Fatou, những quyển sách ở trên một cái kệ.",
+          "answer": true,
+          "explanation_vi": "Đúng (Vrai). Trong e-mail ghi: 'il y a un lit contre le mur et des livres sur une étagère.'"
+        },
+        {
+          "id": "M2_ce_10",
+          "lesson_ref": 4,
+          "skill_tag": "reading_dialogue",
+          "points": 2.5,
+          "type": "fill_blank",
+          "prompt_fr": "[Texte 2] Écrivez le prénom de la sœur d'Amadou : ___",
+          "prompt_vi": "[Văn bản 2] Điền tên riêng của em gái Amadou:",
+          "answer": "Fatou",
+          "accepted_variants": [
+            "Fatou",
+            "fatou"
+          ],
+          "explanation_vi": "Amadou viết: 'J'ai une sœur, Fatou'."
+        }
+      ]
+    },
+    {
+      "section_id": "grammaire_conjugaison",
+      "name_fr": "Partie 2 : Grammaire et Conjugaison",
+      "name_vi": "Phần 2: Ngữ pháp & Chia động từ (35 điểm — 15 câu)",
+      "max_points": 35,
+      "questions": [
+        {
+          "id": "M2_gc_01",
+          "lesson_ref": 3,
+          "skill_tag": "conj_etre_avoir",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "Tu ___ quel âge, Lucas ? — J' ___ vingt-cinq ans.",
+          "prompt_vi": "Chọn cặp chia động từ 'avoir' đúng để hỏi và nói tuổi:",
+          "options": [
+            "es / suis",
+            "as / ai",
+            "vas / vais",
+            "a / ai"
+          ],
+          "answer": "as / ai",
+          "explanation_vi": "Nói tuổi luôn dùng động từ 'avoir': Tu as quel âge ? — J'ai vingt-cinq ans."
+        },
+        {
+          "id": "M2_gc_02",
+          "lesson_ref": 1,
+          "skill_tag": "conj_sappeler_aller",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "Ma voisine ___ Claire et vous, comment vous vous ___ ?",
+          "prompt_vi": "Chọn cặp chia đúng của động từ 's'appeler':",
+          "options": [
+            "s'appelle / appelez",
+            "s'appelles / appellez",
+            "appelle / appelez",
+            "s'appelle / appele"
+          ],
+          "answer": "s'appelle / appelez",
+          "explanation_vi": "Ma voisine (= elle) → s'appelle (2 chữ l); vous → vous appelez (1 chữ l)."
+        },
+        {
+          "id": "M2_gc_03",
+          "lesson_ref": 3,
+          "skill_tag": "conj_sappeler_aller",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "Bonjour monsieur, comment ___ -vous ? — Très bien, et votre fils, il ___ bien ?",
+          "prompt_vi": "Chọn cặp chia đúng của động từ 'aller':",
+          "options": [
+            "allez / va",
+            "êtes / est",
+            "avez / a",
+            "vas / va"
+          ],
+          "answer": "allez / va",
+          "explanation_vi": "vous → allez (Comment allez-vous ?); votre fils (= il) → va."
+        },
+        {
+          "id": "M2_gc_04",
+          "lesson_ref": 2,
+          "skill_tag": "country_preposition",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "Jun habite ___ Tokyo, ___ Japon, et Maria habite ___ Madrid, ___ Espagne.",
+          "prompt_vi": "Chọn bộ giới từ đúng trước thành phố và quốc gia:",
+          "options": [
+            "à / au / à / en",
+            "à / en / à / au",
+            "en / au / à / en",
+            "à / au / en / en"
+          ],
+          "answer": "à / au / à / en",
+          "explanation_vi": "Thành phố dùng 'à' (à Tokyo, à Madrid); 'le Japon' (đực) → au Japon; 'l'Espagne' (nguyên âm) → en Espagne."
+        },
+        {
+          "id": "M2_gc_05",
+          "lesson_ref": 2,
+          "skill_tag": "article_choice",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "Voici ___ hôtel de la gare et ___ assistante de monsieur Martin.",
+          "prompt_vi": "Chọn mạo từ xác định đúng trước 'hôtel' (h câm) và 'assistante' (nguyên âm):",
+          "options": [
+            "le / la",
+            "l' / l'",
+            "le / l'",
+            "l' / la"
+          ],
+          "answer": "l' / l'",
+          "explanation_vi": "'hôtel' bắt đầu bằng h câm và 'assistante' bắt đầu bằng nguyên âm a → đều rút gọn thành 'l''."
+        },
+        {
+          "id": "M2_gc_06",
+          "lesson_ref": 3,
+          "skill_tag": "possessive_vowel_trap",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "Paul présente ___ amie japonaise et ___ adresse e-mail.",
+          "prompt_vi": "Chọn tính từ sở hữu đúng cho ngôi 'il' (lưu ý bẫy nguyên âm):",
+          "options": [
+            "sa / sa",
+            "son / son",
+            "sa / son",
+            "son / sa"
+          ],
+          "answer": "son / son",
+          "explanation_vi": "Cả 'amie' và 'adresse' đều là giống cái nhưng bắt đầu bằng nguyên âm → bắt buộc dùng 'son' (son amie, son adresse)."
+        },
+        {
+          "id": "M2_gc_07",
+          "lesson_ref": 3,
+          "skill_tag": "gender_agreement",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "___ est votre prénom et ___ est votre nationalité ?",
+          "prompt_vi": "Chọn cặp từ hỏi 'Quel / Quelle' phù hợp:",
+          "options": [
+            "Quel / Quelle",
+            "Quelle / Quel",
+            "Quel / Quel",
+            "Quelle / Quelle"
+          ],
+          "answer": "Quel / Quelle",
+          "explanation_vi": "'un prénom' (giống đực) → Quel ; 'une nationalité' (giống cái) → Quelle."
+        },
+        {
+          "id": "M2_gc_08",
+          "lesson_ref": 1,
+          "skill_tag": "gender_agreement",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "Anna vient de Vienne : elle est ___. Et Julie vient de Bruxelles : elle est ___.",
+          "prompt_vi": "Chọn cặp tính từ quốc tịch giống cái đúng (không viết hoa):",
+          "options": [
+            "autrichienne / belge",
+            "autrichien / belge",
+            "Autrichienne / Belge",
+            "allemande / suisse"
+          ],
+          "answer": "autrichienne / belge",
+          "explanation_vi": "Vienne (Áo) → autrichienne ; Bruxelles (Bỉ) → belge. Tính từ quốc tịch không viết hoa."
+        },
+        {
+          "id": "M2_gc_09",
+          "lesson_ref": 6,
+          "skill_tag": "negation_article_de",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "Sophie n'a pas ___ sœur, elle a un frère.",
+          "prompt_vi": "Chọn từ đúng trong câu phủ định với động từ 'avoir':",
+          "options": [
+            "une",
+            "de",
+            "la",
+            "des"
+          ],
+          "answer": "de",
+          "explanation_vi": "Sau phủ định 'n'a pas', mạo từ 'une' đổi thành 'de' (n'a pas de sœur)."
+        },
+        {
+          "id": "M2_gc_10",
+          "lesson_ref": 5,
+          "skill_tag": "conj_etre_avoir",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "___ des chaises blanches dans le bureau ?",
+          "prompt_vi": "Chọn cấu trúc phù hợp với danh từ số nhiều 'des chaises blanches':",
+          "options": [
+            "C'est",
+            "Il y a",
+            "Ils ont",
+            "Il est"
+          ],
+          "answer": "Il y a",
+          "explanation_vi": "'Il y a' luôn bất biến cho cả số ít và số nhiều ('Il y a des chaises... ?')."
+        },
+        {
+          "id": "M2_gc_11",
+          "lesson_ref": 1,
+          "skill_tag": "gender_agreement",
+          "points": 3,
+          "type": "transform",
+          "prompt_fr": "Mettez au féminin : C'est un étudiant mexicain et un serveur sympa.",
+          "prompt_vi": "Chuyển câu sau sang giống cái:",
+          "answer": "C'est une étudiante mexicaine et une serveuse sympa.",
+          "accepted_variants": [
+            "C'est une étudiante mexicaine et une serveuse sympa"
+          ],
+          "explanation_vi": "un étudiant mexicain → une étudiante mexicaine ; un serveur → une serveuse ; 'sympa' bất biến."
+        },
+        {
+          "id": "M2_gc_12",
+          "lesson_ref": 3,
+          "skill_tag": "register_tu_vous",
+          "points": 3,
+          "type": "transform",
+          "prompt_fr": "Passez du « tu » au « vous » : Salut ! Tu as l'adresse de ton ami ?",
+          "prompt_vi": "Chuyển câu thân mật sau sang cách nói lịch sự dùng 'vous' (Bonjour !...):",
+          "answer": "Bonjour ! Vous avez l'adresse de votre ami ?",
+          "accepted_variants": [
+            "Bonjour ! Vous avez l'adresse de votre ami",
+            "Bonjour, vous avez l'adresse de votre ami ?"
+          ],
+          "explanation_vi": "Salut → Bonjour ; Tu as → Vous avez ; ton ami → votre ami."
+        },
+        {
+          "id": "M2_gc_13",
+          "lesson_ref": 6,
+          "skill_tag": "possessive_plural",
+          "points": 3,
+          "type": "transform",
+          "prompt_fr": "Transformez avec un adjectif possessif (modèle : Les clés sont à moi → Ce sont mes clés) : Les badges sont à nous.",
+          "prompt_vi": "Viết lại câu dùng tính từ sở hữu số nhiều tương ứng với 'à nous':",
+          "answer": "Ce sont nos badges.",
+          "accepted_variants": [
+            "Ce sont nos badges"
+          ],
+          "explanation_vi": "Chủ sở hữu 'nous' + vật sở hữu số nhiều ('les badges') → dùng 'nos': Ce sont nos badges."
+        },
+        {
+          "id": "M2_gc_14",
+          "lesson_ref": 4,
+          "skill_tag": "vocab_general",
+          "points": 3,
+          "type": "fill_blank",
+          "prompt_fr": "Nous ___ à Bruxelles et ils ___ le cinéma. (habiter / aimer)",
+          "prompt_vi": "Chia 2 động từ nhóm 1 ở hiện tại (ngăn cách bằng dấu phẩy):",
+          "answer": "habitons, aiment",
+          "accepted_variants": [
+            "habitons, aiment",
+            "habitons , aiment"
+          ],
+          "explanation_vi": "nous → habitons (-ons) ; ils → aiment (-ent)."
+        },
+        {
+          "id": "M2_gc_15",
+          "lesson_ref": 6,
+          "skill_tag": "gender_agreement",
+          "points": 3,
+          "type": "fill_blank",
+          "prompt_fr": "Accordez les adjectifs : Il porte un pantalon ___ (noir) et des baskets ___ (bleu).",
+          "prompt_vi": "Hợp giống và số cho 2 tính từ màu sắc trong ngoặc (ngăn cách bằng dấu phẩy):",
+          "answer": "noir, bleues",
+          "accepted_variants": [
+            "noir, bleues",
+            "noir , bleues"
+          ],
+          "explanation_vi": "un pantalon (đực ít) → noir ; des baskets (cái nhiều) → bleues."
+        }
+      ]
+    },
+    {
+      "section_id": "vocabulaire_communication",
+      "name_fr": "Partie 3 : Vocabulaire et Communication",
+      "name_vi": "Phần 3: Từ vựng & Giao tiếp (20 điểm — 10 câu)",
+      "max_points": 20,
+      "questions": [
+        {
+          "id": "M2_vc_01",
+          "lesson_ref": 3,
+          "skill_tag": "numbers_1_69",
+          "points": 2,
+          "type": "fill_blank",
+          "prompt_fr": "Écrivez en lettres : 31 et 47 (séparés par une virgule).",
+          "prompt_vi": "Viết bằng chữ tiếng Pháp hai số 31 và 47 (ngăn cách bằng dấu phẩy):",
+          "answer": "trente et un, quarante-sept",
+          "accepted_variants": [
+            "trente et un, quarante-sept",
+            "trente et un , quarante-sept"
+          ],
+          "explanation_vi": "31 dùng 'et' tách rời (trente et un); 47 dùng gạch nối (quarante-sept)."
+        },
+        {
+          "id": "M2_vc_02",
+          "lesson_ref": 3,
+          "skill_tag": "numbers_1_69",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "Comment écrit-on en chiffres le numéro « zéro six, cinquante et un, dix-huit, vingt-quatre, soixante-deux » ?",
+          "prompt_vi": "Chọn dãy số điện thoại khớp với cách đọc trên:",
+          "options": [
+            "06 51 18 24 62",
+            "06 51 17 24 62",
+            "06 41 18 24 62",
+            "06 51 18 24 52"
+          ],
+          "answer": "06 51 18 24 62",
+          "explanation_vi": "zéro six (06), cinquante et un (51), dix-huit (18), vingt-quatre (24), soixante-deux (62)."
+        },
+        {
+          "id": "M2_vc_03",
+          "lesson_ref": 1,
+          "skill_tag": "vocab_general",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "« Aldo, c'est son prénom et Falco, c'est son ___. »",
+          "prompt_vi": "Chọn từ chỉ 'họ (tên gia đình)' còn thiếu:",
+          "options": [
+            "nom",
+            "âge",
+            "badge",
+            "numéro"
+          ],
+          "answer": "nom",
+          "explanation_vi": "'le prénom' là tên gọi, 'le nom' là họ gia đình."
+        },
+        {
+          "id": "M2_vc_04",
+          "lesson_ref": 4,
+          "skill_tag": "vocab_general",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "Claire aime les livres et les romans : elle aime beaucoup ___.",
+          "prompt_vi": "Chọn từ vựng sở thích phù hợp với 'sách và tiểu thuyết':",
+          "options": [
+            "la lecture",
+            "le golf",
+            "le football",
+            "le bureau"
+          ],
+          "answer": "la lecture",
+          "explanation_vi": "'la lecture' = việc đọc sách (Leçon 4)."
+        },
+        {
+          "id": "M2_vc_05",
+          "lesson_ref": 3,
+          "skill_tag": "register_tu_vous",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "Vous quittez votre professeur à 10 heures du matin. Que dites-vous ?",
+          "prompt_vi": "Bạn chào tạm biệt giáo viên lúc 10 giờ sáng. Câu nào tự nhiên và lịch sự nhất?",
+          "options": [
+            "Bonne nuit !",
+            "Au revoir, bonne journée !",
+            "Salut, à toi !",
+            "Je ne comprends pas."
+          ],
+          "answer": "Au revoir, bonne journée !",
+          "explanation_vi": "Ban ngày khi tạm biệt lịch sự dùng 'Au revoir, bonne journée !' ('Bonne nuit' chỉ dùng trước khi đi ngủ)."
+        },
+        {
+          "id": "M2_vc_06",
+          "lesson_ref": 0,
+          "skill_tag": "vocab_general",
+          "points": 2,
+          "type": "mcq",
+          "prompt_fr": "Le professeur parle trop vite. Que dites-vous pour demander de parler encore une fois ?",
+          "prompt_vi": "Giáo viên nói hơi nhanh, bạn muốn nhờ thầy/cô nhắc lại thì nói câu nào?",
+          "options": [
+            "Vous pouvez répéter, s'il vous plaît ?",
+            "Qui est-ce ?",
+            "Voici mon mari.",
+            "Moi aussi !"
+          ],
+          "answer": "Vous pouvez répéter, s'il vous plaît ?",
+          "explanation_vi": "'Vous pouvez répéter, s'il vous plaît ?' = Thầy/cô có thể nhắc lại được không ạ? (Leçon 0)."
+        },
+        {
+          "id": "M2_vc_07",
+          "lesson_ref": 4,
+          "skill_tag": "vocab_general",
+          "points": 2,
+          "type": "matching",
+          "prompt_fr": "Associez chaque mot français à sa traduction vietnamienne.",
+          "prompt_vi": "Nối các từ vựng gia đình và nghề nghiệp với nghĩa tiếng Việt:",
+          "pairs": [
+            {
+              "left": "une sœur",
+              "right": "chị / em gái"
+            },
+            {
+              "left": "un mari",
+              "right": "người chồng"
+            },
+            {
+              "left": "une carte de visite",
+              "right": "danh thiếp"
+            },
+            {
+              "left": "une clé",
+              "right": "chìa khóa"
+            }
+          ],
+          "explanation_vi": "Các từ vựng cốt lõi trong Unité 1 (L1–L4)."
+        },
+        {
+          "id": "M2_vc_08",
+          "lesson_ref": 1,
+          "skill_tag": "reading_dialogue",
+          "points": 2,
+          "type": "ordering",
+          "prompt_fr": "Mettez la présentation au bureau en ordre.",
+          "prompt_vi": "Sắp xếp đoạn hội thoại làm quen tại văn phòng theo đúng thứ tự:",
+          "items_in_correct_order": [
+            "Bonjour, monsieur. Comment vous vous appelez ?",
+            "Je m'appelle Paul Martin. Et vous ?",
+            "Moi, je suis Claire, la secrétaire de l'institut.",
+            "Enchanté ! Voici ma carte de visite."
+          ],
+          "explanation_vi": "Trình tự: Chào và hỏi tên → Trả lời và hỏi lại → Giới thiệu tên & chức danh → Đáp lại lịch sự và trao danh thiếp."
+        },
+        {
+          "id": "M2_vc_09",
+          "lesson_ref": 4,
+          "skill_tag": "accent_orthographe",
+          "points": 2,
+          "type": "accent_fix",
+          "prompt_fr": "Ajoutez les accents : mon frere parle francais a montreal et ma mere est a geneve.",
+          "prompt_vi": "Thêm dấu tiếng Pháp và viết hoa đúng chuẩn cho câu sau (lưu ý Montréal và Genève):",
+          "answer": "Mon frère parle français à Montréal et ma mère est à Genève.",
+          "accepted_variants": [
+            "Mon frère parle français à Montréal et ma mère est à Genève"
+          ],
+          "explanation_vi": "Các chữ cần dấu: frère (è), français (ç), à (à), Montréal (é), mère (è), à (à), Genève (è). Viết hoa đầu câu và tên thành phố."
+        },
+        {
+          "id": "M2_vc_10",
+          "lesson_ref": 1,
+          "skill_tag": "phonetics",
+          "points": 2,
+          "type": "true_false",
+          "prompt_fr": "Vrai ou Faux ? Dans la phrase « Vous êtes étudiante. », l'intonation descend à la fin parce que c'est une phrase affirmative.",
+          "prompt_vi": "Đúng hay Sai? Trong câu khẳng định « Vous êtes étudiante. », ngữ điệu đi xuống ở cuối câu.",
+          "answer": true,
+          "explanation_vi": "Đúng (Vrai). Câu khẳng định có ngữ điệu đi xuống (↘), ngược với câu hỏi không có từ để hỏi đi lên (↗)."
+        }
+      ]
+    },
+    {
+      "section_id": "production_ecrite",
+      "name_fr": "Partie 4 : Production écrite",
+      "name_vi": "Phần 4: Viết ngắn (20 điểm — 40 đến 60 từ)",
+      "max_points": 20,
+      "questions": [
+        {
+          "id": "M2_pe_01",
+          "lesson_ref": 4,
+          "skill_tag": "reading_dialogue",
+          "points": 20,
+          "type": "short_writing",
+          "prompt_fr": "Vous écrivez un e-mail (40 à 60 mots) à un(e) ami(e) francophone pour présenter un(e) autre ami(e) : prénom, nom, âge, nationalité, ville/pays, profession, famille et goûts.",
+          "prompt_vi": "Hãy viết một e-mail (40–60 từ) gửi một người bạn nói tiếng Pháp để giới thiệu một người bạn khác của bạn: tên họ, tuổi, quốc tịch, thành phố/quốc gia, nghề nghiệp, gia đình và sở thích.",
+          "explanation_vi": "Dàn ý gợi ý (phạm vi L0–L6): (1) Salut Paul ! (2) Je présente mon amie... (3) Elle s'appelle..., elle a... ans, elle est..., elle habite à..., en/au... (4) Elle est... (nghề), elle a... (gia đình). (5) Elle aime beaucoup... À bientôt ! — Bài mẫu tham khảo (50 từ): Salut Paul ! Voici mon amie Claire Moreau. Elle a vingt-deux ans. Elle est belge et elle habite à Bruxelles, en Belgique. Elle est secrétaire dans un institut. Elle a un frère et une sœur. Elle parle français et anglais. Elle aime beaucoup le cinéma et la lecture. À bientôt !",
+          "writing_rubric": {
+            "word_count_min": 40,
+            "word_count_max": 60,
+            "criteria": [
+              {
+                "name": "Hoàn thành yêu cầu nội dung",
+                "max_points": 6,
+                "description_vi": "Đủ các ý về người bạn được giới thiệu: họ tên, tuổi, quốc tịch, thành phố/quốc gia, nghề nghiệp, gia đình và sở thích."
+              },
+              {
+                "name": "Ngữ pháp & Chia động từ (L0–L6)",
+                "max_points": 6,
+                "description_vi": "Chia đúng s'appeler, avoir (tuổi & gia đình), être (không mạo từ trước nghề nghiệp), habiter + à/en/au, aimer + le/la/l'."
+              },
+              {
+                "name": "Từ vựng & Chính tả dấu tiếng Pháp",
+                "max_points": 5,
+                "description_vi": "Dùng đúng từ vựng L0–L6, không viết hoa tính từ quốc tịch, viết đủ dấu (é, è, à, ç...)."
+              },
+              {
+                "name": "Tính mạch lạc & Xưng hô",
+                "max_points": 3,
+                "description_vi": "Có lời chào và lời kết e-mail nhất quán (Salut... À bientôt !), độ dài đúng 40–60 từ."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

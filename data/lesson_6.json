@@ -1,0 +1,954 @@
+{
+  "lesson_id": 6,
+  "unit": 2,
+  "title_fr": "Leçon 6 : Portrait-robot",
+  "title_vi": "Bài 6: Ngoại hình, Trang phục, Màu sắc, Sở hữu số nhiều & Phủ định",
+  "objectives": [
+    "Mô tả ngoại hình và trang phục, màu sắc của một người (Il est grand et blond. Il porte un jean bleu.).",
+    "Chia động từ 'avoir' ở số nhiều (nous avons, vous avez, ils/elles ont) và động từ 'porter'.",
+    "Thực hiện đúng quy tắc phủ định 'ne... pas': đổi un/une/des thành de/d' (trừ động từ être).",
+    "Hợp giống và số tính từ màu sắc/ngoại hình, dùng tính từ sở hữu số nhiều (mes, tes, ses, nos, vos, leurs) và đại từ nhấn mạnh (moi, toi, lui, elle, vous)."
+  ],
+  "phonetics_focus": {
+    "topic_fr": "La liaison en [z]",
+    "topic_vi": "Quy tắc nối âm [z] bắt buộc ở số nhiều",
+    "tips_vi": "Khi chữ cái '-s' ở cuối đại từ hoặc mạo từ số nhiều đứng trước một từ bắt đầu bằng nguyên âm hoặc 'h' câm, bắt buộc phải đọc nối thành âm [z]: 'Ils_ont' [il.z‿ɔ̃], 'Vous_avez' [vu.z‿a.ve], 'Nous_avons' [nu.z‿a.vɔ̃], 'des_affiches' [de.z‿a.fiʃ], 'des_étagères' [de.z‿e.ta.ʒɛʁ], 'des_amis' [de.z‿a.mi], 'vos_amies' [vo.z‿a.mi].",
+    "examples": [
+      "Ils_ont [ilzɔ̃] des_affiches [dezafiʃ].",
+      "Vous_avez [vuzave] des_étagères [dezetaʒɛʁ].",
+      "Nous_avons [nuzavɔ̃] des_amis [dezami].",
+      "Ce sont vos_amies [vozami]."
+    ]
+  },
+  "audio_tracks": [
+    {
+      "id": "L6_tr35",
+      "title": "Leçon 6 — Portrait-robot : Dialogue principal",
+      "src": "../assets/audio/L6_track35_portrait_robot.mp3",
+      "page_ref": "Livre p. 26"
+    },
+    {
+      "id": "L6_tr36",
+      "title": "Leçon 6 — Portrait-robot : Activité 2 (Descriptions)",
+      "src": "../assets/audio/L6_track36_portrait_robot_ex2.mp3",
+      "page_ref": "Livre p. 26"
+    },
+    {
+      "id": "L6_tr37",
+      "title": "Leçon 6 — Portrait-robot : Version lente",
+      "src": "../assets/audio/L6_track37_portrait_robot_lent.mp3",
+      "page_ref": "Livre p. 26"
+    },
+    {
+      "id": "L6_tr38",
+      "title": "Leçon 6 — Prononcez : La liaison en [z]",
+      "src": "../assets/audio/L6_track38_liaison_z.mp3",
+      "page_ref": "Livre p. 27"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "L6_voc_01",
+      "term_fr": "un vêtement",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "quần áo / trang phục",
+      "ipa": "/œ̃ vɛt.mɑ̃/",
+      "example_fr": "Il cherche un vêtement noir.",
+      "example_vi": "Anh ấy đang tìm một món trang phục màu đen.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_02",
+      "term_fr": "un tee-shirt",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "áo phông / áo thun",
+      "ipa": "/œ̃ ti.ʃœʁt/",
+      "example_fr": "Il porte un tee-shirt blanc.",
+      "example_vi": "Anh ấy mặc một chiếc áo phông trắng.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_03",
+      "term_fr": "un pantalon",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "quần dài",
+      "ipa": "/œ̃ pɑ̃.ta.lɔ̃/",
+      "example_fr": "Le pantalon est noir.",
+      "example_vi": "Chiếc quần dài màu đen.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_04",
+      "term_fr": "un jean",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "quần bò / quần jean",
+      "ipa": "/œ̃ dʒin/",
+      "example_fr": "Elle porte un jean bleu.",
+      "example_vi": "Cô ấy mặc một chiếc quần jean xanh dương.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_05",
+      "term_fr": "un blouson",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "áo khoác ngắn (áo blouson)",
+      "ipa": "/œ̃ blu.zɔ̃/",
+      "example_fr": "L'homme brun, lui, a un blouson.",
+      "example_vi": "Người đàn ông tóc nâu thì có một chiếc áo khoác ngắn.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_06",
+      "term_fr": "une chemise",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "áo sơ mi",
+      "ipa": "/yn ʃə.miz/",
+      "example_fr": "La chemise verte n'est pas à moi.",
+      "example_vi": "Chiếc áo sơ mi xanh lá không phải của tôi.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_07",
+      "term_fr": "une robe",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "váy liền thân / đầm",
+      "ipa": "/yn ʁɔb/",
+      "example_fr": "Elle a une robe verte.",
+      "example_vi": "Cô ấy có một chiếc váy màu xanh lá.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_08",
+      "term_fr": "un pull-over",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "áo len chui đầu",
+      "ipa": "/œ̃ py.lɔ.vɛʁ/",
+      "example_fr": "Paul porte un pull-over jaune.",
+      "example_vi": "Paul mặc một chiếc áo len màu vàng.",
+      "source_ref": "Cahier L6"
+    },
+    {
+      "id": "L6_voc_09",
+      "term_fr": "un manteau",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "áo choàng dài / áo măng tô (số nhiều: des manteaux)",
+      "ipa": "/œ̃ mɑ̃.to/",
+      "example_fr": "Voici des manteaux noirs.",
+      "example_vi": "Đây là những chiếc áo măng tô màu đen.",
+      "source_ref": "Cahier L6"
+    },
+    {
+      "id": "L6_voc_10",
+      "term_fr": "une veste",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "áo vest / áo khoác nhẹ",
+      "ipa": "/yn vɛst/",
+      "example_fr": "Elle porte une veste rouge.",
+      "example_vi": "Cô ấy mặc một chiếc áo vest màu đỏ.",
+      "source_ref": "Cahier L6"
+    },
+    {
+      "id": "L6_voc_11",
+      "term_fr": "des chaussures",
+      "article": "des",
+      "gender": "f.pl",
+      "pos": "noun",
+      "meaning_vi": "đôi giày (luôn dùng số nhiều giống cái: chaussures noires)",
+      "ipa": "/de ʃo.syʁ/",
+      "example_fr": "Ses chaussures sont noires.",
+      "example_vi": "Đôi giày của anh/cô ấy màu đen.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_12",
+      "term_fr": "des baskets",
+      "article": "des",
+      "gender": "f.pl",
+      "pos": "noun",
+      "meaning_vi": "giày thể thao (giống cái số nhiều: baskets blanches)",
+      "ipa": "/de bas.kɛt/",
+      "example_fr": "Il porte des baskets blanches.",
+      "example_vi": "Anh ấy đi giày thể thao màu trắng.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_13",
+      "term_fr": "des lunettes",
+      "article": "des",
+      "gender": "f.pl",
+      "pos": "noun",
+      "meaning_vi": "cặp kính mắt (giống cái số nhiều; sau phủ định: pas de lunettes)",
+      "ipa": "/de ly.nɛt/",
+      "example_fr": "Il n'a pas de lunettes.",
+      "example_vi": "Anh ấy không đeo kính.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_14",
+      "term_fr": "porter",
+      "article": null,
+      "gender": null,
+      "pos": "verb",
+      "meaning_vi": "mặc (quần áo), đi (giày), đeo (kính)",
+      "ipa": "/pɔʁ.te/",
+      "example_fr": "Vous portez un pantalon bleu.",
+      "example_vi": "Bạn đang mặc một chiếc quần dài xanh dương.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_15",
+      "term_fr": "grand / grande",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "cao / lớn",
+      "ipa": "/ɡʁɑ̃/ ; /ɡʁɑ̃d/",
+      "example_fr": "Il est grand. Elle est grande.",
+      "example_vi": "Anh ấy cao. Cô ấy cao.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_16",
+      "term_fr": "petit / petite",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "thấp / nhỏ nhắn",
+      "ipa": "/pə.ti/ ; /pə.tit/",
+      "example_fr": "Elle est petite et sympa.",
+      "example_vi": "Cô ấy nhỏ nhắn và dễ mến.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_17",
+      "term_fr": "blond / blonde",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "tóc vàng hoe",
+      "ipa": "/blɔ̃/ ; /blɔ̃d/",
+      "example_fr": "Mon amie est blonde.",
+      "example_vi": "Bạn gái của tôi có mái tóc vàng.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_18",
+      "term_fr": "brun / brune",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "tóc nâu / sẫm màu",
+      "ipa": "/bʁœ̃/ ; /bʁyn/",
+      "example_fr": "C'est une femme brune.",
+      "example_vi": "Đó là một phụ nữ tóc nâu.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_19",
+      "term_fr": "blanc / blanche",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "màu trắng (cái nhiều: blanches)",
+      "ipa": "/blɑ̃/ ; /blɑ̃ʃ/",
+      "example_fr": "Une chemise blanche et des baskets blanches.",
+      "example_vi": "Một chiếc áo sơ mi trắng và đôi giày thể thao trắng.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_20",
+      "term_fr": "noir / noire",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "màu đen",
+      "ipa": "/nwaʁ/",
+      "example_fr": "Des chaussures noires.",
+      "example_vi": "Một đôi giày màu đen.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_21",
+      "term_fr": "vert / verte",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "màu xanh lá cây",
+      "ipa": "/vɛʁ/ ; /vɛʁt/",
+      "example_fr": "Elle porte une robe verte.",
+      "example_vi": "Cô ấy mặc một chiếc váy màu xanh lá.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_22",
+      "term_fr": "bleu / bleue",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "màu xanh dương",
+      "ipa": "/blø/",
+      "example_fr": "Un pantalon bleu et des vestes bleues.",
+      "example_vi": "Một chiếc quần xanh dương và những chiếc áo vest xanh dương.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_23",
+      "term_fr": "jaune",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "màu vàng (đực và cái giống nhau; số nhiều thêm -s)",
+      "ipa": "/ʒon/",
+      "example_fr": "Des fleurs jaunes.",
+      "example_vi": "Những bông hoa màu vàng.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_24",
+      "term_fr": "rouge",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "màu đỏ (đực và cái giống nhau; số nhiều thêm -s)",
+      "ipa": "/ʁuʒ/",
+      "example_fr": "Un tee-shirt rouge.",
+      "example_vi": "Một chiếc áo phông màu đỏ.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_25",
+      "term_fr": "de quelle couleur",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "màu gì (hỏi màu sắc)",
+      "ipa": "/də kɛl ku.lœʁ/",
+      "example_fr": "Le pantalon est de quelle couleur ? — Il est noir.",
+      "example_vi": "Chiếc quần dài màu gì? — Nó màu đen.",
+      "source_ref": "Livre L6"
+    }
+  ],
+  "grammar_points": [
+    {
+      "id": "L6_gr_01",
+      "title_fr": "La négation « ne... pas » et la règle d'or « un/une/des → de/d' »",
+      "title_vi": "Câu phủ định « ne... pas » & Quy tắc vàng đổi sang « de/d' »",
+      "rule_vi": "• Kẹp 'ne' (rút gọn thành n' trước nguyên âm/h câm) và 'pas' quanh động từ đã chia: 'Il ne porte pas...', 'Il n'a pas...'. • QUY TẮC VÀNG: Trong câu phủ định với động từ thường (avoir, porter...), các mạo từ không xác định 'un / une / des' BẮT BUỘC phải đổi thành 'de' (hoặc 'd'' trước nguyên âm). • Ngoại lệ duy nhất: với động từ 'être' (Ce ne sont pas des photos), giữ nguyên mạo từ.",
+      "common_trap_vi": "Lỗi phổ biến nhất trong bài thi A1: giữ nguyên 'des' trong câu phủ định (*Il n'a pas des lunettes* là sai; bắt buộc phải viết *Il n'a pas de lunettes*).",
+      "examples": [
+        {
+          "fr": "Il a des lunettes. → Il n'a pas de lunettes.",
+          "vi": "Anh ấy có đeo kính. → Anh ấy không đeo kính."
+        },
+        {
+          "fr": "Elle porte une veste verte. → Elle ne porte pas de veste verte.",
+          "vi": "Cô ấy mặc áo vest xanh lá. → Cô ấy không mặc áo vest xanh lá."
+        },
+        {
+          "fr": "Ce sont des chaussures ? — Non, ce ne sont pas des chaussures.",
+          "vi": "Đây là những đôi giày à? — Không, đây không phải là giày (động từ être giữ nguyên 'des')."
+        }
+      ]
+    },
+    {
+      "id": "L6_gr_02",
+      "title_fr": "L'accord des adjectifs (apparence et couleurs)",
+      "title_vi": "Hợp giống và số của tính từ (ngoại hình & màu sắc)",
+      "rule_vi": "Tính từ tiếng Pháp đứng sau danh từ và phải hợp giống (đực/cái) và số (ít/nhiều) với danh từ đó: • Quy tắc chung: +e (cái), +s (nhiều), +es (cái nhiều): vert / verte / verts / vertes; noir / noire / noirs / noires; bleu / bleue / bleus / bleues; grand / grande / grands / grandes; blond / blonde / blonds / blondes. • Ngoại lệ 'blanc': blanc / blanche / blancs / blanches. • Bất biến về giống (tận cùng sẵn -e): rouge / rouges; jaune / jaunes.",
+      "common_trap_vi": "Quên rằng 'chaussures', 'baskets', 'lunettes' là danh từ GIỐNG CÁI SỐ NHIỀU nên tính từ đi kèm phải ở dạng -es / -ches: 'des chaussures noires', 'des lunettes blanches'.",
+      "examples": [
+        {
+          "fr": "un jean bleu / une chemise bleue / des chaussures bleues",
+          "vi": "quần jean xanh / áo sơ mi xanh / đôi giày xanh"
+        },
+        {
+          "fr": "un tee-shirt blanc / une robe blanche / des baskets blanches",
+          "vi": "áo phông trắng / váy trắng / giày thể thao trắng"
+        },
+        {
+          "fr": "des pull-overs jaunes et des vestes rouges",
+          "vi": "những chiếc áo len vàng và những chiếc áo vest đỏ"
+        }
+      ]
+    },
+    {
+      "id": "L6_gr_03",
+      "title_fr": "Le verbe « avoir » au pluriel et le verbe « porter »",
+      "title_vi": "Động từ « avoir » số nhiều và động từ « porter »",
+      "rule_vi": "• Avoir số nhiều: nous avons (chúng tôi có), vous avez (các bạn/ông bà có), ils/elles ont (họ có). Nhớ đọc nối âm [z] ở cả 3 ngôi! • Porter (nhóm 1, mặc/đeo): je porte, tu portes, il/elle porte, nous portons, vous portez, ils/elles portent.",
+      "common_trap_vi": "Nhầm 'ils ont' (động từ avoir: họ có) với 'ils sont' (động từ être: họ là) khi nghe hoặc viết.",
+      "examples": [
+        {
+          "fr": "Nous avons des lunettes noires.",
+          "vi": "Chúng tôi có kính râm màu đen."
+        },
+        {
+          "fr": "Ils ont des blousons bleus.",
+          "vi": "Họ có những chiếc áo khoác màu xanh dương."
+        },
+        {
+          "fr": "Elle porte une robe verte et un sac rouge.",
+          "vi": "Cô ấy mặc váy xanh lá và mang túi đỏ."
+        }
+      ]
+    },
+    {
+      "id": "L6_gr_04",
+      "title_fr": "Les adjectifs possessifs au pluriel",
+      "title_vi": "Tính từ sở hữu với danh từ số nhiều",
+      "rule_vi": "Khi vật sở hữu ở số nhiều, tính từ sở hữu KHÔNG phân biệt giống đực hay giống cái: • je → mes (mes lunettes, mes livres) • tu → tes • il/elle → ses (ses chaussures) • nous → nos • vous → vos (vos amies) • ils/elles → leurs (leurs chemises).",
+      "common_trap_vi": "Dùng 'ma/mon' với danh từ số nhiều (*mon lunettes* là sai; phải dùng *mes lunettes*) hoặc nhầm 'leur' (1 chủ sở hữu? ở L6 chỉ dùng số nhiều nhiều chủ: 'leurs sacs' = những cái túi của họ).",
+      "examples": [
+        {
+          "fr": "Ce sont mes lunettes et ses chaussures.",
+          "vi": "Đây là kính của tôi và giày của anh/cô ấy."
+        },
+        {
+          "fr": "Vous avez vos clés ?",
+          "vi": "Các bạn có chìa khóa của mình chưa?"
+        },
+        {
+          "fr": "Les sacs sont à Pierre et à Paul → Ce sont leurs sacs.",
+          "vi": "Những cái túi là của Pierre và Paul → Đó là những cái túi của họ."
+        }
+      ]
+    },
+    {
+      "id": "L6_gr_05",
+      "title_fr": "Les pronoms toniques (moi, toi, lui, elle, vous) et « être à »",
+      "title_vi": "Đại từ nhấn mạnh & Diễn đạt sở hữu với « être à »",
+      "rule_vi": "• Các đại từ nhấn mạnh: moi (tôi), toi (bạn), lui (anh ấy), elle (cô ấy), vous (ông bà/các bạn). • Dùng để nhấn mạnh chủ ngữ: 'L'homme brun, lui, a un blouson.' • Dùng sau giới từ 'à' để chỉ sự sở hữu: 'À qui est le tee-shirt rouge ? — Il est à lui.' (= C'est son tee-shirt).",
+      "common_trap_vi": "Dùng nhầm đại từ chủ ngữ 'il' sau giới từ 'à' (*Il est à il* là sai hoàn toàn; bắt buộc phải dùng *Il est à lui*).",
+      "examples": [
+        {
+          "fr": "La chemise verte n'est pas à moi, elle est à toi.",
+          "vi": "Chiếc áo sơ mi xanh lá không phải của tôi, nó là của bạn."
+        },
+        {
+          "fr": "À qui est la veste rouge ? À Claire ? — Oui, elle est à elle.",
+          "vi": "Áo vest đỏ của ai? Của Claire à? — Ừ, của cô ấy."
+        },
+        {
+          "fr": "L'homme blond, lui, porte des lunettes.",
+          "vi": "Người đàn ông tóc vàng thì đeo kính."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L6_ex_01",
+      "lesson": 6,
+      "skill_tag": "negation_article_de",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "La femme n'a pas ___ lunettes.",
+      "prompt_vi": "Chọn từ đúng điền vào câu phủ định (chú ý quy tắc vàng sau 'ne... pas'):",
+      "options": [
+        "des",
+        "de",
+        "les",
+        "une"
+      ],
+      "answer": "de",
+      "explanation_vi": "Sau động từ thường ở thể phủ định ('n'a pas'), mạo từ không xác định 'des' bắt buộc đổi thành 'de'.",
+      "source_ref": "Cahier L6"
+    },
+    {
+      "id": "L6_ex_02",
+      "lesson": 6,
+      "skill_tag": "gender_agreement",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Patrick porte des baskets ___.",
+      "prompt_vi": "Chọn tính từ màu trắng hợp giống và số với 'des baskets' (giống cái số nhiều):",
+      "options": [
+        "blanc",
+        "blancs",
+        "blanche",
+        "blanches"
+      ],
+      "answer": "blanches",
+      "explanation_vi": "'des baskets' là danh từ giống cái số nhiều → tính từ 'blanc' đổi thành 'blanche' (cái ít) → 'blanches' (cái nhiều).",
+      "source_ref": "Cahier L6"
+    },
+    {
+      "id": "L6_ex_03",
+      "lesson": 6,
+      "skill_tag": "gender_agreement",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Claire porte une robe ___ et des chaussures ___.",
+      "prompt_vi": "Chọn cặp tính từ màu sắc hợp giống và số đúng:",
+      "options": [
+        "verte / noires",
+        "vert / noirs",
+        "verte / noir",
+        "verts / noires"
+      ],
+      "answer": "verte / noires",
+      "explanation_vi": "'une robe' (cái ít) → 'verte'; 'des chaussures' (cái nhiều) → 'noires'.",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_ex_04",
+      "lesson": 6,
+      "skill_tag": "vocab_general",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "À qui est le blouson bleu ? À Paul ? — Oui, il est à ___.",
+      "prompt_vi": "Chọn đại từ nhấn mạnh (pronom tonique) đúng thay thế cho 'Paul':",
+      "options": [
+        "il",
+        "lui",
+        "elle",
+        "son"
+      ],
+      "answer": "lui",
+      "explanation_vi": "Sau giới từ 'à' khi chỉ người nam (Paul) dùng đại từ nhấn mạnh 'lui' (il est à lui).",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_ex_05",
+      "lesson": 6,
+      "skill_tag": "conj_etre_avoir",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Pierre et Lucas ___ des tee-shirts jaunes.",
+      "prompt_vi": "Chọn dạng đúng của động từ 'avoir' ở ngôi 'ils':",
+      "options": [
+        "sont",
+        "ont",
+        "avons",
+        "avez"
+      ],
+      "answer": "ont",
+      "explanation_vi": "Pierre et Lucas = ils → động từ 'avoir' chia là 'ont' (họ có/mặc áo phông vàng).",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_ex_06",
+      "lesson": 6,
+      "skill_tag": "negation_article_de",
+      "type": "transform",
+      "difficulty": "medium",
+      "prompt_fr": "Mettez à la forme négative : Ils portent des lunettes.",
+      "prompt_vi": "Chuyển câu sau sang thể phủ định (lưu ý đổi mạo từ):",
+      "answer": "Ils ne portent pas de lunettes.",
+      "accepted_variants": [
+        "Ils ne portent pas de lunettes"
+      ],
+      "explanation_vi": "Kẹp 'ne... pas' quanh động từ 'portent', và đổi 'des' thành 'de'.",
+      "source_ref": "Cahier L6 - Ex.7"
+    },
+    {
+      "id": "L6_ex_07",
+      "lesson": 6,
+      "skill_tag": "negation_article_de",
+      "type": "transform",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Mettez à la forme négative : J'ai une veste verte.",
+      "prompt_vi": "Chuyển câu sau sang thể phủ định (lưu ý rút gọn 'ne' trước 'ai'):",
+      "answer": "Je n'ai pas de veste verte.",
+      "accepted_variants": [
+        "Je n'ai pas de veste verte"
+      ],
+      "explanation_vi": "Trước nguyên âm 'ai', 'ne' rút gọn thành 'n'' (Je n'ai pas), và 'une' đổi thành 'de'.",
+      "source_ref": "Cahier L6"
+    },
+    {
+      "id": "L6_ex_08",
+      "lesson": 6,
+      "skill_tag": "plural_agreement",
+      "type": "transform",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Mettez au pluriel : Il a un manteau noir et un chapeau blanc.",
+      "prompt_vi": "Chuyển toàn bộ câu sau sang số nhiều (chủ ngữ, mạo từ, danh từ và tính từ):",
+      "answer": "Ils ont des manteaux noirs et des chapeaux blancs.",
+      "accepted_variants": [
+        "Ils ont des manteaux noirs et des chapeaux blancs"
+      ],
+      "explanation_vi": "Il a → Ils ont ; un manteau noir → des manteaux noirs (-eau thêm x) ; un chapeau blanc → des chapeaux blancs.",
+      "source_ref": "Cahier L6"
+    },
+    {
+      "id": "L6_ex_09",
+      "lesson": 6,
+      "skill_tag": "possessive_plural",
+      "type": "transform",
+      "difficulty": "medium",
+      "prompt_fr": "Transformez avec un adjectif possessif (modèle : Les clés sont à moi → Ce sont mes clés) : Les sacs sont à Pierre et à Paul.",
+      "prompt_vi": "Viết lại câu dùng tính từ sở hữu số nhiều:",
+      "answer": "Ce sont leurs sacs.",
+      "accepted_variants": [
+        "Ce sont leurs sacs"
+      ],
+      "explanation_vi": "Chủ sở hữu là 'Pierre et Paul' (= ils) và vật sở hữu số nhiều ('les sacs') → dùng 'leurs': Ce sont leurs sacs.",
+      "source_ref": "Cahier L6"
+    },
+    {
+      "id": "L6_ex_10",
+      "lesson": 6,
+      "skill_tag": "possessive_plural",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt_fr": "J'ai ___ lunettes, et toi, tu as ___ chaussures ? (tính từ sở hữu của je và tu)",
+      "prompt_vi": "Điền 2 tính từ sở hữu số nhiều thích hợp (ngăn cách bằng dấu phẩy):",
+      "answer": "mes, tes",
+      "accepted_variants": [
+        "mes, tes",
+        "mes , tes"
+      ],
+      "explanation_vi": "Với vật sở hữu số nhiều: je → mes (mes lunettes) ; tu → tes (tes chaussures).",
+      "source_ref": "Cahier L6"
+    },
+    {
+      "id": "L6_ex_11",
+      "lesson": 6,
+      "skill_tag": "vocab_general",
+      "type": "matching",
+      "difficulty": "easy",
+      "prompt_fr": "Associez chaque vêtement à sa traduction vietnamienne.",
+      "prompt_vi": "Nối các từ vựng trang phục với nghĩa tiếng Việt tương ứng:",
+      "pairs": [
+        {
+          "left": "un manteau",
+          "right": "áo choàng dài (măng tô)"
+        },
+        {
+          "left": "une chemise",
+          "right": "áo sơ mi"
+        },
+        {
+          "left": "des lunettes",
+          "right": "cặp kính mắt"
+        },
+        {
+          "left": "un pull-over",
+          "right": "áo len chui đầu"
+        }
+      ],
+      "explanation_vi": "Nhớ giống của từng từ để hợp tính từ màu sắc chính xác.",
+      "source_ref": "Livre & Cahier L6"
+    },
+    {
+      "id": "L6_ex_12",
+      "lesson": 6,
+      "skill_tag": "reading_dialogue",
+      "type": "ordering",
+      "difficulty": "medium",
+      "prompt_fr": "Mettez le dialogue « À qui est-ce ? » en ordre.",
+      "prompt_vi": "Sắp xếp đoạn hội thoại hỏi chủ nhân của chiếc áo theo đúng thứ tự:",
+      "items_in_correct_order": [
+        "À qui est la veste rouge ?",
+        "Elle est à toi, Clara ?",
+        "Non, elle n'est pas à moi.",
+        "Ah, je sais : c'est la veste de Sophie. Elle est à elle !"
+      ],
+      "explanation_vi": "Hỏi của ai → Hỏi dò bạn → Phủ nhận của mình → Xác nhận của người thứ ba (Sophie = elle → à elle).",
+      "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_ex_13",
+      "lesson": 6,
+      "skill_tag": "vocab_general",
+      "type": "odd_one_out",
+      "difficulty": "easy",
+      "prompt_fr": "Trouvez l'intrus.",
+      "prompt_vi": "Chọn từ khác loại trong nhóm sau:",
+      "options": [
+        "une robe",
+        "un pantalon",
+        "une chemise",
+        "des lunettes"
+      ],
+      "answer": "des lunettes",
+      "explanation_vi": "'une robe', 'un pantalon', 'une chemise' là trang phục quần áo; 'des lunettes' là phụ kiện (kính mắt).",
+      "source_ref": "Cahier L6 - Ex.2"
+    },
+    {
+      "id": "L6_ex_14",
+      "lesson": 6,
+      "skill_tag": "gender_agreement",
+      "type": "visual_identify",
+      "difficulty": "medium",
+      "prompt_fr": "Portrait-robot : « Il est grand et blond. Il n'a pas de lunettes. Il porte un blouson noir, un tee-shirt blanc et un jean bleu. » Quel personnage correspond à la description ?",
+      "prompt_vi": "Đọc mô tả chân dung (Portrait-robot) trên và chọn nhân vật khớp hoàn toàn:",
+      "options": [
+        "Marc : grand, blond, sans lunettes, blouson noir et jean bleu",
+        "Luc : grand, brun, avec lunettes, blouson noir et jean bleu",
+        "Paul : petit, blond, sans lunettes, chemise blanche et pantalon noir",
+        "Léo : grand, blond, avec lunettes, manteau vert et baskets blanches"
+      ],
+      "answer": "Marc : grand, blond, sans lunettes, blouson noir et jean bleu",
+      "explanation_vi": "Chỉ có Marc thỏa mãn tất cả chi tiết: cao (grand), tóc vàng (blond), không đeo kính (n'a pas de lunettes), áo blouson đen và quần jean xanh.",
+      "source_ref": "Livre L6 - Portrait-robot"
+    },
+    {
+      "id": "L6_ex_15",
+      "lesson": 6,
+      "skill_tag": "phonetics",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt_fr": "Vrai ou Faux ? Dans « Ils ont des affiches », on fait deux liaisons en [z] : « ils_ont » et « des_affiches ».",
+      "prompt_vi": "Đúng hay Sai? Trong câu « Ils ont des affiches », có 2 chỗ nối âm [z] bắt buộc là « ils_ont » và « des_affiches ».",
+      "answer": true,
+      "explanation_vi": "Đúng (Vrai). Đọc chuẩn là [il.z‿ɔ̃ de.z‿a.fiʃ].",
+      "source_ref": "Livre L6 - Prononcez"
+    },
+    {
+      "id": "L6_ex_16",
+      "lesson": 6,
+      "skill_tag": "negation_article_de",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt_fr": "Vrai ou Faux ? La phrase « Ce ne sont pas de chaussures » est correcte avec le verbe être.",
+      "prompt_vi": "Đúng hay Sai? Câu « Ce ne sont pas de chaussures » viết đúng ngữ pháp với động từ 'être'.",
+      "answer": false,
+      "explanation_vi": "Sai (Faux). Ngoại lệ quan trọng: sau phủ định với động từ 'être', mạo từ 'des' KHÔNG đổi thành 'de'. Phải viết: 'Ce ne sont pas des chaussures.'",
+      "source_ref": "Cahier L6"
+    },
+    {
+      "id": "L6_ex_17",
+      "lesson": 6,
+      "skill_tag": "negation_article_de",
+      "type": "transform",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Mettez à la forme négative : Elle a un manteau bleu et des lunettes.",
+      "prompt_vi": "Chuyển câu sau sang thể phủ định (lưu ý 'ne... pas' đổi cả 'un' và 'des' thành 'de'):",
+      "answer": "Elle n'a pas de manteau bleu et de lunettes.",
+      "accepted_variants": [
+        "Elle n'a pas de manteau bleu et de lunettes",
+        "Elle n'a pas de manteau bleu ni de lunettes.",
+        "Elle n'a pas de manteau bleu et pas de lunettes."
+      ],
+      "explanation_vi": "Sau phủ định 'n'a pas', cả 'un' (un manteau) và 'des' (des lunettes) đều phải đổi thành 'de'.",
+      "source_ref": "Cahier L6 - Ex.7"
+    },
+    {
+      "id": "L6_ex_18",
+      "lesson": 6,
+      "skill_tag": "gender_agreement",
+      "type": "fill_blank",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Accordez les couleurs : une chemise ___ (blanc), une robe ___ (bleu), des chaussures ___ (noir) et un sac ___ (vert).",
+      "prompt_vi": "Điền 4 tính từ màu sắc đã hợp giống và số đúng (ngăn cách bằng dấu phẩy):",
+      "answer": "blanche, bleue, noires, vert",
+      "accepted_variants": [
+        "blanche, bleue, noires, vert",
+        "blanche , bleue , noires , vert"
+      ],
+      "explanation_vi": "chemise (cái ít) → blanche ; robe (cái ít) → bleue ; chaussures (cái nhiều) → noires ; sac (đực ít) → vert.",
+      "source_ref": "Livre & Cahier L6"
+    },
+    {
+      "id": "L6_ex_19",
+      "lesson": 6,
+      "skill_tag": "gender_agreement",
+      "type": "mcq",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Choisissez la phrase correcte (attention aux adjectifs invariables « marron » et « orange ») :",
+      "prompt_vi": "[Ví dụ bổ sung] Chọn câu đúng về hợp giống/số tính từ màu sắc (chú ý 'marron' và 'orange' bất biến):",
+      "options": [
+        "Elle porte des chaussures marrons et une veste oranger.",
+        "Elle porte des chaussures marron et une veste orange.",
+        "Elle porte des chaussures marronnes et une veste orangée.",
+        "Elle porte une robe vert et des baskets blanc."
+      ],
+      "answer": "Elle porte des chaussures marron et une veste orange.",
+      "explanation_vi": "[Ví dụ bổ sung] Các màu xuất phát từ danh từ (marron, orange) luôn BẤT BIẾN (không thêm -e hay -s); trong khi blanc/vert/noir/bleu phải hợp giống và số.",
+      "source_ref": "Cahier L6 [Ví dụ bổ sung]"
+    },
+    {
+      "id": "L6_ex_20",
+      "lesson": 6,
+      "skill_tag": "possessive_plural",
+      "type": "transform",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Transformez (modèle : Les clés sont à moi → Ce sont mes clés) : Les lunettes sont à toi et les baskets sont à elle.",
+      "prompt_vi": "Viết lại câu dùng tính từ sở hữu số nhiều (tes, ses):",
+      "answer": "Ce sont tes lunettes et ce sont ses baskets.",
+      "accepted_variants": [
+        "Ce sont tes lunettes et ce sont ses baskets",
+        "Ce sont tes lunettes et ses baskets.",
+        "Ce sont tes lunettes et ses baskets"
+      ],
+      "explanation_vi": "à toi (+ số nhiều) → tes lunettes ; à elle (+ số nhiều) → ses baskets.",
+      "source_ref": "Cahier L6"
+    },
+    {
+      "id": "L6_ex_21",
+      "lesson": 6,
+      "skill_tag": "gender_agreement",
+      "type": "visual_identify",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Portrait-robot : « Elle est petite et blonde. Elle porte des lunettes, une veste rouge, un jean bleu et des chaussures noires. » Qui est-ce ?",
+      "prompt_vi": "Đọc chân dung (Portrait-robot) trên và chọn mô tả khớp hoàn toàn với nhân vật:",
+      "options": [
+        "Claire : petite, blonde, lunettes, veste rouge, jean bleu, chaussures noires",
+        "Sophie : grande, blonde, lunettes, veste rouge, jean bleu, chaussures noires",
+        "Julie : petite, brune, sans lunettes, robe verte, baskets blanches",
+        "Alice : petite, blonde, sans lunettes, chemise rouge, pantalon noir"
+      ],
+      "answer": "Claire : petite, blonde, lunettes, veste rouge, jean bleu, chaussures noires",
+      "explanation_vi": "Khớp toàn bộ chi tiết: nữ thấp (petite), tóc vàng (blonde), đeo kính (porte des lunettes), áo vest đỏ, quần jean xanh và giày đen.",
+      "source_ref": "Livre L6 - Portrait-robot"
+    },
+    {
+      "id": "L6_ex_22",
+      "lesson": 6,
+      "skill_tag": "vocab_general",
+      "type": "transform",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Transformez comme dans l'exemple (Cahier L6 - Ex.6 : Ses chaussures sont noires → Il a des chaussures noires) : Leurs baskets sont rouges.",
+      "prompt_vi": "Theo Cahier d'exercices — Leçon 6 (Ex.6), chuyển câu sở hữu sang dùng động từ 'avoir + des':",
+      "answer": "Ils ont des baskets rouges.",
+      "accepted_variants": [
+        "Ils ont des baskets rouges",
+        "Elles ont des baskets rouges.",
+        "Elles ont des baskets rouges"
+      ],
+      "explanation_vi": "Theo Cahier d'exercices — Leçon 6 (trang 14, Ex.6): 'Leurs' tương ứng chủ ngữ 'Ils/Elles', chia 'avoir' là 'ont' và dùng 'des baskets rouges'.",
+      "source_ref": "Cahier L6 - p.14, Ex.6"
+    },
+    {
+      "id": "L6_ex_23",
+      "lesson": 6,
+      "skill_tag": "reading_dialogue",
+      "type": "matching",
+      "difficulty": "medium",
+      "prompt_fr": "Associez la question et la réponse (Livre L6 - p.27, Ex.4).",
+      "prompt_vi": "Theo Livre de l'élève — Leçon 6 (trang 27, Ex.4), nối từng câu hỏi/câu nói với lời đáp đúng:",
+      "pairs": [
+        {
+          "left": "À qui est la robe bleue ? À vous ?",
+          "right": "Non, elle n'est pas à moi."
+        },
+        {
+          "left": "Il a des chaussures noires ?",
+          "right": "Non, elles sont blanches."
+        },
+        {
+          "left": "À qui est le pull jaune ? À Lucie ?",
+          "right": "Oui, c'est à elle."
+        },
+        {
+          "left": "Ce sont mes baskets !",
+          "right": "Mais non, ce ne sont pas tes baskets !"
+        }
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 6 (trang 27, Ex.4): luyện phản xạ đại từ nhấn mạnh (à moi, à elle) và phủ định với être ('ce ne sont pas tes baskets').",
+      "source_ref": "Livre L6 - p.27, Ex.4"
+    },
+    {
+      "id": "L6_ex_24",
+      "lesson": 6,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "svg_preset": "lunettes",
+      "image_caption_vi": "Cặp kính mắt (danh từ luôn dùng ở số nhiều 'des ...')",
+      "prompt_fr": "Regardez l'image et écrivez le mot en français (avec l'article pluriel).",
+      "prompt_vi": "Nhìn hình minh họa và viết từ chỉ 'cặp kính mắt' kèm mạo từ số nhiều:",
+      "answer": "des lunettes",
+      "accepted_variants": [
+        "des lunettes",
+        "les lunettes"
+      ],
+      "explanation_vi": "Theo Livre & Cahier — Leçon 6: 'des lunettes' (luôn dùng dạng số nhiều giống cái; nhớ sau phủ định là 'pas de lunettes').",
+      "source_ref": "Livre L6 - p.26"
+    },
+    {
+      "id": "L6_ex_25",
+      "lesson": 6,
+      "skill_tag": "gender_agreement",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "pantalon_bleu",
+      "image_caption_vi": "Chiếc quần dài màu xanh dương (giống đực → chú ý màu 'bleu')",
+      "prompt_fr": "Regardez l'image et écrivez le vêtement et sa couleur (avec l'article « un »).",
+      "prompt_vi": "Nhìn hình minh họa và viết cụm 'một chiếc quần dài màu xanh dương':",
+      "answer": "un pantalon bleu",
+      "accepted_variants": [
+        "un pantalon bleu",
+        "le pantalon bleu"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 6 (trang 26): 'un pantalon' là giống đực số ít → tính từ màu giữ nguyên 'bleu'.",
+      "source_ref": "Livre L6 - p.26"
+    },
+    {
+      "id": "L6_ex_26",
+      "lesson": 6,
+      "skill_tag": "gender_agreement",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "robe_rouge",
+      "image_caption_vi": "Chiếc váy liền thân màu đỏ (giống cái → 'une ...')",
+      "prompt_fr": "Regardez l'image et écrivez le vêtement et sa couleur (avec l'article « une »).",
+      "prompt_vi": "Nhìn hình minh họa và viết cụm 'một chiếc váy màu đỏ':",
+      "answer": "une robe rouge",
+      "accepted_variants": [
+        "une robe rouge",
+        "la robe rouge"
+      ],
+      "explanation_vi": "Theo Livre & Cahier — Leçon 6: 'une robe rouge' (tính từ 'rouge' bất biến về giống).",
+      "source_ref": "Livre L6 - p.26"
+    },
+    {
+      "id": "L6_ex_27",
+      "lesson": 6,
+      "skill_tag": "gender_agreement",
+      "type": "image_write",
+      "difficulty": "exam_ready",
+      "svg_preset": "chemise_blanche",
+      "image_caption_vi": "Chiếc áo sơ mi màu trắng (giống cái → chú ý 'blanc' đổi thành 'blanche')",
+      "prompt_fr": "Regardez l'image et écrivez le vêtement et sa couleur (avec l'article « une »).",
+      "prompt_vi": "Nhìn hình minh họa và viết cụm 'một chiếc áo sơ mi màu trắng':",
+      "answer": "une chemise blanche",
+      "accepted_variants": [
+        "une chemise blanche",
+        "la chemise blanche"
+      ],
+      "explanation_vi": "Theo Cahier d'exercices — Leçon 6 (trang 13, Ex.3): 'une chemise' là giống cái → 'blanc' bắt buộc đổi thành 'blanche'.",
+      "source_ref": "Cahier L6 - p.13, Ex.3"
+    },
+    {
+      "id": "L6_ex_28",
+      "lesson": 6,
+      "skill_tag": "gender_agreement",
+      "type": "image_write",
+      "difficulty": "medium",
+      "svg_preset": "blouson_noir",
+      "image_caption_vi": "Chiếc áo khoác ngắn màu đen (giống đực → 'un blouson ...')",
+      "prompt_fr": "Regardez l'image et écrivez le vêtement et sa couleur (avec l'article « un »).",
+      "prompt_vi": "Nhìn hình minh họa và viết cụm 'một chiếc áo khoác ngắn màu đen':",
+      "answer": "un blouson noir",
+      "accepted_variants": [
+        "un blouson noir",
+        "le blouson noir"
+      ],
+      "explanation_vi": "Theo Livre de l'élève — Leçon 6 (trang 26): 'un blouson noir' (giống đực số ít).",
+      "source_ref": "Livre L6 - p.26"
+    }
+  ]
+}
