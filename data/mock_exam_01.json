@@ -1,7 +1,7 @@
 {
   "exam_id": "mock_exam_01",
-  "title": "Đề thi thử Tổng hợp Tiếng Pháp A1 — Đề số 01 (Leçon 0 – Leçon 6)",
-  "duration_minutes": 45,
+  "title": "Đề thi thử Tiếng Pháp A1 (Chuẩn 5 phần) — Đề số 01 (Leçon 0 – Leçon 6)",
+  "duration_minutes": 60,
   "total_points": 100,
   "lessons_covered": [
     0,
@@ -14,24 +14,726 @@
   ],
   "sections": [
     {
+      "section_id": "comprehension_orale",
+      "name_fr": "Partie 1 : Compréhension orale",
+      "name_vi": "Phần 1: Nghe hiểu (20 điểm — 2 bài nghe, tối đa 3 lượt/bài)",
+      "max_points": 20,
+      "section_instruction_vi": "Nghe kỹ 2 đoạn hội thoại trích từ giáo trình (mỗi bài nghe tối đa 3 lượt) rồi trả lời 8 câu hỏi trắc nghiệm.",
+      "listening_passages": [
+        {
+          "id": "M1_listen_1",
+          "title_fr": "Audio 1 : À l'institut (Livre Leçon 2, p. 16)",
+          "title_vi": "Bài nghe 1: Tại học viện ngôn ngữ (SGK Bài 2, trang 16)",
+          "max_plays": 3,
+          "audio_src": null,
+          "source_ref": "Livre de l'élève p. 16 & Transcriptions p. 115",
+          "dialogue_lines": [
+            {
+              "speaker": "Homme",
+              "voice_gender": "m",
+              "text_fr": "Café ? Thé ?"
+            },
+            {
+              "speaker": "Femme",
+              "voice_gender": "f",
+              "text_fr": "Café, s'il vous plaît. Qui est-ce ?"
+            },
+            {
+              "speaker": "Homme",
+              "voice_gender": "m",
+              "text_fr": "Ah ! C'est Émilie Constant, l'assistante de monsieur Devaux, le directeur. Et elle, c'est la secrétaire, madame Moreno."
+            },
+            {
+              "speaker": "Femme",
+              "voice_gender": "f",
+              "text_fr": "Et lui, qui est-ce ?"
+            },
+            {
+              "speaker": "Homme",
+              "voice_gender": "m",
+              "text_fr": "C'est Pierre, il est professeur. Elle, c'est Anna. Elle est étudiante et elle est belge. Luigi, lui, il est italien. Carlos est espagnol et Lin est chinoise."
+            }
+          ],
+          "transcript_fr": "— Café ? Thé ?\n— Café, s'il vous plaît. Qui est-ce ?\n— Ah ! C'est Émilie Constant, l'assistante de M. Devaux, le directeur. Et elle, c'est la secrétaire, Mme Moreno.\n— Et lui, qui est-ce ?\n— C'est Pierre, il est professeur. Elle, c'est Anna. Elle est étudiante et elle est belge. Luigi, lui, il est italien. Carlos est espagnol et Lin est chinoise.",
+          "transcript_vi": "— Cà phê hay trà?\n— Cho tôi cà phê, làm ơn. Đây là ai vậy?\n— À! Đây là Émilie Constant, trợ lý của ông Devaux, giám đốc. Còn cô ấy là thư ký, bà Moreno.\n— Thế anh ấy là ai?\n— Đây là Pierre, anh ấy là giáo viên. Còn cô này là Anna. Cô ấy là sinh viên và là người Bỉ. Luigi thì là người Ý. Carlos là người Tây Ban Nha và Lin là người Trung Quốc."
+        },
+        {
+          "id": "M1_listen_2",
+          "title_fr": "Audio 2 : Trouvez l'objet (Livre Leçon 5, p. 24)",
+          "title_vi": "Bài nghe 2: Tìm đồ vật trong phòng Mélanie (SGK Bài 5, trang 24)",
+          "max_plays": 3,
+          "audio_src": "../assets/audio/L5_track30_trouvez_objet.mp3",
+          "source_ref": "Livre de l'élève p. 24 (Track 30)",
+          "dialogue_lines": [
+            {
+              "speaker": "Femme",
+              "voice_gender": "f",
+              "text_fr": "Son chapeau et son blouson, c'est ça ?"
+            },
+            {
+              "speaker": "Homme",
+              "voice_gender": "m",
+              "text_fr": "Oui, son chapeau et son blouson. Ils sont dans la chambre de Mélanie, sous l'étagère, à côté de la fenêtre."
+            },
+            {
+              "speaker": "Femme",
+              "voice_gender": "f",
+              "text_fr": "L'étagère avec des livres, à gauche de la fenêtre ?"
+            },
+            {
+              "speaker": "Homme",
+              "voice_gender": "m",
+              "text_fr": "Non ! L'étagère contre le mur, à droite de la fenêtre… sous les affiches ! Oh là là !"
+            },
+            {
+              "speaker": "Femme",
+              "voice_gender": "f",
+              "text_fr": "À droite de… Ah oui ! Sur la chaise, il y a un blouson et un chapeau."
+            },
+            {
+              "speaker": "Homme",
+              "voice_gender": "m",
+              "text_fr": "Voilà ! C'est ça !"
+            }
+          ],
+          "transcript_fr": "— Son chapeau et son blouson, c'est ça ?\n— Oui, son chapeau et son blouson. Ils sont dans la chambre de Mélanie, sous l'étagère, à côté de la fenêtre.\n— L'étagère avec des livres, à gauche de la fenêtre ?\n— Non ! L'étagère contre le mur, à droite de la fenêtre… sous les affiches ! Oh là là !\n— À droite de… Ah oui ! Sur la chaise, il y a un blouson et un chapeau.\n— Voilà ! C'est ça !",
+          "transcript_vi": "— Cái mũ và cái áo khoác ngắn của cô ấy, đúng không?\n— Ừ, cái mũ và áo blouson. Chúng ở trong phòng Mélanie, dưới cái kệ, bên cạnh cửa sổ.\n— Cái kệ có sách ở bên trái cửa sổ à?\n— Không! Cái kệ kê sát tường, ở bên phải cửa sổ… dưới các tấm áp phích cơ! Ôi trời!\n— Bên phải… À đúng rồi! Trên cái ghế tựa có một áo blouson và một cái mũ.\n— Đúng rồi! Chính xác!"
+        }
+      ],
+      "questions": [
+        {
+          "id": "M1_co_01",
+          "passage_ref": "M1_listen_1",
+          "lesson_ref": 2,
+          "skill_tag": "reading_dialogue",
+          "points": 2.5,
+          "type": "mcq",
+          "prompt_fr": "[Audio 1] Que choisit la femme à boire ?",
+          "prompt_vi": "[Audio 1] Người phụ nữ chọn đồ uống gì?",
+          "question_vi": "[Bài nghe 1] Người phụ nữ chọn uống đồ uống gì?",
+          "options": [
+            "Un café",
+            "Un thé",
+            "Un café et un thé",
+            "Elle ne boit pas"
+          ],
+          "answer": "Un café",
+          "explanation_vi": "Cô ấy nói: « Café, s'il vous plaît. »"
+        },
+        {
+          "id": "M1_co_02",
+          "passage_ref": "M1_listen_1",
+          "lesson_ref": 2,
+          "skill_tag": "vocab_general",
+          "points": 2.5,
+          "type": "mcq",
+          "prompt_fr": "[Audio 1] Qui est monsieur Devaux ?",
+          "prompt_vi": "[Audio 1] Ông Devaux giữ chức vụ gì?",
+          "question_vi": "[Bài nghe 1] Ông Devaux làm chức vụ / nghề gì?",
+          "options": [
+            "Le professeur",
+            "Le directeur",
+            "Le secrétaire",
+            "L'assistant"
+          ],
+          "answer": "Le directeur",
+          "explanation_vi": "Trong đoạn nghe nói rõ: « M. Devaux, le directeur » (Émilie mới là assistante)."
+        },
+        {
+          "id": "M1_co_03",
+          "passage_ref": "M1_listen_1",
+          "lesson_ref": 2,
+          "skill_tag": "vocab_general",
+          "points": 2.5,
+          "type": "mcq",
+          "prompt_fr": "[Audio 1] Quelle est la profession de madame Moreno ?",
+          "prompt_vi": "[Audio 1] Nghề nghiệp của bà Moreno là gì?",
+          "question_vi": "[Bài nghe 1] Bà Moreno làm nghề gì?",
+          "options": [
+            "Directrice",
+            "Assistante",
+            "Secrétaire",
+            "Professeur"
+          ],
+          "answer": "Secrétaire",
+          "explanation_vi": "Trong đoạn nghe ghi: « Et elle, c'est la secrétaire, madame Moreno. »"
+        },
+        {
+          "id": "M1_co_04",
+          "passage_ref": "M1_listen_1",
+          "lesson_ref": 1,
+          "skill_tag": "gender_agreement",
+          "points": 2.5,
+          "type": "mcq",
+          "prompt_fr": "[Audio 1] Quelle est la nationalité d'Anna ?",
+          "prompt_vi": "[Audio 1] Quốc tịch của Anna là gì?",
+          "question_vi": "[Bài nghe 1] Quốc tịch của Anna là gì?",
+          "options": [
+            "française",
+            "italienne",
+            "belge",
+            "chinoise"
+          ],
+          "answer": "belge",
+          "explanation_vi": "Trong hội thoại ghi: « Elle, c'est Anna. Elle est étudiante et elle est belge. »"
+        },
+        {
+          "id": "M1_co_05",
+          "passage_ref": "M1_listen_2",
+          "lesson_ref": 5,
+          "skill_tag": "vocab_general",
+          "points": 2.5,
+          "type": "mcq",
+          "prompt_fr": "[Audio 2] Quels vêtements cherchent les deux personnes ?",
+          "prompt_vi": "[Audio 2] Hai người đang tìm những món đồ nào?",
+          "question_vi": "[Bài nghe 2] Hai người trong hội thoại đang tìm hai món đồ gì?",
+          "visual_scene": {
+            "kind": "garment",
+            "item": "blouson",
+            "color": "bleu",
+            "item2": "chapeau",
+            "color2": "noir",
+            "caption_vi": "Minh họa hai món đồ đang tìm"
+          },
+          "options": [
+            "Un chapeau et un blouson",
+            "Une robe et un manteau",
+            "Un pull et un sac",
+            "Des lunettes et un livre"
+          ],
+          "answer": "Un chapeau et un blouson",
+          "explanation_vi": "Ngay câu mở đầu: « Son chapeau et son blouson, c'est ça ? »"
+        },
+        {
+          "id": "M1_co_06",
+          "passage_ref": "M1_listen_2",
+          "lesson_ref": 5,
+          "skill_tag": "preposition_location",
+          "points": 2.5,
+          "type": "mcq",
+          "prompt_fr": "[Audio 2] Où est l'étagère sans livres (avec les objets) par rapport à la fenêtre ?",
+          "prompt_vi": "[Audio 2] Cái kệ nơi có đồ vật nằm ở phía nào so với cửa sổ?",
+          "question_vi": "[Bài nghe 2] Cái kệ kê sát tường nằm ở vị trí nào so với cửa sổ?",
+          "options": [
+            "À gauche de la fenêtre",
+            "À droite de la fenêtre",
+            "Devant la fenêtre",
+            "Sur la fenêtre"
+          ],
+          "answer": "À droite de la fenêtre",
+          "explanation_vi": "Người đàn ông đính chính: « L'étagère contre le mur, à droite de la fenêtre ! »"
+        },
+        {
+          "id": "M1_co_07",
+          "passage_ref": "M1_listen_2",
+          "lesson_ref": 5,
+          "skill_tag": "preposition_location",
+          "points": 2.5,
+          "type": "mcq",
+          "prompt_fr": "[Audio 2] Qu'est-ce qu'il y a au-dessus de l'étagère ?",
+          "prompt_vi": "[Audio 2] Có gì ở phía trên chiếc kệ đó?",
+          "question_vi": "[Bài nghe 2] Vì chiếc kệ ở « sous les affiches », vậy phía trên kệ có vật gì?",
+          "options": [
+            "Des fenêtres",
+            "Des affiches",
+            "Des chats",
+            "Des fleurs"
+          ],
+          "answer": "Des affiches",
+          "explanation_vi": "Cái kệ nằm « sous les affiches » → phía trên kệ là các tấm áp phích (des affiches)."
+        },
+        {
+          "id": "M1_co_08",
+          "passage_ref": "M1_listen_2",
+          "lesson_ref": 5,
+          "skill_tag": "preposition_location",
+          "points": 2.5,
+          "type": "mcq",
+          "prompt_fr": "[Audio 2] Finalement, où sont exactement le blouson et le chapeau ?",
+          "prompt_vi": "[Audio 2] Cuối cùng áo khoác và mũ nằm chính xác ở trên vật gì?",
+          "question_vi": "[Bài nghe 2] Cuối cùng người phụ nữ tìm thấy áo blouson và cái mũ nằm chính xác ở đâu?",
+          "visual_scene": {
+            "kind": "room_prep",
+            "obj": "chapeau",
+            "prep": "sur",
+            "ref": "chaise",
+            "caption_vi": "Vị trí cuối cùng tìm thấy đồ"
+          },
+          "options": [
+            "Sur le lit",
+            "Sur la table",
+            "Sur la chaise",
+            "Dans le sac"
+          ],
+          "answer": "Sur la chaise",
+          "explanation_vi": "Người phụ nữ reo lên: « Sur la chaise, il y a un blouson et un chapeau. »"
+        }
+      ]
+    },
+    {
+      "section_id": "grammaire_conjugaison",
+      "name_fr": "Partie 2 : Grammaire et Conjugaison",
+      "name_vi": "Phần 2: Ngữ pháp & Chia động từ (30 điểm — 20 câu trắc nghiệm)",
+      "max_points": 30,
+      "section_instruction_vi": "Chọn 1 đáp án đúng (A, B, C hoặc D) cho cả 20 câu kiểm tra ngữ pháp, mạo từ, chia động từ, giới từ và hợp giống/số L0–L6.",
+      "questions": [
+        {
+          "id": "M1_gc_01",
+          "lesson_ref": 1,
+          "skill_tag": "conj_etre_avoir",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Bonjour, madame. Vous ___ la directrice de l'institut ?",
+          "prompt_vi": "Chọn dạng đúng của động từ être:",
+          "question_vi": "Xin chào bà. Bà ___ giám đốc của học viện phải không ạ?",
+          "options": [
+            "est",
+            "êtes",
+            "avez",
+            "sommes"
+          ],
+          "answer": "êtes",
+          "explanation_vi": "Với ngôi « vous », động từ « être » chia là « êtes »."
+        },
+        {
+          "id": "M1_gc_02",
+          "lesson_ref": 3,
+          "skill_tag": "conj_etre_avoir",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Mon frère ___ vingt et un ans.",
+          "prompt_vi": "Chọn động từ nói tuổi:",
+          "question_vi": "Anh/em trai tôi ___ 21 tuổi.",
+          "options": [
+            "est",
+            "a",
+            "va",
+            "as"
+          ],
+          "answer": "a",
+          "explanation_vi": "Nói tuổi luôn dùng động từ « avoir »: Mon frère (= il) → a."
+        },
+        {
+          "id": "M1_gc_03",
+          "lesson_ref": 1,
+          "skill_tag": "conj_sappeler_aller",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Comment vous vous ___, monsieur ?",
+          "prompt_vi": "Chia động từ s'appeler:",
+          "question_vi": "Thưa ông, ông ___ là gì ạ?",
+          "options": [
+            "appelle",
+            "appelez",
+            "appelles",
+            "appellent"
+          ],
+          "answer": "appelez",
+          "explanation_vi": "Với ngôi « vous », s'appeler viết 1 chữ « l »: vous vous appelez."
+        },
+        {
+          "id": "M1_gc_04",
+          "lesson_ref": 3,
+          "skill_tag": "conj_sappeler_aller",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Salut Marc ! Comment ___ -tu ? — Je ___ très bien, merci.",
+          "prompt_vi": "Chia động từ aller:",
+          "question_vi": "Chào Marc! Cậu có ___ không? — Tớ ___ rất khỏe, cảm ơn.",
+          "options": [
+            "vas / vais",
+            "va / vais",
+            "allez / vais",
+            "vas / va"
+          ],
+          "answer": "vas / vais",
+          "explanation_vi": "tu vas / je vais."
+        },
+        {
+          "id": "M1_gc_05",
+          "lesson_ref": 2,
+          "skill_tag": "country_preposition",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Carlos habite à Mexico, ___ Mexique, et Bill habite à New York, ___ États-Unis.",
+          "prompt_vi": "Giới từ trước quốc gia:",
+          "question_vi": "Carlos sống ở Mexico, ___ nước Mexico, và Bill sống ở New York, ___ nước Mỹ.",
+          "options": [
+            "au / aux",
+            "en / aux",
+            "au / en",
+            "en / au"
+          ],
+          "answer": "au / aux",
+          "explanation_vi": "« le Mexique » (giống đực) → au Mexique ; « les États-Unis » (số nhiều) → aux États-Unis."
+        },
+        {
+          "id": "M1_gc_06",
+          "lesson_ref": 2,
+          "skill_tag": "article_choice",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Voici ___ étudiante polonaise et ___ ordinateur de Paul.",
+          "prompt_vi": "Chọn mạo từ xác định:",
+          "question_vi": "Đây là ___ nữ sinh viên Ba Lan và ___ máy tính của Paul.",
+          "visual_scene": {
+            "kind": "preset",
+            "key": "ordinateur",
+            "caption_vi": "Máy vi tính (ordinateur)"
+          },
+          "options": [
+            "la / le",
+            "l' / l'",
+            "l' / le",
+            "la / l'"
+          ],
+          "answer": "l' / l'",
+          "explanation_vi": "Trước nguyên âm (étudiante, ordinateur), le/la rút gọn thành l'."
+        },
+        {
+          "id": "M1_gc_07",
+          "lesson_ref": 2,
+          "skill_tag": "article_choice",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Quelle phrase est correcte pour présenter une profession ?",
+          "prompt_vi": "Chọn câu đúng quy tắc nghề nghiệp:",
+          "question_vi": "Câu nào dưới đây đúng quy tắc về mạo từ trước nghề nghiệp?",
+          "options": [
+            "Il est journaliste et c'est un bon professeur.",
+            "Il est un journaliste et c'est professeur.",
+            "C'est journaliste et elle est une médecin.",
+            "Elle est la dentiste et il est un acteur."
+          ],
+          "answer": "Il est journaliste et c'est un bon professeur.",
+          "explanation_vi": "Sau « Il/Elle est » + nghề nghiệp KHÔNG dùng mạo từ; sau « C'est » BẮT BUỘC có mạo từ."
+        },
+        {
+          "id": "M1_gc_08",
+          "lesson_ref": 3,
+          "skill_tag": "possessive_vowel_trap",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Voici Claire, c'est ___ amie et j'ai ___ adresse.",
+          "prompt_vi": "Tính từ sở hữu trước nguyên âm:",
+          "question_vi": "Đây là Claire, cô ấy là ___ bạn của tôi và tôi có ___ địa chỉ của cô ấy.",
+          "options": [
+            "ma / sa",
+            "mon / son",
+            "mon / sa",
+            "ma / son"
+          ],
+          "answer": "mon / son",
+          "explanation_vi": "« amie » và « adresse » giống cái bắt đầu bằng nguyên âm → bắt buộc dùng mon / son."
+        },
+        {
+          "id": "M1_gc_09",
+          "lesson_ref": 6,
+          "skill_tag": "possessive_plural",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Les livres sont à Marie et à Lucie. Ce sont ___ livres.",
+          "prompt_vi": "Sở hữu số nhiều:",
+          "question_vi": "Những quyển sách là của Marie và Lucie. Đó là những quyển sách ___.",
+          "visual_scene": {
+            "kind": "preset",
+            "key": "livre",
+            "caption_vi": "Những quyển sách"
+          },
+          "options": [
+            "ses",
+            "leurs",
+            "nos",
+            "vos"
+          ],
+          "answer": "leurs",
+          "explanation_vi": "Nhiều chủ sở hữu (elles) + danh từ số nhiều → leurs."
+        },
+        {
+          "id": "M1_gc_10",
+          "lesson_ref": 3,
+          "skill_tag": "gender_agreement",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "___ est votre numéro de téléphone et ___ est votre adresse ?",
+          "prompt_vi": "Từ nghi vấn Quel / Quelle:",
+          "question_vi": "Số điện thoại của bạn ___ và địa chỉ của bạn ___?",
+          "options": [
+            "Quel / Quelle",
+            "Quelle / Quel",
+            "Quels / Quelle",
+            "Quel / Quel"
+          ],
+          "answer": "Quel / Quelle",
+          "explanation_vi": "un numéro (đực ít) → Quel ; une adresse (cái ít) → Quelle."
+        },
+        {
+          "id": "M1_gc_11",
+          "lesson_ref": 6,
+          "skill_tag": "negation_article_de",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Regardez le portrait : Il ___ pas ___ lunettes.",
+          "prompt_vi": "Chọn cấu trúc phủ định đúng:",
+          "question_vi": "Nhìn chân dung: Anh ấy không đeo kính.",
+          "visual_scene": {
+            "kind": "portrait",
+            "sex": "m",
+            "tall": true,
+            "hair": "brun",
+            "glasses": false,
+            "top": "tee-shirt",
+            "topColor": "blanc",
+            "bottom": "jean",
+            "bottomColor": "bleu",
+            "shoes": "baskets",
+            "shoeColor": "noir",
+            "caption_vi": "Chân dung nhân vật nam"
+          },
+          "options": [
+            "n'a / de",
+            "n'a / des",
+            "ne / des",
+            "a / pas de"
+          ],
+          "answer": "n'a / de",
+          "explanation_vi": "Sau phủ định « n'a pas », mạo từ « des » bắt buộc đổi thành « de »."
+        },
+        {
+          "id": "M1_gc_12",
+          "lesson_ref": 5,
+          "skill_tag": "negation_article_de",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Dans ma chambre, il ___ ordinateur sur la table.",
+          "prompt_vi": "Phủ định với Il y a:",
+          "question_vi": "Trong phòng tôi, không có máy vi tính nào trên bàn.",
+          "visual_scene": {
+            "kind": "room_prep",
+            "obj": "vase",
+            "prep": "sur",
+            "ref": "table",
+            "caption_vi": "Trên bàn chỉ có bình hoa (không có máy tính)"
+          },
+          "options": [
+            "n'y a pas d'",
+            "n'y a pas un",
+            "y a pas de",
+            "n'y a pas l'"
+          ],
+          "answer": "n'y a pas d'",
+          "explanation_vi": "Phủ định của Il y a là « Il n'y a pas de / d' » (trước nguyên âm « ordinateur » dùng d')."
+        },
+        {
+          "id": "M1_gc_13",
+          "lesson_ref": 6,
+          "skill_tag": "gender_agreement",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Regardez les vêtements : Elle porte une chemise ___ et des chaussures ___.",
+          "prompt_vi": "Hợp giống/số và ngoại lệ màu sắc:",
+          "question_vi": "Nhìn trang phục: Cô ấy mặc áo sơ mi ___ và đi giày ___.",
+          "visual_scene": {
+            "kind": "garment",
+            "item": "chemise",
+            "color": "blanc",
+            "item2": "chaussures",
+            "color2": "marron",
+            "plural2": true,
+            "caption_vi": "Áo sơ mi trắng và đôi giày nâu"
+          },
+          "options": [
+            "blanche / marron",
+            "blanc / marrons",
+            "blanche / marronnes",
+            "blanches / marron"
+          ],
+          "answer": "blanche / marron",
+          "explanation_vi": "une chemise (cái ít) → blanche ; « marron » bất biến mọi giống/số → marron."
+        },
+        {
+          "id": "M1_gc_14",
+          "lesson_ref": 5,
+          "skill_tag": "preposition_location",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Observez le dessin. Le chat dort ___ la table.",
+          "prompt_vi": "Chọn giới từ vị trí đúng với hình:",
+          "question_vi": "Quan sát hình: Con mèo ngủ ___ cái bàn.",
+          "visual_scene": {
+            "kind": "room_prep",
+            "obj": "chat",
+            "prep": "sous",
+            "ref": "table",
+            "caption_vi": "Con mèo dưới gầm bàn"
+          },
+          "options": [
+            "sur",
+            "sous",
+            "dans",
+            "entre"
+          ],
+          "answer": "sous",
+          "explanation_vi": "Hình vẽ cho thấy con mèo nằm ở dưới gầm (sous) cái bàn."
+        },
+        {
+          "id": "M1_gc_15",
+          "lesson_ref": 5,
+          "skill_tag": "plural_agreement",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Qu'est-ce que c'est ? — ___ deux chapeaux blancs sur la table.",
+          "prompt_vi": "Nhận diện số nhiều với Ce sont / C'est:",
+          "question_vi": "Đây là gì vậy? — ___ hai chiếc mũ trắng trên bàn.",
+          "visual_scene": {
+            "kind": "garment",
+            "item": "chapeau",
+            "color": "blanc",
+            "plural": true,
+            "caption_vi": "Hai chiếc mũ trắng"
+          },
+          "options": [
+            "C'est",
+            "Ce sont",
+            "Il sont",
+            "Ils est"
+          ],
+          "answer": "Ce sont",
+          "explanation_vi": "Với danh từ số nhiều (« deux chapeaux »), dùng « Ce sont »."
+        },
+        {
+          "id": "M1_gc_16",
+          "lesson_ref": 1,
+          "skill_tag": "gender_agreement",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Dimitri vient d'Athènes : il est ___, et Hélène est ___.",
+          "prompt_vi": "Hợp giống quốc tịch ngoại lệ:",
+          "question_vi": "Dimitri đến từ Athènes: anh ấy người ___, và Hélène người ___.",
+          "options": [
+            "grec / grecque",
+            "grec / grece",
+            "grèque / grecque",
+            "grecs / grecques"
+          ],
+          "answer": "grec / grecque",
+          "explanation_vi": "Ngoại lệ Leçon 1: grec (đực) → grecque (cái)."
+        },
+        {
+          "id": "M1_gc_17",
+          "lesson_ref": 6,
+          "skill_tag": "vocab_general",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "La veste rouge est à Claire ? — Oui, elle est à ___. Et le manteau noir, ___, est à Paul.",
+          "prompt_vi": "Đại từ nhấn mạnh (moi, toi, lui, elle):",
+          "question_vi": "Áo vest đỏ của Claire à? — Vâng, của ___. Còn áo măng tô đen, ___, của Paul.",
+          "visual_scene": {
+            "kind": "garment",
+            "item": "veste",
+            "color": "rouge",
+            "item2": "manteau",
+            "color2": "noir",
+            "caption_vi": "Áo vest đỏ và áo măng tô đen"
+          },
+          "options": [
+            "elle / lui",
+            "lui / elle",
+            "la / il",
+            "elle / il"
+          ],
+          "answer": "elle / lui",
+          "explanation_vi": "Claire (nữ) → à elle ; Paul (nam, nhấn mạnh) → lui."
+        },
+        {
+          "id": "M1_gc_18",
+          "lesson_ref": 4,
+          "skill_tag": "conj_etre_avoir",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Nous ___ français et nous ___ beaucoup le cinéma.",
+          "prompt_vi": "Chia động từ với ngôi nous:",
+          "question_vi": "Chúng tôi là người Pháp và chúng tôi ___ rất nhiều về điện ảnh.",
+          "options": [
+            "sommes / aimons",
+            "êtes / aimez",
+            "avons / aimons",
+            "sommes / aime"
+          ],
+          "answer": "sommes / aimons",
+          "explanation_vi": "nous sommes (être) + nous aimons (nhóm 1 đuôi -ons)."
+        },
+        {
+          "id": "M1_gc_19",
+          "lesson_ref": 5,
+          "skill_tag": "preposition_location",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Regardez le dessin : la chaise est à droite ___ fauteuil.",
+          "prompt_vi": "Rút gọn giới từ de + le = du:",
+          "question_vi": "Nhìn hình: cái ghế ở bên phải ___ ghế bành.",
+          "visual_scene": {
+            "kind": "room_prep",
+            "obj": "chaise",
+            "prep": "a_droite",
+            "ref": "fauteuil",
+            "caption_vi": "Cái ghế bên phải ghế bành"
+          },
+          "options": [
+            "de le",
+            "du",
+            "de la",
+            "des"
+          ],
+          "answer": "du",
+          "explanation_vi": "« fauteuil » giống đực (le fauteuil) nên « de + le » bắt buộc gộp thành « du »."
+        },
+        {
+          "id": "M1_gc_20",
+          "lesson_ref": 3,
+          "skill_tag": "register_tu_vous",
+          "points": 1.5,
+          "type": "mcq",
+          "prompt_fr": "Vous parlez à votre directeur. Quelle phrase est correcte et polie ?",
+          "prompt_vi": "Chọn câu xưng hô lịch sự đúng:",
+          "question_vi": "Khi nói chuyện với giám đốc của bạn, câu nào đúng và lịch sự?",
+          "options": [
+            "Bonjour monsieur, comment allez-vous ?",
+            "Salut monsieur, comment vas-tu ?",
+            "Bonjour monsieur, tu as quel âge ?",
+            "Comment tu t'appelles, monsieur ?"
+          ],
+          "answer": "Bonjour monsieur, comment allez-vous ?",
+          "explanation_vi": "Giữ nhất quán Bonjour + monsieur + ngôi « vous »."
+        }
+      ]
+    },
+    {
       "section_id": "comprehension_ecrits",
-      "name_fr": "Partie 1 : Compréhension des écrits",
-      "name_vi": "Phần 1: Đọc hiểu (25 điểm — 2 văn bản)",
-      "max_points": 25,
-      "reading_passage_fr": "=== TEXTE 1 (correspond@nce.com) ===\nBonjour !\nJe m'appelle Clara Moreau. J'ai vingt-trois ans et je suis belge. J'habite à Bruxelles, en Belgique. Je suis étudiante en littérature et je suis aussi serveuse dans un café. Mon père est photographe et ma mère est secrétaire. J'ai un frère, Lucas, il a dix-huit ans. Je parle français et anglais. J'aime beaucoup la lecture, le cinéma et le volley-ball. Je n'aime pas le football. Je cherche un correspondant ou une correspondante à Montréal ou à Paris. À bientôt !\n\n=== TEXTE 2 (Ma chambre et mon ami Paul) ===\nDans ma chambre, il y a un lit contre le mur. À côté du lit, il y a une table et une chaise. Sur la table, il y a un ordinateur, un vase avec des fleurs jaunes et mon téléphone. Il y a deux affiches de cinéma au-dessus du lit. Voici la photo de mon ami Paul : il est grand et brun. Il ne porte pas de lunettes. Il a un tee-shirt blanc, un jean bleu et des baskets noires.",
+      "name_fr": "Partie 3 : Compréhension des écrits",
+      "name_vi": "Phần 3: Đọc hiểu (20 điểm — 2 bài đọc trắc nghiệm)",
+      "max_points": 20,
+      "section_instruction_vi": "Đọc kỹ 2 văn bản tiếng Pháp rồi trả lời 8 câu hỏi trắc nghiệm kiểm tra hiểu nội dung chi tiết.",
+      "reading_passage_fr": "=== TEXTE 1 (correspond@nce.com) ===\nBonjour !\nJe m'appelle Clara Moreau. J'ai vingt-trois ans et je suis belge. J'habite à Bruxelles, en Belgique. Je suis étudiante en littérature et je suis aussi serveuse dans un café. Mon père est photographe et ma mère est secrétaire. J'ai un frère, Lucas, il a dix-huit ans. Je parle français et anglais. J'aime beaucoup la lecture, le cinéma et le volley-ball. Je n'aime pas le football. Je cherche un correspondant ou une correspondante à Montréal ou à Paris. À bientôt !\n\n=== TEXTE 2 (Ma chambre et mon ami Paul) ===\nDans ma chambre, il y a un lit contre le mur. À côté du lit, il y a une table et une chaise. Sur la table, il y a un ordinateur, un vase avec des fleurs jaunes et mon téléphone. Il y a deux affiches de cinéma au-dessus du lit. Voici la photo de mon ami Paul : il est grand et brun. Il ne porte pas de lunettes. Il porte un tee-shirt blanc, un jean bleu et des baskets marron.",
+      "reading_passage_vi": "=== VĂN BẢN 1 (correspond@nce.com) ===\nXin chào!\nMình tên là Clara Moreau. Mình 23 tuổi và là người Bỉ. Mình sống ở Bruxelles, nước Bỉ. Mình là sinh viên văn học và cũng làm nhân viên phục vụ ở quán cà phê. Bố mình là nhiếp ảnh gia và mẹ mình là thư ký. Mình có một em trai, Lucas, 18 tuổi. Mình nói tiếng Pháp và tiếng Anh. Mình rất thích đọc sách, điện ảnh và bóng chuyền. Mình không thích bóng đá. Mình tìm bạn qua thư ở Montréal hoặc Paris. Hẹn gặp lại!\n\n=== VĂN BẢN 2 (Phòng của tôi và bạn Paul) ===\nTrong phòng tôi, có một cái giường kê sát tường. Bên cạnh giường có một cái bàn và một cái ghế. Trên bàn có một máy tính, một lọ hoa màu vàng và điện thoại của tôi. Có hai tấm áp phích phim ở phía trên giường. Đây là ảnh bạn tôi Paul: cậu ấy cao và tóc nâu. Cậu ấy không đeo kính. Cậu ấy mặc áo phông trắng, quần jean xanh dương và đi giày thể thao màu nâu.",
       "questions": [
         {
           "id": "M1_ce_01",
           "lesson_ref": 4,
           "skill_tag": "reading_dialogue",
           "points": 2.5,
-          "type": "true_false",
-          "prompt_fr": "[Texte 1] Vrai ou Faux ? Clara Moreau est française et elle habite à Paris.",
-          "prompt_vi": "[Văn bản 1] Đúng hay Sai? Clara Moreau là người Pháp và sống ở Paris.",
-          "answer": false,
-          "explanation_vi": "Sai (Faux). Trong e-mail ghi: 'je suis belge. J'habite à Bruxelles, en Belgique.'",
-          "accepted_variants": [],
-          "question_vi": "[Văn bản 1] Đúng hay Sai? Clara Moreau là người Pháp và cô ấy sống ở Paris."
+          "type": "mcq",
+          "prompt_fr": "[Texte 1] Quelle est la nationalité et la ville de Clara Moreau ?",
+          "prompt_vi": "[Văn bản 1] Quốc tịch và thành phố của Clara?",
+          "question_vi": "[Văn bản 1] Quốc tịch và nơi ở của Clara Moreau là gì?",
+          "options": [
+            "Elle est française à Paris.",
+            "Elle est belge à Bruxelles.",
+            "Elle est canadienne à Montréal.",
+            "Elle est suisse à Genève."
+          ],
+          "answer": "Elle est belge à Bruxelles.",
+          "explanation_vi": "E-mail ghi rõ: « je suis belge. J'habite à Bruxelles, en Belgique. »"
         },
         {
           "id": "M1_ce_02",
@@ -40,7 +742,8 @@
           "points": 2.5,
           "type": "mcq",
           "prompt_fr": "[Texte 1] Quel âge a Clara ?",
-          "prompt_vi": "[Văn bản 1] Clara bao nhiêu tuổi?",
+          "prompt_vi": "[Văn bản 1] Tuổi của Clara?",
+          "question_vi": "[Văn bản 1] Clara bao nhiêu tuổi?",
           "options": [
             "18 ans",
             "22 ans",
@@ -48,8 +751,7 @@
             "32 ans"
           ],
           "answer": "23 ans",
-          "explanation_vi": "Clara viết 'J'ai vingt-trois ans' (23 tuổi). Em/anh trai Lucas mới 18 tuổi (dix-huit ans).",
-          "question_vi": "[Văn bản 1] Clara bao nhiêu tuổi?"
+          "explanation_vi": "Clara viết: « J'ai vingt-trois ans » (23 tuổi)."
         },
         {
           "id": "M1_ce_03",
@@ -58,7 +760,8 @@
           "points": 2.5,
           "type": "mcq",
           "prompt_fr": "[Texte 1] Quelle est la profession de la mère de Clara ?",
-          "prompt_vi": "[Văn bản 1] Nghề nghiệp của mẹ Clara là gì?",
+          "prompt_vi": "[Văn bản 1] Nghề nghiệp mẹ của Clara?",
+          "question_vi": "[Văn bản 1] Mẹ của Clara làm nghề gì?",
           "options": [
             "photographe",
             "secrétaire",
@@ -66,45 +769,42 @@
             "dentiste"
           ],
           "answer": "secrétaire",
-          "explanation_vi": "Trong bài ghi: 'Mon père est photographe et ma mère est secrétaire.'",
-          "question_vi": "[Văn bản 1] Nghề nghiệp của mẹ Clara là gì?"
+          "explanation_vi": "E-mail ghi: « Mon père est photographe et ma mère est secrétaire. »"
         },
         {
           "id": "M1_ce_04",
           "lesson_ref": 4,
           "skill_tag": "reading_dialogue",
           "points": 2.5,
-          "type": "true_false",
-          "prompt_fr": "[Texte 1] Vrai ou Faux ? Clara aime le volley-ball et le cinéma, mais elle n'aime pas le football.",
-          "prompt_vi": "[Văn bản 1] Đúng hay Sai? Clara thích bóng chuyền và điện ảnh, nhưng không thích bóng đá.",
-          "answer": true,
-          "explanation_vi": "Đúng (Vrai). Khớp chính xác câu: 'J'aime beaucoup la lecture, le cinéma et le volley-ball. Je n'aime pas le football.'",
-          "question_vi": "[Văn bản 1] Đúng hay Sai? Clara thích bóng chuyền và điện ảnh, nhưng cô ấy không thích bóng đá."
+          "type": "mcq",
+          "prompt_fr": "[Texte 1] Qu'est-ce que Clara n'aime pas ?",
+          "prompt_vi": "[Văn bản 1] Clara không thích gì?",
+          "question_vi": "[Văn bản 1] Môn nào mà Clara KHÔNG thích?",
+          "options": [
+            "La lecture",
+            "Le cinéma",
+            "Le volley-ball",
+            "Le football"
+          ],
+          "answer": "Le football",
+          "explanation_vi": "Cuối đoạn sở thích: « Je n'aime pas le football. »"
         },
         {
           "id": "M1_ce_05",
-          "lesson_ref": 4,
-          "skill_tag": "reading_dialogue",
-          "points": 2.5,
-          "type": "fill_blank",
-          "prompt_fr": "[Texte 1] Complétez la fiche de Clara : Prénom de son frère : ___",
-          "prompt_vi": "[Văn bản 1] Điền vào phiếu thông tin: Tên người anh/em trai của Clara là gì?",
-          "answer": "Lucas",
-          "accepted_variants": [
-            "Lucas",
-            "lucas"
-          ],
-          "explanation_vi": "Trong e-mail ghi: 'J'ai un frère, Lucas, il a dix-huit ans.'",
-          "question_vi": "[Văn bản 1] Điền vào phiếu thông tin của Clara: Tên anh/em trai của cô ấy là: ___"
-        },
-        {
-          "id": "M1_ce_06",
           "lesson_ref": 5,
           "skill_tag": "preposition_location",
           "points": 2.5,
           "type": "mcq",
           "prompt_fr": "[Texte 2] Où sont les deux affiches de cinéma ?",
-          "prompt_vi": "[Văn bản 2] Hai tấm áp phích phim ở vị trí nào?",
+          "prompt_vi": "[Văn bản 2] Vị trí 2 tấm áp phích?",
+          "question_vi": "[Văn bản 2] Hai tấm áp phích phim nằm ở đâu?",
+          "visual_scene": {
+            "kind": "room_prep",
+            "obj": "affiche",
+            "prep": "au_dessus",
+            "ref": "lit",
+            "caption_vi": "Áp phích phía trên giường"
+          },
           "options": [
             "Sur la table",
             "Sous le lit",
@@ -112,566 +812,353 @@
             "À gauche de la chaise"
           ],
           "answer": "Au-dessus du lit",
-          "explanation_vi": "Trong đoạn 2 ghi: 'Il y a deux affiches de cinéma au-dessus du lit.'",
-          "question_vi": "[Văn bản 2] Hai tấm áp phích phim ở đâu?"
+          "explanation_vi": "Đoạn 2 viết: « Il y a deux affiches de cinéma au-dessus du lit. »"
         },
         {
-          "id": "M1_ce_07",
+          "id": "M1_ce_06",
           "lesson_ref": 5,
           "skill_tag": "preposition_location",
           "points": 2.5,
-          "type": "true_false",
-          "prompt_fr": "[Texte 2] Vrai ou Faux ? L'ordinateur et le téléphone sont sur la table.",
-          "prompt_vi": "[Văn bản 2] Đúng hay Sai? Máy tính và điện thoại ở trên bàn.",
-          "answer": true,
-          "explanation_vi": "Đúng (Vrai). Bài đọc viết: 'Sur la table, il y a un ordinateur, un vase avec des fleurs jaunes et mon téléphone.'",
-          "question_vi": "[Văn bản 2] Đúng hay Sai? Máy vi tính và điện thoại ở trên bàn."
+          "type": "mcq",
+          "prompt_fr": "[Texte 2] Que trouve-t-on sur la table ?",
+          "prompt_vi": "[Văn bản 2] Trên bàn có những gì?",
+          "question_vi": "[Văn bản 2] Những đồ vật nào đặt ở trên bàn?",
+          "visual_scene": {
+            "kind": "room_prep",
+            "obj": "ordinateur",
+            "prep": "sur",
+            "ref": "table",
+            "caption_vi": "Đồ vật đặt trên bàn"
+          },
+          "options": [
+            "Un ordinateur, un vase et un téléphone",
+            "Un lit et une chaise",
+            "Deux affiches et un chapeau",
+            "Un blouson et un chat"
+          ],
+          "answer": "Un ordinateur, un vase et un téléphone",
+          "explanation_vi": "Bài đọc ghi: « Sur la table, il y a un ordinateur, un vase avec des fleurs jaunes et mon téléphone. »"
+        },
+        {
+          "id": "M1_ce_07",
+          "lesson_ref": 6,
+          "skill_tag": "gender_agreement",
+          "points": 2.5,
+          "type": "mcq",
+          "prompt_fr": "[Texte 2] De quelle couleur sont les baskets de Paul ?",
+          "prompt_vi": "[Văn bản 2] Màu giày thể thao của Paul?",
+          "question_vi": "[Văn bản 2] Đôi giày thể thao của Paul màu gì?",
+          "visual_scene": {
+            "kind": "garment",
+            "item": "baskets",
+            "color": "marron",
+            "plural": true,
+            "caption_vi": "Đôi giày thể thao của Paul"
+          },
+          "options": [
+            "blanches",
+            "bleues",
+            "marron",
+            "jaunes"
+          ],
+          "answer": "marron",
+          "explanation_vi": "Cuối đoạn 2: « et des baskets marron » (màu nâu, bất biến)."
         },
         {
           "id": "M1_ce_08",
           "lesson_ref": 6,
           "skill_tag": "negation_article_de",
           "points": 2.5,
-          "type": "true_false",
-          "prompt_fr": "[Texte 2] Vrai ou Faux ? Paul porte des lunettes.",
-          "prompt_vi": "[Văn bản 2] Đúng hay Sai? Paul có đeo kính.",
-          "answer": false,
-          "explanation_vi": "Sai (Faux). Bài đọc viết rõ: 'Il ne porte pas de lunettes.'",
-          "question_vi": "[Văn bản 2] Đúng hay Sai? Paul có đeo kính."
-        },
-        {
-          "id": "M1_ce_09",
-          "lesson_ref": 6,
-          "skill_tag": "gender_agreement",
-          "points": 2.5,
           "type": "mcq",
-          "prompt_fr": "[Texte 2] De quelle couleur sont les baskets de Paul ?",
-          "prompt_vi": "[Văn bản 2] Đôi giày thể thao của Paul màu gì?",
+          "prompt_fr": "[Texte 2] Quelle affirmation est vraie pour Paul ?",
+          "prompt_vi": "[Văn bản 2] Câu nào đúng về Paul?",
+          "question_vi": "[Văn bản 2] Nhận định nào ĐÚNG về ngoại hình của Paul?",
+          "visual_scene": {
+            "kind": "portrait",
+            "sex": "m",
+            "tall": true,
+            "hair": "brun",
+            "glasses": false,
+            "top": "tee-shirt",
+            "topColor": "blanc",
+            "bottom": "jean",
+            "bottomColor": "bleu",
+            "shoes": "baskets",
+            "shoeColor": "marron",
+            "caption_vi": "Chân dung bạn Paul"
+          },
           "options": [
-            "blanches",
-            "bleues",
-            "noires",
-            "jaunes"
+            "Il est petit et porte des lunettes.",
+            "Il est grand, brun et ne porte pas de lunettes.",
+            "Il est blond et porte un pull noir.",
+            "Il a un pantalon rouge et un chapeau."
           ],
-          "answer": "noires",
-          "explanation_vi": "Cuối bài 2 ghi: 'Il a un tee-shirt blanc, un jean bleu et des baskets noires.'",
-          "question_vi": "[Văn bản 2] Đôi giày thể thao của Paul có màu gì?"
-        },
-        {
-          "id": "M1_ce_10",
-          "lesson_ref": 6,
-          "skill_tag": "vocab_general",
-          "points": 2.5,
-          "type": "fill_blank",
-          "prompt_fr": "[Texte 2] Complétez le portrait de Paul : Il est ___ et brun.",
-          "prompt_vi": "[Văn bản 2] Điền tính từ chỉ vóc dáng của Paul còn thiếu:",
-          "answer": "grand",
-          "accepted_variants": [
-            "grand"
-          ],
-          "explanation_vi": "Trong bài đọc ghi: 'Voici la photo de mon ami Paul : il est grand et brun.'",
-          "question_vi": "[Văn bản 2] Hoàn thành mô tả ngoại hình của Paul: Cậu ấy ___ và tóc nâu."
+          "answer": "Il est grand, brun et ne porte pas de lunettes.",
+          "explanation_vi": "Bài đọc ghi rõ: « il est grand et brun. Il ne porte pas de lunettes. »"
         }
-      ],
-      "section_instruction_vi": "Đọc kỹ 2 văn bản dưới đây (E-mail kết bạn và Đoạn mô tả phòng + chân dung) rồi trả lời 10 câu hỏi đọc hiểu (Đúng/Sai, Trắc nghiệm, Điền từ).",
-      "reading_passage_vi": "=== VĂN BẢN 1 (correspond@nce.com) ===\nXin chào!\nMình tên là Clara Moreau. Mình 23 tuổi và là người Bỉ. Mình sống ở Bruxelles, nước Bỉ. Mình là sinh viên ngành văn học và cũng làm nhân viên phục vụ ở một quán cà phê. Bố mình là nhiếp ảnh gia và mẹ mình là thư ký. Mình có một người anh/em trai tên là Lucas, cậu ấy 18 tuổi. Mình nói được tiếng Pháp và tiếng Anh. Mình rất thích đọc sách, điện ảnh và bóng chuyền. Mình không thích bóng đá. Mình đang tìm một người bạn qua thư (nam hoặc nữ) ở Montréal hoặc Paris. Hẹn gặp lại sớm!\n\n=== VĂN BẢN 2 (Phòng của tôi và bạn Paul) ===\nTrong phòng của tôi, có một chiếc giường kê sát tường. Bên cạnh giường, có một cái bàn và một cái ghế tựa. Trên bàn, có một máy vi tính, một lọ hoa màu vàng và điện thoại của tôi. Có hai tấm áp phích phim ở phía trên giường. Đây là ảnh của bạn tôi, Paul: cậu ấy cao và tóc nâu. Cậu ấy không đeo kính. Cậu ấy mặc áo phông trắng, quần bò xanh dương và đi giày thể thao màu đen."
+      ]
     },
     {
-      "section_id": "grammaire_conjugaison",
-      "name_fr": "Partie 2 : Grammaire et Conjugaison",
-      "name_vi": "Phần 2: Ngữ pháp & Chia động từ (35 điểm — 15 câu)",
-      "max_points": 35,
+      "section_id": "production_ecrite_questions",
+      "name_fr": "Partie 4 : Production écrite — Poser des questions",
+      "name_vi": "Phần 4: Viết đặt câu hỏi (15 điểm — 5 câu)",
+      "max_points": 15,
+      "section_instruction_vi": "Dựa vào 5 câu trả lời mẫu cho sẵn, hãy viết 5 câu hỏi tiếng Pháp tương ứng đúng ngữ pháp A1 (L0–L6).",
       "questions": [
         {
-          "id": "M1_gc_01",
-          "lesson_ref": 1,
-          "skill_tag": "conj_etre_avoir",
-          "points": 2,
-          "type": "mcq",
-          "prompt_fr": "Bonjour, madame. Vous ___ la directrice de l'institut ?",
-          "prompt_vi": "Chọn dạng đúng của động từ 'être':",
-          "options": [
-            "est",
-            "êtes",
-            "avez",
-            "sommes"
-          ],
-          "answer": "êtes",
-          "explanation_vi": "Ngôi 'vous' đi với động từ 'être' chia là 'êtes'.",
-          "question_vi": "Xin chào bà. Bà ___ giám đốc của học viện phải không ạ? (Chia động từ 'être')"
-        },
-        {
-          "id": "M1_gc_02",
-          "lesson_ref": 3,
-          "skill_tag": "conj_etre_avoir",
-          "points": 2,
-          "type": "mcq",
-          "prompt_fr": "Mon frère ___ vingt et un ans.",
-          "prompt_vi": "Chọn động từ đúng để nói tuổi:",
-          "options": [
-            "est",
-            "a",
-            "va",
-            "as"
-          ],
-          "answer": "a",
-          "explanation_vi": "Nói tuổi luôn dùng động từ 'avoir': Mon frère (= il) → a.",
-          "question_vi": "Anh/em trai tôi ___ 21 tuổi. (Chọn động từ đúng để nói tuổi)"
-        },
-        {
-          "id": "M1_gc_03",
+          "id": "M1_pq_01",
           "lesson_ref": 1,
           "skill_tag": "conj_sappeler_aller",
-          "points": 2,
-          "type": "fill_blank",
-          "prompt_fr": "Comment vous vous ___ , monsieur ? (s'appeler)",
-          "prompt_vi": "Chia động từ 's'appeler' cho ngôi 'vous':",
-          "answer": "appelez",
+          "points": 3,
+          "type": "question_formulation",
+          "given_answer_fr": "Elle s'appelle Camille.",
+          "prompt_fr": "Posez la question correspondant à la réponse donnée ci-dessus.",
+          "prompt_vi": "Đặt câu hỏi cho câu trả lời « Cô ấy tên là Camille. »",
+          "question_vi": "Cho câu trả lời « Elle s'appelle Camille. ». Hãy viết câu hỏi tiếng Pháp tương ứng:",
+          "answer": "Comment s'appelle-t-elle ?",
           "accepted_variants": [
-            "appelez"
+            "Comment s'appelle-t-elle ?",
+            "Elle s'appelle comment ?",
+            "Comment est-ce qu'elle s'appelle ?",
+            "Comment elle s'appelle ?"
           ],
-          "explanation_vi": "Với ngôi 'vous', 's'appeler' chỉ dùng một chữ 'l': vous vous appelez.",
-          "question_vi": "Ông/bà ___ là gì ạ, thưa ông? (Chia động từ 's'appeler' với ngôi 'vous')"
+          "explanation_vi": "Có thể hỏi: « Elle s'appelle comment ? », « Comment est-ce qu'elle s'appelle ? » hoặc « Comment s'appelle-t-elle ? »."
         },
         {
-          "id": "M1_gc_04",
-          "lesson_ref": 3,
-          "skill_tag": "conj_sappeler_aller",
-          "points": 2,
-          "type": "mcq",
-          "prompt_fr": "Salut Marc ! Comment ___ -tu ? — Je ___ très bien, merci.",
-          "prompt_vi": "Chọn cặp chia đúng của động từ 'aller':",
-          "options": [
-            "vas / vais",
-            "va / vais",
-            "allez / vais",
-            "vas / va"
-          ],
-          "answer": "vas / vais",
-          "explanation_vi": "Ngôi 'tu' → vas ; ngôi 'je' → vais.",
-          "question_vi": "Chào Marc! Cậu có ___ không? — Tớ ___ rất ổn, cảm ơn. (Chia động từ 'aller')"
-        },
-        {
-          "id": "M1_gc_05",
+          "id": "M1_pq_02",
           "lesson_ref": 2,
           "skill_tag": "country_preposition",
-          "points": 2,
-          "type": "mcq",
-          "prompt_fr": "Carlos habite à Mexico, ___ Mexique, et Sofia habite à Rome, ___ Italie.",
-          "prompt_vi": "Chọn cặp giới từ địa lý đúng trước 'Mexique' (đực) và 'Italie' (nguyên âm):",
-          "options": [
-            "en / en",
-            "au / en",
-            "au / à",
-            "en / au"
+          "points": 3,
+          "type": "question_formulation",
+          "given_answer_fr": "Nous habitons à Paris.",
+          "prompt_fr": "Posez la question (vous) sur le lieu d'habitation.",
+          "prompt_vi": "Đặt câu hỏi cho câu trả lời « Chúng tôi sống ở Paris. » (hỏi ngôi vous)",
+          "question_vi": "Cho câu trả lời « Nous habitons à Paris. ». Hãy đặt câu hỏi về nơi sống (dùng ngôi vous):",
+          "answer": "Où habitez-vous ?",
+          "accepted_variants": [
+            "Où habitez-vous ?",
+            "Vous habitez où ?",
+            "Où est-ce que vous habitez ?",
+            "Où vous habitez ?"
           ],
-          "answer": "au / en",
-          "explanation_vi": "'le Mexique' là quốc gia giống đực → au Mexique ; 'l'Italie' bắt đầu bằng nguyên âm → en Italie.",
-          "question_vi": "Carlos sống ở thành phố Mexico, ___ nước Mexico, và Sofia sống ở Rome, ___ nước Ý. (Chọn giới từ quốc gia)"
+          "explanation_vi": "Có thể dùng: « Vous habitez où ? », « Où est-ce que vous habitez ? » hoặc « Où habitez-vous ? »."
         },
         {
-          "id": "M1_gc_06",
-          "lesson_ref": 2,
-          "skill_tag": "article_choice",
-          "points": 2,
-          "type": "mcq",
-          "prompt_fr": "Voici ___ étudiante polonaise et ___ ordinateur de Paul.",
-          "prompt_vi": "Chọn mạo từ xác định đúng trước 'étudiante' và 'ordinateur':",
-          "options": [
-            "la / le",
-            "l' / l'",
-            "l' / le",
-            "la / l'"
-          ],
-          "answer": "l' / l'",
-          "explanation_vi": "Cả 'étudiante' và 'ordinateur' đều bắt đầu bằng nguyên âm nên dùng 'l''.",
-          "question_vi": "Đây là ___ nữ sinh viên người Ba Lan và ___ máy vi tính của Paul. (Chọn mạo từ xác định)"
-        },
-        {
-          "id": "M1_gc_07",
+          "id": "M1_pq_03",
           "lesson_ref": 3,
-          "skill_tag": "possessive_vowel_trap",
-          "points": 2,
-          "type": "mcq",
-          "prompt_fr": "Voici Claire, c'est ___ amie et j'ai ___ adresse.",
-          "prompt_vi": "Chọn cặp tính từ sở hữu đúng (chú ý bẫy nguyên âm):",
-          "options": [
-            "ma / sa",
-            "mon / son",
-            "mon / sa",
-            "ma / son"
-          ],
-          "answer": "mon / son",
-          "explanation_vi": "Cả 'amie' và 'adresse' đều là giống cái bắt đầu bằng nguyên âm 'a', nên bắt buộc dùng 'mon' và 'son'.",
-          "question_vi": "Đây là Claire, cô ấy là ___ bạn của tôi và tôi có ___ địa chỉ của cô ấy. (Chọn tính từ sở hữu, chú ý nguyên âm)"
-        },
-        {
-          "id": "M1_gc_08",
-          "lesson_ref": 6,
-          "skill_tag": "possessive_plural",
-          "points": 2,
-          "type": "mcq",
-          "prompt_fr": "Les livres sont à Marie et à Lucie. Ce sont ___ livres.",
-          "prompt_vi": "Chọn tính từ sở hữu đúng khi chủ sở hữu là số nhiều (Marie et Lucie = elles):",
-          "options": [
-            "ses",
-            "leurs",
-            "nos",
-            "vos"
-          ],
-          "answer": "leurs",
-          "explanation_vi": "Nhiều chủ sở hữu (elles) + vật sở hữu số nhiều (livres) → dùng 'leurs'.",
-          "question_vi": "Những quyển sách này thuộc về Marie và Lucie. Đó là những quyển sách ___. (Chọn tính từ sở hữu ngôi 'elles')"
-        },
-        {
-          "id": "M1_gc_09",
-          "lesson_ref": 3,
-          "skill_tag": "gender_agreement",
-          "points": 2,
-          "type": "mcq",
-          "prompt_fr": "___ est votre numéro de téléphone et ___ est votre adresse ?",
-          "prompt_vi": "Chọn cặp từ nghi vấn 'Quel / Quelle' đúng giống:",
-          "options": [
-            "Quel / Quelle",
-            "Quelle / Quel",
-            "Quel / Quel",
-            "Qui / Qu'est-ce que"
-          ],
-          "answer": "Quel / Quelle",
-          "explanation_vi": "'numéro' là giống đực → Quel ; 'adresse' là giống cái → Quelle.",
-          "question_vi": "Số điện thoại của bạn ___ và địa chỉ của bạn ___? (Chọn cặp từ hỏi 'Quel / Quelle' đúng giống)"
-        },
-        {
-          "id": "M1_gc_10",
-          "lesson_ref": 6,
-          "skill_tag": "vocab_general",
-          "points": 2,
-          "type": "mcq",
-          "prompt_fr": "L'homme brun, ___, porte un manteau noir. Et la veste rouge est à Claire ? — Oui, elle est à ___.",
-          "prompt_vi": "Chọn cặp đại từ nhấn mạnh (pronoms toniques) phù hợp:",
-          "options": [
-            "il / elle",
-            "lui / elle",
-            "lui / la",
-            "moi / toi"
-          ],
-          "answer": "lui / elle",
-          "explanation_vi": "Đại từ nhấn mạnh cho ngôi il là 'lui', cho ngôi elle là 'elle'.",
-          "question_vi": "Người đàn ông tóc nâu, ___, mặc áo măng tô đen. Còn áo vest đỏ có phải của Claire không? — Vâng, nó của ___. (Đại từ nhấn mạnh)"
-        },
-        {
-          "id": "M1_gc_11",
-          "lesson_ref": 6,
-          "skill_tag": "negation_article_de",
+          "skill_tag": "conj_etre_avoir",
           "points": 3,
-          "type": "transform",
-          "prompt_fr": "Mettez à la forme négative : Ils ont des lunettes blanches.",
-          "prompt_vi": "Chuyển câu sau sang thể phủ định:",
-          "answer": "Ils n'ont pas de lunettes blanches.",
+          "type": "question_formulation",
+          "given_answer_fr": "Il a vingt-cinq ans.",
+          "prompt_fr": "Posez la question sur son âge.",
+          "prompt_vi": "Đặt câu hỏi về tuổi cho câu trả lời « Anh ấy 25 tuổi. »",
+          "question_vi": "Cho câu trả lời « Il a vingt-cinq ans. ». Hãy viết câu hỏi về tuổi của anh ấy:",
+          "answer": "Quel âge a-t-il ?",
           "accepted_variants": [
-            "Ils n'ont pas de lunettes blanches"
+            "Quel âge a-t-il ?",
+            "Il a quel âge ?",
+            "Quel âge il a ?",
+            "Quel âge est-ce qu'il a ?"
           ],
-          "explanation_vi": "Kẹp 'n'... pas' quanh 'ont', và bắt buộc đổi 'des' thành 'de' sau phủ định động từ 'avoir'.",
-          "question_vi": "Chuyển sang thể phủ định: « Họ có đeo cặp kính màu trắng. » (Chú ý đổi mạo từ sau ne... pas)"
+          "explanation_vi": "Hỏi tuổi luôn dùng « avoir »: « Il a quel âge ? » hoặc « Quel âge a-t-il ? »."
         },
         {
-          "id": "M1_gc_12",
-          "lesson_ref": 5,
-          "skill_tag": "plural_agreement",
-          "points": 3,
-          "type": "transform",
-          "prompt_fr": "Mettez au pluriel : Il y a un chapeau vert sur la chaise.",
-          "prompt_vi": "Chuyển câu sau sang số nhiều (lưu ý 'il y a' bất biến):",
-          "answer": "Il y a des chapeaux verts sur les chaises.",
-          "accepted_variants": [
-            "Il y a des chapeaux verts sur les chaises"
-          ],
-          "explanation_vi": "un chapeau vert → des chapeaux verts (-eau thêm x) ; la chaise → les chaises.",
-          "question_vi": "Chuyển câu sau sang số nhiều: « Có một chiếc mũ xanh lá trên ghế tựa. »"
-        },
-        {
-          "id": "M1_gc_13",
-          "lesson_ref": 2,
-          "skill_tag": "gender_agreement",
-          "points": 3,
-          "type": "transform",
-          "prompt_fr": "Mettez au féminin : C'est le directeur autrichien.",
-          "prompt_vi": "Chuyển câu sau sang giống cái:",
-          "answer": "C'est la directrice autrichienne.",
-          "accepted_variants": [
-            "C'est la directrice autrichienne"
-          ],
-          "explanation_vi": "le → la ; directeur → directrice ; autrichien → autrichienne.",
-          "question_vi": "Chuyển câu sau sang giống cái: « Đây là ông giám đốc người Áo. »"
-        },
-        {
-          "id": "M1_gc_14",
-          "lesson_ref": 6,
-          "skill_tag": "gender_agreement",
-          "points": 3,
-          "type": "fill_blank",
-          "prompt_fr": "Accordez les adjectifs : Elle porte une chemise ___ (blanc) et des chaussures ___ (vert).",
-          "prompt_vi": "Chia đúng giống và số của 2 tính từ màu sắc trong ngoặc (ngăn cách bằng dấu phẩy):",
-          "answer": "blanche, vertes",
-          "accepted_variants": [
-            "blanche, vertes",
-            "blanche , vertes"
-          ],
-          "explanation_vi": "une chemise (cái ít) → blanche ; des chaussures (cái nhiều) → vertes.",
-          "question_vi": "Hợp giống và số tính từ trong ngoặc: « Cô ấy mặc một chiếc áo sơ mi ___ (trắng) và đi giày da ___ (xanh lá). »"
-        },
-        {
-          "id": "M1_gc_15",
-          "lesson_ref": 5,
-          "skill_tag": "vocab_general",
-          "points": 3,
-          "type": "fill_blank",
-          "prompt_fr": "___ ? — Ce sont des photos de Montréal.",
-          "prompt_vi": "Viết câu hỏi đầy đủ để hỏi 'Đây là những cái gì?' (dùng Qu'est-ce que...):",
-          "answer": "Qu'est-ce que c'est ?",
-          "accepted_variants": [
-            "Qu'est-ce que c'est ?",
-            "Qu'est-ce que c'est"
-          ],
-          "explanation_vi": "Để hỏi nhận diện đồ vật (số ít hay số nhiều), dùng câu chuẩn: 'Qu'est-ce que c'est ?'.",
-          "question_vi": "« ___ ? — Đây là những bức ảnh về Montréal. » (Điền câu hỏi tiếng Pháp có nghĩa 'Đây là cái gì?')"
-        }
-      ],
-      "section_instruction_vi": "Hoàn thành 15 câu về ngữ pháp và chia động từ (être, avoir, aller, s'appeler, mạo từ, sở hữu, phủ định ne... pas de, đại từ nhấn mạnh, hợp giống/số)."
-    },
-    {
-      "section_id": "vocabulaire_communication",
-      "name_fr": "Partie 3 : Vocabulaire et Communication",
-      "name_vi": "Phần 3: Từ vựng & Giao tiếp (20 điểm — 10 câu)",
-      "max_points": 20,
-      "questions": [
-        {
-          "id": "M1_vc_01",
-          "lesson_ref": 3,
-          "skill_tag": "numbers_1_69",
-          "points": 2,
-          "type": "fill_blank",
-          "prompt_fr": "Écrivez en lettres : 51 et 68 (séparés par une virgule).",
-          "prompt_vi": "Viết bằng chữ tiếng Pháp hai số 51 và 68 (ngăn cách bằng dấu phẩy):",
-          "answer": "cinquante et un, soixante-huit",
-          "accepted_variants": [
-            "cinquante et un, soixante-huit",
-            "cinquante et un , soixante-huit"
-          ],
-          "explanation_vi": "51 dùng 'et' tách rời (cinquante et un); 68 dùng gạch nối (soixante-huit).",
-          "question_vi": "Viết bằng chữ tiếng Pháp hai số: 51 và 68 (ngăn cách bằng dấu phẩy)."
-        },
-        {
-          "id": "M1_vc_02",
-          "lesson_ref": 3,
-          "skill_tag": "numbers_1_69",
-          "points": 2,
-          "type": "mcq",
-          "prompt_fr": "Quel numéro correspond à : « zéro un, quarante-deux, trente et un, dix-sept, soixante-neuf » ?",
-          "prompt_vi": "Chọn dãy số điện thoại đúng với cách đọc trên:",
-          "options": [
-            "01 42 31 17 69",
-            "01 42 31 16 69",
-            "01 24 31 17 69",
-            "01 42 21 17 59"
-          ],
-          "answer": "01 42 31 17 69",
-          "explanation_vi": "zéro un (01) - quarante-deux (42) - trente et un (31) - dix-sept (17) - soixante-neuf (69).",
-          "question_vi": "Dãy số nào tương ứng với cách đọc tiếng Pháp: « zéro un, quarante-deux, trente et un, dix-sept, soixante-neuf »?"
-        },
-        {
-          "id": "M1_vc_03",
+          "id": "M1_pq_04",
           "lesson_ref": 5,
           "skill_tag": "preposition_location",
-          "points": 2,
-          "type": "mcq",
-          "prompt_fr": "Le chat dort ___ la table et l'étagère est ___ le mur.",
-          "prompt_vi": "Chọn cặp giới từ phù hợp nghĩa: 'dưới bàn' và 'kê sát tường':",
-          "options": [
-            "sur / dans",
-            "sous / contre",
-            "entre / sous",
-            "devant / dans"
-          ],
-          "answer": "sous / contre",
-          "explanation_vi": "'sous la table' = dưới bàn; 'contre le mur' = kê sát tường.",
-          "question_vi": "Con mèo ngủ ___ cái bàn và cái kệ thì kê ___ bức tường. (Chọn cặp giới từ đúng)"
-        },
-        {
-          "id": "M1_vc_04",
-          "lesson_ref": 6,
-          "skill_tag": "vocab_general",
-          "points": 2,
-          "type": "mcq",
-          "prompt_fr": "Pour dire « áo khoác dài / áo măng tô » en français, on dit :",
-          "prompt_vi": "Từ tiếng Pháp nào có nghĩa là 'áo choàng dài / áo măng tô'?",
-          "options": [
-            "un manteau",
-            "un blouson",
-            "une chemise",
-            "un pantalon"
-          ],
-          "answer": "un manteau",
-          "explanation_vi": "'un manteau' = áo măng tô (áo khoác dài); 'un blouson' = áo khoác ngắn; 'une chemise' = áo sơ mi.",
-          "question_vi": "Để nói « áo khoác dài / áo măng tô » bằng tiếng Pháp, ta dùng từ nào?"
-        },
-        {
-          "id": "M1_vc_05",
-          "lesson_ref": 3,
-          "skill_tag": "register_tu_vous",
-          "points": 2,
-          "type": "mcq",
-          "prompt_fr": "Vous parlez à un directeur d'institut. Quelle phrase est correcte et polie ?",
-          "prompt_vi": "Khi nói chuyện với một giám đốc học viện, câu nào đúng phép lịch sự?",
-          "options": [
-            "Salut monsieur ! Tu vas bien ?",
-            "Bonjour monsieur. Comment allez-vous ?",
-            "Bonjour monsieur. Tu t'appelles comment ?",
-            "Salut ! Quel est ton nom ?"
-          ],
-          "answer": "Bonjour monsieur. Comment allez-vous ?",
-          "explanation_vi": "Phải dùng 'Bonjour monsieur' đi kèm ngôi 'vous' (Comment allez-vous ?), không trộn 'tu' hoặc 'Salut'.",
-          "question_vi": "Bạn đang nói chuyện với một giám đốc học viện. Câu chào hỏi nào đúng và lịch sự?"
-        },
-        {
-          "id": "M1_vc_06",
-          "lesson_ref": 0,
-          "skill_tag": "vocab_general",
-          "points": 2,
-          "type": "mcq",
-          "prompt_fr": "Vous ne comprenez pas un mot. Vous demandez au professeur d'épeler le mot :",
-          "prompt_vi": "Bạn không hiểu một từ và muốn nhờ giáo viên đánh vần từ đó, bạn nói:",
-          "options": [
-            "Vous pouvez épeler, s'il vous plaît ?",
-            "Qui est-ce ?",
-            "À bientôt !",
-            "De quelle couleur ?"
-          ],
-          "answer": "Vous pouvez épeler, s'il vous plaît ?",
-          "explanation_vi": "Câu mẫu lớp học Leçon 0: 'Vous pouvez épeler, s'il vous plaît ?' (Thầy/cô có thể đánh vần giúp được không ạ?).",
-          "question_vi": "Bạn không hiểu một từ. Bạn nhờ giáo viên đánh vần từ đó bằng câu nào?"
-        },
-        {
-          "id": "M1_vc_07",
-          "lesson_ref": 2,
-          "skill_tag": "vocab_general",
-          "points": 2,
-          "type": "matching",
-          "prompt_fr": "Associez chaque pays à sa nationalité (au féminin).",
-          "prompt_vi": "Nối tên quốc gia với tính từ quốc tịch giống cái tương ứng:",
-          "pairs": [
-            {
-              "left": "la Belgique",
-              "right": "belge"
-            },
-            {
-              "left": "l'Allemagne",
-              "right": "allemande"
-            },
-            {
-              "left": "le Japon",
-              "right": "japonaise"
-            },
-            {
-              "left": "l'Espagne",
-              "right": "espagnole"
-            }
-          ],
-          "explanation_vi": "Nhớ không viết hoa tính từ quốc tịch: belge, allemande, japonaise, espagnole.",
-          "question_vi": "Nối mỗi quốc gia ở cột trái với tính từ quốc tịch (dạng giống cái) tương ứng ở cột phải."
-        },
-        {
-          "id": "M1_vc_08",
-          "lesson_ref": 2,
-          "skill_tag": "reading_dialogue",
-          "points": 2,
-          "type": "ordering",
-          "prompt_fr": "Mettez le dialogue à l'institut en ordre.",
-          "prompt_vi": "Sắp xếp đoạn hội thoại ngắn tại học viện theo đúng trình tự:",
-          "items_in_correct_order": [
-            "Bonjour, madame. Je cherche monsieur Martin.",
-            "Monsieur Martin ? Il est dans son bureau.",
-            "Merci beaucoup, madame. Bonne journée !",
-            "Bonne journée, monsieur. Au revoir !"
-          ],
-          "explanation_vi": "Trình tự giao tiếp lịch sự: Chào và hỏi tìm người → Chỉ vị trí → Cảm ơn và chúc ngày tốt lành → Đáp lại và tạm biệt.",
-          "question_vi": "Sắp xếp các lượt lời của đoạn hội thoại tại học viện theo đúng trình tự hợp lý."
-        },
-        {
-          "id": "M1_vc_09",
-          "lesson_ref": 4,
-          "skill_tag": "accent_orthographe",
-          "points": 2,
-          "type": "accent_fix",
-          "prompt_fr": "Ajoutez les accents : mon pere est a l'hotel avec ma mere et ma sœur.",
-          "prompt_vi": "Thêm dấu tiếng Pháp và viết hoa đầu câu cho câu sau:",
-          "answer": "Mon père est à l'hôtel avec ma mère et ma sœur.",
+          "points": 3,
+          "type": "question_formulation",
+          "given_answer_fr": "Le sac est sous la chaise.",
+          "prompt_fr": "Regardez le dessin et posez la question sur la position du sac.",
+          "prompt_vi": "Nhìn hình và đặt câu hỏi về vị trí chiếc túi:",
+          "question_vi": "Nhìn hình và cho câu trả lời « Le sac est sous la chaise. ». Hãy viết câu hỏi « Chiếc túi ở đâu? »:",
+          "visual_scene": {
+            "kind": "room_prep",
+            "obj": "sac",
+            "prep": "sous",
+            "ref": "chaise",
+            "caption_vi": "Chiếc túi đặt dưới ghế tựa"
+          },
+          "answer": "Où est le sac ?",
           "accepted_variants": [
-            "Mon père est à l'hôtel avec ma mère et ma sœur"
+            "Où est le sac ?",
+            "Le sac est où ?",
+            "Où est-ce qu'est le sac ?",
+            "Où il est, le sac ?"
           ],
-          "explanation_vi": "Các từ cần dấu: père (è), à (à), hôtel (ô), mère (è).",
-          "question_vi": "Thêm đầy đủ dấu phụ tiếng Pháp và viết hoa đầu câu cho câu sau: « bố tôi đang ở khách sạn cùng mẹ tôi và em gái tôi. »"
+          "explanation_vi": "Câu hỏi vị trí chuẩn: « Où est le sac ? » hoặc « Le sac est où ? »."
         },
         {
-          "id": "M1_vc_10",
-          "lesson_ref": 6,
-          "skill_tag": "phonetics",
-          "points": 2,
-          "type": "true_false",
-          "prompt_fr": "Vrai ou Faux ? Dans « Vous avez des étagères », on prononce le son [z] entre « vous » et « avez », et entre « des » et « étagères ».",
-          "prompt_vi": "Đúng hay Sai? Trong câu « Vous avez des étagères », ta đọc nối âm [z] ở cả 'vous_avez' và 'des_étagères'.",
-          "answer": true,
-          "explanation_vi": "Đúng (Vrai). Đây là quy tắc nối âm [z] bắt buộc ở Leçon 6: [vu.z‿a.ve de.z‿e.ta.ʒɛʁ].",
-          "question_vi": "Đúng hay Sai? Trong câu « Vous avez des étagères », ta phát âm nối âm [z] giữa « vous » và « avez », và giữa « des » và « étagères »."
+          "id": "M1_pq_05",
+          "lesson_ref": 2,
+          "skill_tag": "vocab_general",
+          "points": 3,
+          "type": "question_formulation",
+          "given_answer_fr": "C'est le professeur d'anglais.",
+          "prompt_fr": "Posez la question pour identifier la personne.",
+          "prompt_vi": "Đặt câu hỏi để hỏi nhận diện người « Đó là giáo viên tiếng Anh. »",
+          "question_vi": "Cho câu trả lời « C'est le professeur d'anglais. ». Hãy đặt câu hỏi « Đây là ai? »:",
+          "answer": "Qui est-ce ?",
+          "accepted_variants": [
+            "Qui est-ce ?",
+            "C'est qui ?"
+          ],
+          "explanation_vi": "Hỏi danh tính một người dùng « Qui est-ce ? » (hoặc « C'est qui ? »)."
         }
-      ],
-      "section_instruction_vi": "Hoàn thành 10 câu về số đếm 1–69, số điện thoại kiểu Pháp, từ vựng, chính tả dấu, phát âm nối âm và tình huống giao tiếp (tu/vous)."
+      ]
     },
     {
-      "section_id": "production_ecrite",
-      "name_fr": "Partie 4 : Production écrite",
-      "name_vi": "Phần 4: Viết ngắn (20 điểm — 40 đến 60 từ)",
-      "max_points": 20,
+      "section_id": "production_ecrite_bio",
+      "name_fr": "Partie 5 : Production écrite — Présenter une personne",
+      "name_vi": "Phần 5: Viết giới thiệu nhân vật (15 điểm — 1 bài viết)",
+      "max_points": 15,
+      "section_instruction_vi": "Quan sát Thẻ hồ sơ (Fiche d'identité) và chân dung nhân vật bên cạnh để viết đoạn văn giới thiệu ở ngôi thứ 3 (Il/Elle…).",
       "questions": [
         {
-          "id": "M1_pe_01",
-          "lesson_ref": 4,
-          "skill_tag": "reading_dialogue",
-          "points": 20,
-          "type": "short_writing",
-          "prompt_fr": "Vous écrivez un e-mail (40 à 60 mots) sur le site correspond@nce.com pour chercher un(e) correspondant(e). Présentez-vous : nom, âge, nationalité, ville/pays, profession, goûts, et décrivez brièvement un(e) ami(e) (apparence et vêtements).",
-          "prompt_vi": "Hãy viết một e-mail (40–60 từ) đăng trên trang correspond@nce.com để tìm bạn qua thư. Yêu cầu tự giới thiệu (tên, tuổi, quốc tịch, thành phố/quốc gia, nghề nghiệp, sở thích) và mô tả ngắn 1 người bạn (ngoại hình và trang phục).",
-          "explanation_vi": "Dàn ý gợi ý (trong phạm vi L0–L6): (1) Bonjour ! (2) Je m'appelle..., j'ai... ans, je suis..., j'habite à..., en/au... (3) Je suis étudiant(e)... J'aime beaucoup... (4) Voici mon ami(e)... Il/Elle est... Il/Elle porte... (5) À bientôt ! — Bài mẫu tham khảo (54 từ): Bonjour ! Je m'appelle Kenji. J'ai vingt ans. Je suis japonais et j'habite à Tokyo, au Japon. Je suis étudiant. Je parle français et anglais. J'aime beaucoup le cinéma et la musique. Voici mon amie Sophie : elle est petite et brune. Elle porte une robe verte et des chaussures noires. À bientôt !",
+          "id": "M1_pb_01",
+          "lesson_ref": 6,
+          "skill_tag": "gender_agreement",
+          "points": 15,
+          "type": "bio_writing",
+          "prompt_fr": "Observez la fiche d'identité et le portrait. Présentez la personne (Camille) à la 3e personne (Elle...) en 40 à 70 mots.",
+          "prompt_vi": "Quan sát thẻ thông tin và chân dung nhân vật. Hãy viết một đoạn văn (40–70 từ) giới thiệu nhân vật ở ngôi thứ 3 (Elle…):",
+          "question_vi": "Hãy dùng thông tin trong Thẻ hồ sơ (Họ tên, tuổi, quốc tịch, nghề nghiệp, thành phố/nước, ngôn ngữ, ngoại hình & trang phục) để viết đoạn văn tiếng Pháp giới thiệu cô Camille Laurent ở ngôi thứ 3 (Elle…).",
+          "visual_scene": {
+            "kind": "portrait",
+            "sex": "f",
+            "tall": true,
+            "build": "mince",
+            "hair": "blond",
+            "eyes": "bleu",
+            "glasses": true,
+            "top": "veste",
+            "topColor": "rouge",
+            "bottom": "pantalon",
+            "bottomColor": "noir",
+            "shoes": "chaussures",
+            "shoeColor": "noir",
+            "caption_vi": "Chân dung: Camille Laurent"
+          },
+          "profile_card": {
+            "Nom": "Laurent",
+            "Prénom": "Camille",
+            "Âge": "24 ans",
+            "Nationalité": "française",
+            "Profession": "journaliste",
+            "Ville / Pays": "Lyon, France",
+            "Langues": "français, anglais",
+            "Apparence": "grande, mince, blonde, yeux bleus, lunettes",
+            "Vêtements": "veste rouge, pantalon noir, chaussures marron"
+          },
+          "auto_check": {
+            "word_count_min": 35,
+            "word_count_max": 85,
+            "required_facts": [
+              {
+                "label": "Tên Camille Laurent",
+                "patterns": [
+                  "camille"
+                ]
+              },
+              {
+                "label": "Tuổi 24 (vingt-quatre ans)",
+                "patterns": [
+                  "24\\s*ans",
+                  "vingt-quatre\\s*ans"
+                ]
+              },
+              {
+                "label": "Quốc tịch française",
+                "patterns": [
+                  "fran[cç]aise"
+                ]
+              },
+              {
+                "label": "Nghề nghiệp journaliste",
+                "patterns": [
+                  "journaliste"
+                ]
+              },
+              {
+                "label": "Nơi ở Lyon / en France",
+                "patterns": [
+                  "lyon",
+                  "en\\s+france"
+                ]
+              },
+              {
+                "label": "Ngôn ngữ français / anglais",
+                "patterns": [
+                  "fran[cç]ais",
+                  "anglais"
+                ]
+              },
+              {
+                "label": "Ngoại hình & kính",
+                "patterns": [
+                  "grande",
+                  "blonde",
+                  "yeux\\s+bleus",
+                  "lunettes"
+                ]
+              },
+              {
+                "label": "Trang phục & màu sắc",
+                "patterns": [
+                  "veste\\s+rouge",
+                  "pantalon\\s+noir",
+                  "chaussures\\s+marron"
+                ]
+              }
+            ],
+            "required_verbs": [
+              "s'appelle",
+              "\\ba\\b",
+              "\\best\\b",
+              "\\bhabite\\b",
+              "\\bparle\\b",
+              "\\bporte\\b|\\ba\\b"
+            ],
+            "agreement_checks": [
+              "fran[cç]aise",
+              "grande",
+              "blonde",
+              "yeux\\s+bleus",
+              "veste\\s+rouge",
+              "pantalon\\s+noir",
+              "chaussures\\s+marron"
+            ]
+          },
           "writing_rubric": {
             "word_count_min": 40,
-            "word_count_max": 60,
+            "word_count_max": 70,
             "criteria": [
               {
-                "name": "Hoàn thành yêu cầu nội dung",
-                "max_points": 6,
-                "description_vi": "Đủ các ý: tên, tuổi, quốc tịch, thành phố/quốc gia, nghề nghiệp, sở thích, và mô tả ngoại hình + trang phục của 1 người bạn."
-              },
-              {
-                "name": "Ngữ pháp & Chia động từ (L0–L6)",
-                "max_points": 6,
-                "description_vi": "Chia đúng s'appeler, avoir (nói tuổi), être, habiter, aimer, porter; đúng giới từ à/en/au và hợp giống/số tính từ màu sắc."
-              },
-              {
-                "name": "Từ vựng & Chính tả dấu tiếng Pháp",
+                "name": "Hoàn thành thông tin nhân vật",
                 "max_points": 5,
-                "description_vi": "Dùng từ đúng phạm vi Leçon 0–6, không viết hoa quốc tịch, viết đủ và đúng dấu phụ (é, è, à, ç...)."
+                "description_vi": "Đủ thông tin từ Fiche d'identité (tên, tuổi, quốc tịch, nghề, nơi ở, ngôn ngữ, ngoại hình & trang phục)."
               },
               {
-                "name": "Tính mạch lạc & Xưng hô",
+                "name": "Chia động từ ngôi thứ 3",
+                "max_points": 4,
+                "description_vi": "Chia đúng s'appelle, a (tuổi), est (nghề/tính cách), habite, parle, porte."
+              },
+              {
+                "name": "Hợp giống/số & cấu trúc A1",
                 "max_points": 3,
-                "description_vi": "Có lời chào mở đầu (Bonjour / Salut), lời kết e-mail (À bientôt), giữ nhất quán xưng hô và độ dài 40–60 từ."
+                "description_vi": "Đúng française (không viết hoa), giornalista (không mạo từ sau est), grande, blonde, veste rouge, chaussures marron (bất biến)."
+              },
+              {
+                "name": "Chính tả dấu & độ dài",
+                "max_points": 3,
+                "description_vi": "Đủ dấu tiếng Pháp (é, è, ç, à…) và độ dài 40–70 từ."
               }
             ]
           },
-          "question_vi": "Hãy viết một e-mail (40–60 từ) trên trang correspond@nce.com để tìm bạn trao đổi qua thư. Tự giới thiệu bản thân (tên, tuổi, quốc tịch, thành phố/quốc gia, nghề nghiệp, sở thích) và mô tả ngắn 1 người bạn (ngoại hình và trang phục)."
+          "model_answer_fr": "Elle s'appelle Camille Laurent. Elle a vingt-quatre ans. Elle est française et elle est journaliste. Elle habite à Lyon, en France. Elle parle français et anglais. Elle est grande, mince et blonde. Elle a les yeux bleus et elle porte des lunettes. Elle porte une veste rouge, un pantalon noir et des chaussures marron.",
+          "explanation_vi": "Nhớ kiểm tra 3 bẫy hay mất điểm: (1) Tuổi dùng « a », (2) « Elle est journaliste » không dùng mạo từ « une », (3) « marron » bất biến không thêm s."
         }
-      ],
-      "section_instruction_vi": "Viết một e-mail ngắn (40–60 từ) bằng tiếng Pháp đúng yêu cầu đề bài, sau đó tự đối chiếu chấm điểm theo Rubric 20 điểm."
+      ]
     }
   ]
 }

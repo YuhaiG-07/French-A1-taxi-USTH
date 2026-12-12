@@ -69,6 +69,23 @@
       inner += '<rect x="45" y="28" width="170" height="108" fill="#FFFFFF"/>';
       for (var k = 0; k < 6; k++) inner += '<rect x="45" y="' + (28 + k * 18) + '" width="170" height="9" fill="#DC2626"/>';
       inner += '<rect x="45" y="28" width="76" height="54" fill="#1E3A8A"/><circle cx="64" cy="44" r="3" fill="#fff"/><circle cx="84" cy="44" r="3" fill="#fff"/><circle cx="102" cy="44" r="3" fill="#fff"/><circle cx="74" cy="60" r="3" fill="#fff"/><circle cx="94" cy="60" r="3" fill="#fff"/>';
+    } else if (country === 'autriche') {
+      inner += '<rect x="45" y="28" width="170" height="36" fill="#DC2626"/><rect x="45" y="64" width="170" height="36" fill="#FFFFFF"/><rect x="45" y="100" width="170" height="36" fill="#DC2626"/>';
+    } else if (country === 'suisse') {
+      inner += '<rect x="45" y="28" width="170" height="108" fill="#DC2626"/><rect x="118" y="48" width="24" height="68" fill="#FFFFFF"/><rect x="96" y="70" width="68" height="24" fill="#FFFFFF"/>';
+    } else if (country === 'grece') {
+      inner += '<rect x="45" y="28" width="170" height="108" fill="#FFFFFF"/>';
+      for (var g = 0; g < 5; g++) inner += '<rect x="45" y="' + (28 + g * 24) + '" width="170" height="12" fill="#2563EB"/>';
+      inner += '<rect x="45" y="28" width="60" height="60" fill="#2563EB"/><rect x="70" y="28" width="10" height="60" fill="#FFFFFF"/><rect x="45" y="53" width="60" height="10" fill="#FFFFFF"/>';
+    } else if (country === 'mexique') {
+      inner += '<rect x="45" y="28" width="56" height="108" fill="#16A34A"/><rect x="101" y="28" width="58" height="108" fill="#FFFFFF"/><rect x="159" y="28" width="56" height="108" fill="#DC2626"/><circle cx="130" cy="82" r="14" fill="#92400E"/>';
+    } else if (country === 'canada') {
+      inner += '<rect x="45" y="28" width="44" height="108" fill="#DC2626"/><rect x="89" y="28" width="82" height="108" fill="#FFFFFF"/><rect x="171" y="28" width="44" height="108" fill="#DC2626"/><polygon points="130,52 138,72 156,70 142,84 148,100 130,92 112,100 118,84 104,70 122,72" fill="#DC2626"/>';
+    } else if (country === 'russie') {
+      inner += '<rect x="45" y="28" width="170" height="36" fill="#FFFFFF"/><rect x="45" y="64" width="170" height="36" fill="#2563EB"/><rect x="45" y="100" width="170" height="36" fill="#DC2626"/>';
+    }
+    if (landmark && country !== 'france' && country !== 'italie' && country !== 'japon') {
+      inner += '<circle cx="196" cy="118" r="18" fill="#0EA5E9" stroke="#fff" stroke-width="2"/><path d="M180 118 H212 M196 100 V136" stroke="#fff" stroke-width="1.5"/>';
     }
     return inner + '<rect x="45" y="28" width="170" height="108" fill="none" stroke="#CBD5E1" stroke-width="2"/>';
   }
@@ -80,6 +97,11 @@
     if (kind === 'sous') return '<rect width="260" height="165" rx="12" fill="#EFF6FF"/><rect x="64" y="42" width="132" height="14" rx="4" fill="#92400E"/><rect x="74" y="56" width="12" height="82" fill="#78350F"/><rect x="174" y="56" width="12" height="82" fill="#78350F"/>' + ball(130, 114);
     if (kind === 'contre') return '<rect width="260" height="165" rx="12" fill="#F8FAFC"/><rect x="40" y="20" width="22" height="125" fill="#94A3B8"/><rect x="62" y="84" width="90" height="61" rx="4" fill="#B45309" stroke="#78350F" stroke-width="2.5"/>';
     if (kind === 'a_cote') return '<rect width="260" height="165" rx="12" fill="#F0FDF4"/><rect x="54" y="68" width="76" height="68" rx="6" fill="#2563EB"/>' + ball(168, 116);
+    if (kind === 'devant') return '<rect width="260" height="165" rx="12" fill="#EFF6FF"/>' + box + ball(130, 124);
+    if (kind === 'derriere') return '<rect width="260" height="165" rx="12" fill="#F8FAFC"/>' + ball(154, 72) + box;
+    if (kind === 'dans') return '<rect width="260" height="165" rx="12" fill="#ECFEFF"/><path d="M86 64 V134 H174 V64" fill="#E0F2FE" stroke="#0284C7" stroke-width="5"/>' + ball(130, 108);
+    if (kind === 'au_dessus') return '<rect width="260" height="165" rx="12" fill="#FFFBEB"/>' + box + ball(130, 34);
+    if (kind === 'au_dessous') return '<rect width="260" height="165" rx="12" fill="#F1F5F9"/><rect x="86" y="34" width="88" height="44" rx="6" fill="#B45309" stroke="#78350F" stroke-width="3"/>' + ball(130, 122);
     // entre
     return '<rect width="260" height="165" rx="12" fill="#FDF2F8"/><rect x="34" y="64" width="60" height="72" rx="6" fill="#2563EB"/><rect x="166" y="64" width="60" height="72" rx="6" fill="#2563EB"/>' + ball(130, 114);
   }
@@ -221,7 +243,62 @@
       col_vert: colorSwatchSVG('#16A34A', '#14532D', '#ECFDF5'),
       col_bleu: colorSwatchSVG('#2563EB', '#1E3A8A', '#EFF6FF'),
       col_jaune: colorSwatchSVG('#FACC15', '#CA8A04', '#FEFCE8'),
-      col_rouge: colorSwatchSVG('#DC2626', '#991B1B', '#FFF1F2')
+      col_rouge: colorSwatchSVG('#DC2626', '#991B1B', '#FFF1F2'),
+      col_gris: colorSwatchSVG('#6B7280', '#374151', '#F1F5F9'),
+      col_marron: colorSwatchSVG('#78350F', '#451A03', '#FFFBEB'),
+      col_orange: colorSwatchSVG('#F97316', '#C2410C', '#FFF7ED'),
+      // Bổ sung quét vét SGK & SBT L0–L6
+      cahier: '<rect width="260" height="165" rx="12" fill="#ECFDF5"/><rect x="74" y="20" width="112" height="126" rx="6" fill="#10B981" stroke="#047857" stroke-width="3"/><circle cx="74" cy="40" r="6" fill="#fff" stroke="#047857" stroke-width="2"/><circle cx="74" cy="68" r="6" fill="#fff" stroke="#047857" stroke-width="2"/><circle cx="74" cy="96" r="6" fill="#fff" stroke="#047857" stroke-width="2"/><circle cx="74" cy="124" r="6" fill="#fff" stroke="#047857" stroke-width="2"/><rect x="98" y="42" width="68" height="28" rx="4" fill="#FFFFFF"/>',
+      stylo: '<rect width="260" height="165" rx="12" fill="#EFF6FF"/><g transform="translate(130 84) rotate(-25)"><rect x="-70" y="-12" width="118" height="24" rx="5" fill="#2563EB" stroke="#1E40AF" stroke-width="2"/><polygon points="48,-12 80,0 48,12" fill="#FACC15" stroke="#854D0E" stroke-width="2"/><rect x="-78" y="-10" width="12" height="20" rx="2" fill="#64748B"/></g>',
+      tableau_classe: '<rect width="260" height="165" rx="12" fill="#F8FAFC"/><rect x="34" y="24" width="192" height="108" rx="4" fill="#065F46" stroke="#92400E" stroke-width="6"/><line x1="60" y1="54" x2="152" y2="54" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round"/><line x1="60" y1="78" x2="188" y2="78" stroke="#A7F3D0" stroke-width="4" stroke-linecap="round"/><rect x="70" y="132" width="120" height="8" fill="#78350F"/>',
+      classe: '<rect width="260" height="165" rx="12" fill="#EFF6FF"/><rect x="46" y="20" width="168" height="58" rx="3" fill="#047857" stroke="#92400E" stroke-width="4"/><rect x="44" y="96" width="70" height="10" fill="#B45309"/><rect x="146" y="96" width="70" height="10" fill="#B45309"/><rect x="52" y="106" width="8" height="36" fill="#78350F"/><rect x="100" y="106" width="8" height="36" fill="#78350F"/><rect x="154" y="106" width="8" height="36" fill="#78350F"/><rect x="202" y="106" width="8" height="36" fill="#78350F"/>',
+      num_0: numSVG('0', '#F1F5F9', '#475569'),
+      num_20: numSVG('20', '#EFF6FF', '#2563EB'),
+      num_30: numSVG('30', '#ECFDF5', '#059669'),
+      num_40: numSVG('40', '#FFFBEB', '#D97706'),
+      num_50: numSVG('50', '#FDF2F8', '#DB2777'),
+      num_60: numSVG('60', '#F5F3FF', '#7C3AED'),
+      enchante: '<rect width="260" height="165" rx="12" fill="#FDF2F8"/><circle cx="88" cy="58" r="18" fill="#F2C9A0"/><path d="M62 136 Q62 90 88 90 Q114 90 114 136 Z" fill="#2563EB"/><circle cx="172" cy="58" r="18" fill="#F2C9A0"/><path d="M146 136 Q146 90 172 90 Q198 90 198 136 Z" fill="#EC4899"/><path d="M112 106 Q130 116 148 106" stroke="#F2C9A0" stroke-width="10" fill="none" stroke-linecap="round"/><circle cx="130" cy="40" r="10" fill="#FB7185"/>',
+      merci: '<rect width="260" height="165" rx="12" fill="#FEFCE8"/><circle cx="130" cy="82" r="46" fill="#FDE047" stroke="#CA8A04" stroke-width="3"/><circle cx="114" cy="72" r="5" fill="#1F2937"/><circle cx="146" cy="72" r="5" fill="#1F2937"/><path d="M108 92 Q130 112 152 92" stroke="#B45309" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M188 46 C188 38 198 38 198 46 C198 54 188 60 188 60 C188 60 178 54 178 46 C178 38 188 38 188 46 Z" fill="#E11D48"/>',
+      pardon: '<rect width="260" height="165" rx="12" fill="#F1F5F9"/><circle cx="130" cy="76" r="36" fill="#F2C9A0"/><circle cx="118" cy="72" r="4" fill="#1E293B"/><circle cx="142" cy="72" r="4" fill="#1E293B"/><path d="M118 92 Q130 84 142 92" stroke="#9A3412" stroke-width="3" fill="none"/><path d="M184 36 C194 36 198 50 186 58 L184 72" stroke="#2563EB" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="184" cy="84" r="3.5" fill="#2563EB"/>',
+      flag_autriche: flagSVG('autriche', false),
+      flag_suisse: flagSVG('suisse', false),
+      flag_grece: flagSVG('grece', false),
+      flag_mexique: flagSVG('mexique', false),
+      flag_canada: flagSVG('canada', false),
+      flag_russie: flagSVG('russie', false),
+      pays_usa: flagSVG('usa', true),
+      pays_canada: flagSVG('canada', true),
+      pays_mexique: flagSVG('mexique', true),
+      pays_belgique: flagSVG('belgique', true),
+      pays_suisse: flagSVG('suisse', true),
+      pays_espagne: flagSVG('espagne', true),
+      pays_allemagne: flagSVG('allemagne', true),
+      medecin: '<rect width="260" height="165" rx="12" fill="#ECFEFF"/><circle cx="130" cy="48" r="20" fill="#F2C9A0"/><path d="M90 146 Q90 84 130 84 Q170 84 170 146 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><path d="M110 88 C110 124 150 124 150 88" fill="none" stroke="#0F172A" stroke-width="4"/><circle cx="130" cy="126" r="7" fill="#0EA5E9"/><rect x="176" y="34" width="32" height="32" rx="6" fill="#EF4444"/><rect x="189" y="40" width="6" height="20" fill="#fff"/><rect x="182" y="47" width="20" height="6" fill="#fff"/>',
+      journaliste: '<rect width="260" height="165" rx="12" fill="#EFF6FF"/><rect x="44" y="32" width="110" height="100" rx="6" fill="#FFFFFF" stroke="#475569" stroke-width="3"/><rect x="56" y="46" width="86" height="16" fill="#2563EB"/><line x1="56" y1="74" x2="142" y2="74" stroke="#94A3B8" stroke-width="4"/><line x1="56" y1="90" x2="132" y2="90" stroke="#CBD5E1" stroke-width="4"/><line x1="56" y1="106" x2="142" y2="106" stroke="#CBD5E1" stroke-width="4"/><rect x="182" y="48" width="24" height="44" rx="12" fill="#1E293B"/><line x1="194" y1="92" x2="194" y2="132" stroke="#1E293B" stroke-width="5"/>',
+      acteur: '<rect width="260" height="165" rx="12" fill="#1E1B4B"/><path d="M62 42 H122 V88 Q122 118 92 126 Q62 118 62 88 Z" fill="#FDE047" stroke="#CA8A04" stroke-width="2"/><path d="M78 88 Q92 102 106 88" stroke="#1E293B" stroke-width="3" fill="none"/><path d="M138 52 H198 V98 Q198 128 168 136 Q138 128 138 98 Z" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/><path d="M154 106 Q168 92 182 106" stroke="#1E293B" stroke-width="3" fill="none"/>',
+      chanteur: '<rect width="260" height="165" rx="12" fill="#FDF2F8"/><circle cx="116" cy="54" r="20" fill="#F2C9A0"/><path d="M84 146 Q84 90 116 90 Q148 90 148 146 Z" fill="#7C3AED"/><line x1="168" y1="42" x2="168" y2="146" stroke="#334155" stroke-width="4"/><circle cx="168" cy="40" r="10" fill="#1E293B"/><circle cx="196" cy="52" r="8" fill="#EC4899"/><path d="M204 52 V24 L222 18" stroke="#EC4899" stroke-width="4" fill="none"/>',
+      pharmacien: '<rect width="260" height="165" rx="12" fill="#ECFDF5"/><rect x="108" y="28" width="44" height="110" rx="6" fill="#16A34A"/><rect x="75" y="61" width="110" height="44" rx="6" fill="#16A34A"/>',
+      rue: '<rect width="260" height="165" rx="12" fill="#E0F2FE"/><rect x="0" y="96" width="260" height="69" fill="#64748B"/><polygon points="104,96 156,96 196,165 64,165" fill="#475569"/><line x1="130" y1="102" x2="130" y2="160" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 8"/><rect x="24" y="42" width="52" height="54" fill="#FDE68A"/><rect x="184" y="34" width="52" height="62" fill="#DBEAFE"/>',
+      club: '<rect width="260" height="165" rx="12" fill="#EFF6FF"/><rect x="34" y="36" width="192" height="104" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/><path d="M34 114 Q84 100 130 114 Q176 128 226 114 V140 H34 Z" fill="#38BDF8"/><circle cx="88" cy="70" r="16" fill="#FACC15"/><path d="M132 58 H196 M132 76 H180" stroke="#1E40AF" stroke-width="5" stroke-linecap="round"/>',
+      bar: '<rect width="260" height="165" rx="12" fill="#FFF7ED"/><rect x="44" y="106" width="172" height="38" rx="4" fill="#92400E"/><path d="M84 54 H124 L118 96 H90 Z" fill="#FDE047" stroke="#B45309" stroke-width="2.5"/><path d="M148 64 H182 L176 96 H154 Z" fill="#BAE6FD" stroke="#0284C7" stroke-width="2.5"/>',
+      fiche_inscription: '<rect width="260" height="165" rx="12" fill="#F8FAFC"/><rect x="52" y="18" width="156" height="130" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/><rect x="68" y="32" width="38" height="42" rx="4" fill="#DBEAFE"/><line x1="118" y1="40" x2="192" y2="40" stroke="#0F172A" stroke-width="4"/><line x1="118" y1="58" x2="180" y2="58" stroke="#64748B" stroke-width="3"/><line x1="68" y1="94" x2="192" y2="94" stroke="#CBD5E1" stroke-width="3"/><line x1="68" y1="112" x2="192" y2="112" stroke="#CBD5E1" stroke-width="3"/><line x1="68" y1="130" x2="156" y2="130" stroke="#CBD5E1" stroke-width="3"/>',
+      ecole: '<rect width="260" height="165" rx="12" fill="#EFF6FF"/><rect x="44" y="52" width="172" height="94" fill="#FEF3C7" stroke="#B45309" stroke-width="3"/><polygon points="34,52 130,18 226,52" fill="#DC2626"/><circle cx="130" cy="40" r="10" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/><rect x="114" y="106" width="32" height="40" fill="#78350F"/><rect x="64" y="72" width="28" height="24" fill="#BAE6FD"/><rect x="168" y="72" width="28" height="24" fill="#BAE6FD"/>',
+      rap: '<rect width="260" height="165" rx="12" fill="#111827"/><circle cx="130" cy="82" r="42" fill="none" stroke="#FACC15" stroke-width="8"/><circle cx="88" cy="96" r="16" fill="#FACC15"/><circle cx="172" cy="96" r="16" fill="#FACC15"/><rect x="118" y="68" width="24" height="44" rx="12" fill="#E11D48"/>',
+      rock: '<rect width="260" height="165" rx="12" fill="#1E1B4B"/><path d="M96 106 L140 58 L164 82 L120 130 Q98 134 96 106 Z" fill="#E11D48" stroke="#fff" stroke-width="2"/><line x1="152" y1="70" x2="198" y2="26" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round"/>',
+      assiette: '<rect width="260" height="165" rx="12" fill="#F8FAFC"/><ellipse cx="130" cy="86" rx="64" ry="42" fill="#FFFFFF" stroke="#64748B" stroke-width="4"/><ellipse cx="130" cy="86" rx="40" ry="26" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>',
+      verre: '<rect width="260" height="165" rx="12" fill="#ECFEFF"/><polygon points="94,32 166,32 152,136 108,136" fill="#BAE6FD" stroke="#0284C7" stroke-width="4"/><ellipse cx="130" cy="32" rx="36" ry="7" fill="#E0F2FE" stroke="#0284C7" stroke-width="3"/>',
+      meuble: '<rect width="260" height="165" rx="12" fill="#FFFBEB"/><rect x="64" y="34" width="132" height="100" rx="6" fill="#B45309" stroke="#78350F" stroke-width="3"/><line x1="64" y1="68" x2="196" y2="68" stroke="#78350F" stroke-width="3"/><line x1="64" y1="102" x2="196" y2="102" stroke="#78350F" stroke-width="3"/><circle cx="130" cy="51" r="4" fill="#FACC15"/><circle cx="130" cy="85" r="4" fill="#FACC15"/><circle cx="130" cy="119" r="4" fill="#FACC15"/>',
+      prep_devant: prepSVG('devant'),
+      prep_derriere: prepSVG('derriere'),
+      prep_dans: prepSVG('dans'),
+      prep_au_dessus: prepSVG('au_dessus'),
+      prep_au_dessous: prepSVG('au_dessous'),
+      app_mince: '<rect width="260" height="165" rx="12" fill="#ECFEFF"/><circle cx="130" cy="44" r="18" fill="#F2C9A0"/><rect x="116" y="64" width="28" height="80" rx="8" fill="#0EA5E9"/>',
+      app_gros: '<rect width="260" height="165" rx="12" fill="#FFFBEB"/><circle cx="130" cy="44" r="22" fill="#F2C9A0"/><ellipse cx="130" cy="108" rx="46" ry="38" fill="#D97706"/>',
+      app_chatain: personPortrait({ bg: '#FFF7ED', shirt: '#16A34A', longHair: true, hair: '#8D5524' }),
+      app_roux: personPortrait({ bg: '#FFF1F2', shirt: '#2563EB', longHair: true, hair: '#C2410C' }),
+      yeux: '<rect width="260" height="165" rx="12" fill="#F8FAFC"/><ellipse cx="82" cy="82" rx="34" ry="20" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/><circle cx="82" cy="82" r="14" fill="#2563EB"/><circle cx="82" cy="82" r="6" fill="#0F172A"/><ellipse cx="178" cy="82" rx="34" ry="20" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/><circle cx="178" cy="82" r="14" fill="#2563EB"/><circle cx="178" cy="82" r="6" fill="#0F172A"/>'
     };
 
     if (direct[key]) return direct[key];

@@ -417,6 +417,150 @@
       "visual_svg_key": "prep_entre",
       "visual_topic": "chambre_objets",
       "image_url": null
+    },
+    {
+      "id": "L5_voc_26",
+      "term_fr": "une assiette",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "cái đĩa (số nhiều: des assiettes)",
+      "ipa": "/yn a.sjɛt/",
+      "example_fr": "Il y a une assiette sur la table.",
+      "example_vi": "Có một cái đĩa ở trên bàn.",
+      "visual_svg_key": "assiette",
+      "visual_topic": "chambre_objets",
+      "image_url": null,
+      "source_ref": "Livre p. 25 Ex.3"
+    },
+    {
+      "id": "L5_voc_27",
+      "term_fr": "un verre",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "cái cốc / ly thủy tinh",
+      "ipa": "/œ̃ vɛʁ/",
+      "example_fr": "Sur la table, il y a un verre et un vase.",
+      "example_vi": "Trên bàn có một cái cốc và một lọ hoa.",
+      "visual_svg_key": "verre",
+      "visual_topic": "chambre_objets",
+      "image_url": null,
+      "source_ref": "Cahier L5 Ex.6"
+    },
+    {
+      "id": "L5_voc_28",
+      "term_fr": "un meuble",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "đồ nội thất (bàn, ghế, giường, tủ kệ)",
+      "ipa": "/œ̃ mœbl/",
+      "example_fr": "Dans la pièce, il y a des meubles.",
+      "example_vi": "Trong phòng có các đồ nội thất.",
+      "visual_svg_key": "meuble",
+      "visual_topic": "chambre_objets",
+      "image_url": null,
+      "source_ref": "Cahier L5 Ex.2–3"
+    },
+    {
+      "id": "L5_voc_29",
+      "term_fr": "devant",
+      "article": null,
+      "gender": null,
+      "pos": "prep",
+      "meaning_vi": "ở phía trước (đối lập: derrière)",
+      "ipa": "/də.vɑ̃/",
+      "example_fr": "Il y a une chaise devant la table.",
+      "example_vi": "Có một cái ghế ở phía trước cái bàn.",
+      "visual_svg_key": "prep_devant",
+      "visual_topic": "chambre_objets",
+      "image_url": null,
+      "source_ref": "Livre p. 25"
+    },
+    {
+      "id": "L5_voc_30",
+      "term_fr": "derrière",
+      "article": null,
+      "gender": null,
+      "pos": "prep",
+      "meaning_vi": "ở phía sau (đối lập: devant)",
+      "ipa": "/dɛ.ʁjɛʁ/",
+      "example_fr": "La fenêtre est derrière le fauteuil.",
+      "example_vi": "Cửa sổ ở phía sau ghế bành.",
+      "visual_svg_key": "prep_derriere",
+      "visual_topic": "chambre_objets",
+      "image_url": null,
+      "source_ref": "Livre p. 25"
+    },
+    {
+      "id": "L5_voc_31",
+      "term_fr": "dans",
+      "article": null,
+      "gender": null,
+      "pos": "prep",
+      "meaning_vi": "ở bên trong (phòng, túi, lọ…)",
+      "ipa": "/dɑ̃/",
+      "example_fr": "Les fleurs sont dans le vase.",
+      "example_vi": "Những bông hoa ở trong bình.",
+      "visual_svg_key": "prep_dans",
+      "visual_topic": "chambre_objets",
+      "image_url": null,
+      "source_ref": "Livre p. 24"
+    },
+    {
+      "id": "L5_voc_32",
+      "term_fr": "à gauche de",
+      "article": null,
+      "gender": null,
+      "pos": "prep",
+      "meaning_vi": "ở bên trái của (de + le = du)",
+      "ipa": "/a ɡoʃ də/",
+      "example_fr": "L'étagère est à gauche de la fenêtre.",
+      "example_vi": "Cái kệ ở bên trái cửa sổ.",
+      "source_ref": "Livre p. 24"
+    },
+    {
+      "id": "L5_voc_33",
+      "term_fr": "à droite de",
+      "article": null,
+      "gender": null,
+      "pos": "prep",
+      "meaning_vi": "ở bên phải của (de + le = du)",
+      "ipa": "/a dʁwat də/",
+      "example_fr": "La chaise est à droite du lit.",
+      "example_vi": "Cái ghế ở bên phải cái giường.",
+      "source_ref": "Livre p. 24"
+    },
+    {
+      "id": "L5_voc_34",
+      "term_fr": "au-dessus de",
+      "article": null,
+      "gender": null,
+      "pos": "prep",
+      "meaning_vi": "ở phía trên (không chạm, cao hơn)",
+      "ipa": "/o.də.sy də/",
+      "example_fr": "Le miroir est au-dessus du lit.",
+      "example_vi": "Cái gương ở phía trên giường.",
+      "visual_svg_key": "prep_au_dessus",
+      "visual_topic": "chambre_objets",
+      "image_url": null,
+      "source_ref": "Livre p. 25"
+    },
+    {
+      "id": "L5_voc_35",
+      "term_fr": "au-dessous de",
+      "article": null,
+      "gender": null,
+      "pos": "prep",
+      "meaning_vi": "ở phía dưới (thấp hơn)",
+      "ipa": "/o.də.su də/",
+      "example_fr": "Les livres sont au-dessous de l'affiche.",
+      "example_vi": "Sách ở phía dưới tấm áp phích.",
+      "visual_svg_key": "prep_au_dessous",
+      "visual_topic": "chambre_objets",
+      "image_url": null,
+      "source_ref": "Livre p. 25"
     }
   ],
   "grammar_points": [
@@ -445,7 +589,7 @@
       "id": "L5_gr_02",
       "title_fr": "La structure « Il y a » (invariable)",
       "title_vi": "Cấu trúc « Il y a » (Có... — luôn bất biến)",
-      "rule_vi": "'Il y a' nghĩa là 'Có...' (chỉ sự tồn tại ở một nơi nào đó). Cấu trúc này KHÔNG BAO GIỜ chia sang số nhiều dù danh từ phía sau là số ít hay số nhiều.",
+      "rule_vi": "'Il y a' nghĩa là 'Có...' (chỉ sự tồn tại ở một nơi nào đó). Cấu trúc này KHÔNG BAO GIỜ chia sang số nhiều dù danh từ phía sau là số ít hay số nhiều.\n• Dạng phủ định: « Il n'y a pas de / d' + danh từ » — bắt buộc đổi un/une/des thành de/d' (Il n'y a pas de chaise ; Il n'y a pas d'ordinateur).",
       "common_trap_vi": "Tự ý đổi 'Il y a' thành *Ils y ont* khi đi với danh từ số nhiều (sai hoàn toàn; luôn dùng 'Il y a des...').",
       "examples": [
         {
@@ -459,6 +603,10 @@
         {
           "fr": "Qu'est-ce qu'il y a dans la chambre ?",
           "vi": "Trong phòng ngủ có những gì?"
+        },
+        {
+          "fr": "Dans la chambre, il n'y a pas de téléphone.",
+          "vi": "Trong phòng không có điện thoại. (un → de)"
         }
       ]
     },
@@ -524,6 +672,27 @@
           "vi": "Lọ hoa ở giữa quyển sách và cái điện thoại."
         }
       ]
+    },
+    {
+      "id": "L5_gr_06",
+      "title_fr": "Le verbe « aller » et les verbes en -er (présent)",
+      "title_vi": "Động từ bất quy tắc « aller » & nhóm 1 đuôi -er thông dụng",
+      "rule_vi": "• Chia động từ nhóm 1 (-er) ở hiện tại: bỏ -er, thêm đuôi -e, -es, -e, -ons, -ez, -ent (habiter, parler, travailler, chercher, aimer, regarder, écouter, porter).\n• Ngoại lệ nhóm -er: « aller » (đi / hỏi thăm) chia hoàn toàn bất quy tắc: je vais, tu vas, il/elle va, vous allez (và ils/elles vont).\n• Phát âm: đuôi -e, -es, -ent đọc câm hoàn toàn giống nhau!",
+      "common_trap_vi": "Nhầm *je alle hoặc *il habite → ils habitents (thêm s vào -ent là SAI, ngôi ils/elles đuôi luôn là -ent).",
+      "examples": [
+        {
+          "fr": "Nous travaillons à Paris et ils parlent français.",
+          "vi": "Chúng tôi làm việc ở Paris và họ nói tiếng Pháp."
+        },
+        {
+          "fr": "Tu regardes les photos et j'écoute la musique.",
+          "vi": "Bạn xem ảnh còn tôi nghe nhạc."
+        },
+        {
+          "fr": "Comment allez-vous ? — Je vais très bien.",
+          "vi": "Ông/bà có khỏe không? — Tôi rất khỏe."
+        }
+      ]
     }
   ],
   "exercises": [
@@ -543,7 +712,14 @@
       ],
       "answer": "contre",
       "explanation_vi": "'contre le mur' nghĩa là kê sát / dựa vào bức tường (Leçon 5).",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "etagere",
+        "prep": "contre",
+        "ref": "mur",
+        "caption_vi": "Hình minh họa vị trí cái kệ dựa vào bức tường"
+      }
     },
     {
       "id": "L5_ex_02",
@@ -561,7 +737,14 @@
       ],
       "answer": "du",
       "explanation_vi": "Trong tiếng Pháp, 'de + le' bắt buộc gộp thành 'du': à côté du bureau.",
-      "source_ref": "Cahier L5"
+      "source_ref": "Cahier L5",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "chaise",
+        "prep": "a_droite",
+        "ref": "table",
+        "caption_vi": "Hình minh họa cái ghế ở bên cạnh cái bàn"
+      }
     },
     {
       "id": "L5_ex_03",
@@ -579,7 +762,12 @@
       ],
       "answer": "chapeaux",
       "explanation_vi": "Danh từ tận cùng bằng '-eau' khi chuyển sang số nhiều thêm '-x': un chapeau → des chapeaux.",
-      "source_ref": "Cahier L5"
+      "source_ref": "Cahier L5",
+      "visual_scene": {
+        "kind": "preset",
+        "key": "livre",
+        "caption_vi": "Minh họa đồ vật (số nhiều)"
+      }
     },
     {
       "id": "L5_ex_04",
@@ -597,7 +785,14 @@
       ],
       "answer": "Il y a",
       "explanation_vi": "'Il y a' luôn bất biến cho cả số ít và số nhiều (Il y a des fleurs).",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "fleurs",
+        "prep": "dans",
+        "ref": "vase",
+        "caption_vi": "Minh họa những bông hoa ở trong bình"
+      }
     },
     {
       "id": "L5_ex_05",
@@ -615,7 +810,12 @@
       ],
       "answer": "Qu'est-ce que c'est ?",
       "explanation_vi": "Dùng 'Qu'est-ce que c'est ?' để hỏi về đồ vật (số ít lẫn số nhiều).",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_scene": {
+        "kind": "preset",
+        "key": "affiche",
+        "caption_vi": "Minh họa áp phích điện ảnh"
+      }
     },
     {
       "id": "L5_ex_06",
@@ -631,7 +831,14 @@
         "sont , sommes"
       ],
       "explanation_vi": "Les ordinateurs (= ils) → sont ; nous → sommes.",
-      "source_ref": "Cahier L5"
+      "source_ref": "Cahier L5",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "ordinateur",
+        "prep": "sur",
+        "ref": "table",
+        "caption_vi": "Minh họa máy vi tính trên bàn"
+      }
     },
     {
       "id": "L5_ex_07",
@@ -646,7 +853,14 @@
         "un, une, des"
       ],
       "explanation_vi": "un ordinateur (đực ít), une table (cái ít), des chaises (số nhiều).",
-      "source_ref": "Cahier L5"
+      "source_ref": "Cahier L5",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "ordinateur",
+        "prep": "sur",
+        "ref": "table",
+        "caption_vi": "Minh họa bàn làm việc và máy tính"
+      }
     },
     {
       "id": "L5_ex_08",
@@ -661,7 +875,14 @@
         "Il y a des affiches sur les murs"
       ],
       "explanation_vi": "Il y a giữ nguyên; une affiche → des affiches ; le mur → les murs.",
-      "source_ref": "Cahier L5"
+      "source_ref": "Cahier L5",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "affiche",
+        "prep": "au_dessus",
+        "ref": "mur",
+        "caption_vi": "Minh họa tấm áp phích trên tường"
+      }
     },
     {
       "id": "L5_ex_09",
@@ -676,7 +897,14 @@
         "Ce sont des chats sous les fauteuils"
       ],
       "explanation_vi": "C'est → Ce sont ; un chat → des chats ; le fauteuil → les fauteuils.",
-      "source_ref": "Cahier L5"
+      "source_ref": "Cahier L5",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "chat",
+        "prep": "sous",
+        "ref": "fauteuil",
+        "caption_vi": "Minh họa con mèo dưới ghế bành"
+      }
     },
     {
       "id": "L5_ex_10",
@@ -759,7 +987,14 @@
       ],
       "answer": "Le miroir",
       "explanation_vi": "Theo mô tả 'Au-dessus de la table, il y a un miroir', chiếc gương được treo ở phía trên cái bàn.",
-      "source_ref": "Livre L5 / Visual Room 2D"
+      "source_ref": "Livre L5 / Visual Room 2D",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "miroir",
+        "prep": "au_dessus",
+        "ref": "table",
+        "caption_vi": "Sơ đồ minh họa: cái gương ở phía trên bàn"
+      }
     },
     {
       "id": "L5_ex_14",
@@ -771,7 +1006,12 @@
       "prompt_vi": "Đúng hay Sai? Khi nói, ta nghe rõ âm chữ « s » ở cuối từ « livres » trong cụm « les livres ».",
       "answer": false,
       "explanation_vi": "Sai (Faux). Chữ '-s' cuối danh từ tiếng Pháp là âm câm; người nghe phân biệt số nhiều qua mạo từ 'les' [le] thay vì 'le' [lə].",
-      "source_ref": "Livre L5 - Prononcez"
+      "source_ref": "Livre L5 - Prononcez",
+      "visual_scene": {
+        "kind": "preset",
+        "key": "livre",
+        "caption_vi": "Minh họa quyển sách (les livres)"
+      }
     },
     {
       "id": "L5_ex_15",
@@ -786,7 +1026,14 @@
         "Les livres sont sur l'étagère, à côté de la fenêtre"
       ],
       "explanation_vi": "Các chữ cần dấu: étagère (é, è), à (à), côté (ô, é), fenêtre (ê).",
-      "source_ref": "Cahier L5"
+      "source_ref": "Cahier L5",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "livre",
+        "prep": "sur",
+        "ref": "etagere",
+        "caption_vi": "Minh họa sách đặt trên kệ"
+      }
     },
     {
       "id": "L5_ex_16",
@@ -798,7 +1045,14 @@
       "prompt_vi": "Đọc câu mô tả trên. Đúng hay Sai? Chiếc điện thoại ở dưới gầm giường.",
       "answer": false,
       "explanation_vi": "Sai (Faux). Trong câu ghi 'Le téléphone est sur le bureau' (điện thoại ở trên bàn làm việc).",
-      "source_ref": "Cahier L5"
+      "source_ref": "Cahier L5",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "telephone",
+        "prep": "sur",
+        "ref": "table",
+        "caption_vi": "Minh họa chiếc điện thoại đặt trên bàn"
+      }
     },
     {
       "id": "L5_ex_17",
@@ -813,7 +1067,14 @@
         "Ce sont des bureaux avec des ordinateurs et des chapeaux"
       ],
       "explanation_vi": "C'est → Ce sont ; un bureau → des bureaux (-eau thêm x) ; un ordinateur → des ordinateurs ; un chapeau → des chapeaux (-eau thêm x).",
-      "source_ref": "Cahier L5"
+      "source_ref": "Cahier L5",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "ordinateur",
+        "prep": "sur",
+        "ref": "table",
+        "caption_vi": "Minh họa bàn làm việc và máy tính"
+      }
     },
     {
       "id": "L5_ex_18",
@@ -829,7 +1090,14 @@
         "sur , sous , au-dessus"
       ],
       "explanation_vi": "sur (trên bề mặt), sous (dưới), au-dessus de (phía trên không chạm, như gương/tranh trên tường).",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "vase",
+        "prep": "sur",
+        "ref": "table",
+        "caption_vi": "Minh họa bình hoa trên bàn"
+      }
     },
     {
       "id": "L5_ex_19",
@@ -847,7 +1115,15 @@
       ],
       "answer": "du / de la",
       "explanation_vi": "de + le lit gộp thành 'du lit'; còn 'de + la porte' giữ nguyên là 'de la porte'.",
-      "source_ref": "Cahier L5"
+      "source_ref": "Cahier L5",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "fauteuil",
+        "prep": "entre",
+        "ref": "lit",
+        "ref2": "porte",
+        "caption_vi": "Minh họa vị trí giữa giường và cửa"
+      }
     },
     {
       "id": "L5_ex_20",
@@ -863,7 +1139,14 @@
         "sont , sont"
       ],
       "explanation_vi": "Cả 'mes clés' và 'elles' đều là ngôi thứ 3 số nhiều → être chia là 'sont'.",
-      "source_ref": "Livre L5"
+      "source_ref": "Livre L5",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "telephone",
+        "prep": "dans",
+        "ref": "sac",
+        "caption_vi": "Minh họa đồ vật ở trong túi"
+      }
     },
     {
       "id": "L5_ex_21",
@@ -881,7 +1164,14 @@
       ],
       "answer": "Sur la chaise, entre le lit et la table",
       "explanation_vi": "Áo blouson ở trên ghế ('sur la chaise'), mà ghế nằm giữa giường và bàn ('entre le lit et la table').",
-      "source_ref": "Livre L5 - Visual Room 2D"
+      "source_ref": "Livre L5 - Visual Room 2D",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "blouson",
+        "prep": "sur",
+        "ref": "chaise",
+        "caption_vi": "Minh họa áo khoác đặt trên ghế tựa"
+      }
     },
     {
       "id": "L5_ex_22",
@@ -897,7 +1187,14 @@
         "l' , des , les"
       ],
       "explanation_vi": "Theo Livre de l'élève — Leçon 5 (trang 25, Ex.3): sur l'étagère (xác định + nguyên âm), Ce sont des livres (giới thiệu chung), Ce sont les livres de Pierre (xác định của Pierre).",
-      "source_ref": "Livre L5 - p.25, Ex.3"
+      "source_ref": "Livre L5 - p.25, Ex.3",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "livre",
+        "prep": "sur",
+        "ref": "etagere",
+        "caption_vi": "Minh họa sách trên kệ"
+      }
     },
     {
       "id": "L5_ex_23",
@@ -926,7 +1223,12 @@
         }
       ],
       "explanation_vi": "Theo Cahier d'exercices — Leçon 5 (trang 12, Ex.5): phân biệt hỏi tên vật ('Qu'est-ce que c'est ?'), vật tồn tại ('Qu'est-ce qu'il y a ?') và vị trí ('Où sont... ?').",
-      "source_ref": "Cahier L5 - p.12, Ex.5"
+      "source_ref": "Cahier L5 - p.12, Ex.5",
+      "visual_scene": {
+        "kind": "preset",
+        "key": "chambre",
+        "caption_vi": "Minh họa căn phòng đầy đủ đồ đạc"
+      }
     },
     {
       "id": "L5_ex_24",
@@ -1016,6 +1318,94 @@
       ],
       "explanation_vi": "Theo Livre de l'élève — Leçon 5 (trang 24): 'Le chat est sur le fauteuil.' (chú ý 'sur' = ở trên, 'le fauteuil' = ghế bành).",
       "source_ref": "Livre L5 - p.24"
+    },
+    {
+      "id": "L5_ex_29",
+      "lesson": 5,
+      "skill_tag": "negation_article_de",
+      "type": "mcq",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Observez le dessin : dans la pièce, il n'y a pas ___ télévision et il n'y a pas ___ ordinateur.",
+      "prompt_vi": "Chọn cặp từ đúng sau cấu trúc phủ định « il n'y a pas »:",
+      "visual_scene": {
+        "kind": "preset",
+        "key": "chambre",
+        "caption_vi": "Minh họa căn phòng đơn giản"
+      },
+      "options": [
+        "de / d'",
+        "une / un",
+        "la / l'",
+        "des / de"
+      ],
+      "answer": "de / d'",
+      "explanation_vi": "Sau « il n'y a pas », mạo từ un/une/des luôn đổi thành « de » hoặc « d' » (trước nguyên âm « ordinateur »).",
+      "source_ref": "Leçon 5–6"
+    },
+    {
+      "id": "L5_ex_30",
+      "lesson": 5,
+      "skill_tag": "preposition_location",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Regardez le dessin. Où est le chat par rapport à la table ?",
+      "prompt_vi": "Quan sát hình minh họa, con mèo ở vị trí nào so với cái bàn?",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "chat",
+        "prep": "devant",
+        "ref": "table",
+        "caption_vi": "Con mèo ở phía trước cái bàn"
+      },
+      "options": [
+        "Il est devant la table.",
+        "Il est derrière la table.",
+        "Il est dans la table.",
+        "Il est sur la table."
+      ],
+      "answer": "Il est devant la table.",
+      "explanation_vi": "Trong hình vẽ, con mèo ngồi ở phía trước (devant) cái bàn.",
+      "source_ref": "Livre p. 25"
+    },
+    {
+      "id": "L5_ex_31",
+      "lesson": 5,
+      "skill_tag": "reading_dialogue",
+      "type": "question_formulation",
+      "difficulty": "medium",
+      "given_answer_fr": "Les livres sont sur l'étagère.",
+      "prompt_fr": "Posez la question sur le lieu des livres.",
+      "prompt_vi": "Nhìn hình và viết câu hỏi tiếng Pháp để hỏi vị trí của những quyển sách:",
+      "visual_scene": {
+        "kind": "room_prep",
+        "obj": "livre",
+        "prep": "sur",
+        "ref": "etagere",
+        "caption_vi": "Những quyển sách đặt trên kệ"
+      },
+      "answer": "Où sont les livres ?",
+      "accepted_variants": [
+        "Où sont les livres ?",
+        "Où est-ce que sont les livres ?"
+      ],
+      "explanation_vi": "Vì « les livres » là số nhiều nên dùng động từ « être » chia là « sont »: « Où sont les livres ? ».",
+      "source_ref": "Cahier L5 Ex.5"
+    },
+    {
+      "id": "L5_ex_32",
+      "lesson": 5,
+      "skill_tag": "conj_sappeler_aller",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Vous ___ bien ? — Oui, et les étudiants ___ dans la salle pour regarder la photo. (aller / entrer)",
+      "prompt_vi": "Chia 2 động từ trong ngoặc (cách nhau bằng dấu phẩy):",
+      "answer": "allez, entrent",
+      "accepted_variants": [
+        "allez, entrent",
+        "allez , entrent"
+      ],
+      "explanation_vi": "« aller » với vous → allez ; « entrer » nhóm 1 với ils (les étudiants) → entrent.",
+      "source_ref": "Leçon 5"
     }
   ]
 }

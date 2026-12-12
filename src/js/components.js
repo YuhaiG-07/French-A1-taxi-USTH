@@ -278,8 +278,13 @@
     bleu: { hex: '#2563EB', forms: ['bleu', 'bleue', 'bleus', 'bleues'] },
     vert: { hex: '#16A34A', forms: ['vert', 'verte', 'verts', 'vertes'] },
     rouge: { hex: '#DC2626', forms: ['rouge', 'rouge', 'rouges', 'rouges'] },
-    jaune: { hex: '#FACC15', forms: ['jaune', 'jaune', 'jaunes', 'jaunes'] }
+    jaune: { hex: '#FACC15', forms: ['jaune', 'jaune', 'jaunes', 'jaunes'] },
+    gris: { hex: '#6B7280', forms: ['gris', 'grise', 'gris', 'grises'] },
+    marron: { hex: '#78350F', forms: ['marron', 'marron', 'marron', 'marron'] },
+    orange: { hex: '#F97316', forms: ['orange', 'orange', 'orange', 'orange'] }
   };
+  var EYE_HEX = { bleu: '#2563EB', vert: '#16A34A', marron: '#78350F', noir: '#111827' };
+  var HAIR_HEX = { blond: '#F4D35E', brun: '#5A3825', chatain: '#8D5524', roux: '#C2410C', noir: '#1F2937' };
   var COLOR_KEYS = Object.keys(COLORS);
   var GARMENT = {
     'tee-shirt': { art: 'un', g: 'm' }, 'chemise': { art: 'une', g: 'f' }, 'pull-over': { art: 'un', g: 'm' },
@@ -365,16 +370,18 @@
 
   function avatarSVG(c, opts) {
     opts = opts || {};
-    var hairHex = c.hair === 'blond' ? '#F4D35E' : '#5A3825';
-    var top = COLORS[c.topColor].hex, bot = COLORS[c.bottomColor].hex, shoe = COLORS[c.shoeColor].hex;
-    var scale = c.tall ? 1 : 0.8;
+    var hairHex = HAIR_HEX[c.hair] || '#5A3825';
+    var eyeHex = EYE_HEX[c.eyes] || '#1F2937';
+    var top = (COLORS[c.topColor] || COLORS.bleu).hex, bot = (COLORS[c.bottomColor] || COLORS.noir).hex, shoe = (COLORS[c.shoeColor] || COLORS.noir).hex;
+    var scale = c.tall ? 1 : 0.82;
+    var bx = c.build === 'mince' ? 0.86 : (c.build === 'gros' ? 1.18 : 1);
     var m = c.sex === 'm';
     var stroke = ' stroke="#94A3B8" stroke-width="1"';
-    var len = { 'tee-shirt': 60, chemise: 62, 'pull-over': 62, blouson: 52, manteau: 90, veste: 60, robe: 100 }[c.top];
+    var len = { 'tee-shirt': 60, chemise: 62, 'pull-over': 62, blouson: 52, manteau: 90, veste: 60, robe: 100 }[c.top] || 60;
     var shortSleeve = c.top === 'tee-shirt' || c.top === 'robe';
     var s = '<svg class="avatar" viewBox="0 0 120 215" role="img" aria-label="Nhân vật" xmlns="http://www.w3.org/2000/svg">';
     s += '<line x1="4" y1="205" x2="116" y2="205" stroke="#CBD5E1" stroke-width="2"/>';
-    s += '<g transform="translate(60 205) scale(' + scale + ') translate(-60 -205)">';
+    s += '<g transform="translate(60 205) scale(' + (scale * bx) + ' ' + scale + ') translate(-60 -205)">';
     // tóc (phần sau đầu)
     if (!m) s += '<path d="M40 40 Q38 12 60 12 Q82 12 80 40 L83 78 L72 78 L72 44 L48 44 L48 78 L37 78 Z" fill="' + hairHex + '"/>';
     // chân / quần
@@ -412,8 +419,10 @@
     // tóc (phần trước)
     if (m) s += '<path d="M41 38 Q40 17 60 17 Q80 17 79 38 Q72 27 60 27 Q48 27 41 38 Z" fill="' + hairHex + '"/>';
     else s += '<path d="M41 40 Q42 18 60 18 Q78 18 79 40 Q70 27 60 27 Q50 27 41 40 Z" fill="' + hairHex + '"/>';
-    // mặt
-    s += '<circle cx="53" cy="42" r="2" fill="#1F2937"/><circle cx="67" cy="42" r="2" fill="#1F2937"/><path d="M54 50 Q60 55 66 50" stroke="#9A3412" stroke-width="2" fill="none" stroke-linecap="round"/>';
+    // mắt + miệng
+    s += '<circle cx="53" cy="42" r="3" fill="#fff"/><circle cx="53" cy="42" r="2" fill="' + eyeHex + '"/>' +
+      '<circle cx="67" cy="42" r="3" fill="#fff"/><circle cx="67" cy="42" r="2" fill="' + eyeHex + '"/>' +
+      '<path d="M54 50 Q60 55 66 50" stroke="#9A3412" stroke-width="2" fill="none" stroke-linecap="round"/>';
     if (c.glasses) s += '<circle cx="53" cy="42" r="7" fill="rgba(186,230,253,.35)" stroke="#111827" stroke-width="1.8"/><circle cx="67" cy="42" r="7" fill="rgba(186,230,253,.35)" stroke="#111827" stroke-width="1.8"/><line x1="60" y1="42" x2="60" y2="42" stroke="#111827" stroke-width="1.8"/><path d="M60 41 h0" stroke="#111827"/><line x1="46" y1="41" x2="42" y2="39" stroke="#111827" stroke-width="1.6"/><line x1="74" y1="41" x2="78" y2="39" stroke="#111827" stroke-width="1.6"/>';
     s += '</g></svg>';
     return s;
@@ -428,7 +437,7 @@
     hooks = hooks || {};
     var st = { mode: 'find', char: randomChar(), target: null, set: [], answered: false, right: 0, total: 0, options: [] };
 
-    function colorOpts() { return COLOR_KEYS.map(function (k) { return [k, k]; }); }
+    function colorOpts() { return ['blanc', 'noir', 'bleu', 'vert', 'rouge', 'jaune', 'gris', 'marron', 'orange'].map(function (k) { return [k, k]; }); }
 
     function builderHTML() {
       var c = st.char;
@@ -576,7 +585,10 @@
     pantalon_bleu: '<rect width="260" height="165" rx="12" fill="#EFF6FF"/><path d="M88 26 H172 L182 142 H144 L130 78 L116 142 H78 Z" fill="#2563EB" stroke="#1E3A8A" stroke-width="3"/><line x1="88" y1="36" x2="172" y2="36" stroke="#1E3A8A" stroke-width="3"/>',
     robe_rouge: '<rect width="260" height="165" rx="12" fill="#FFF1F2"/><path d="M102 24 H158 L152 66 L186 142 H74 L108 66 Z" fill="#DC2626" stroke="#991B1B" stroke-width="3"/><path d="M112 24 Q130 40 148 24" fill="#FFF1F2" stroke="#991B1B" stroke-width="2"/>',
     chemise_blanche: '<rect width="260" height="165" rx="12" fill="#E2E8F0"/><path d="M90 30 L130 22 L170 30 L204 72 L182 90 L166 72 V142 H94 V72 L78 90 L56 72 Z" fill="#FFFFFF" stroke="#64748B" stroke-width="3"/><path d="M114 28 L130 48 L146 28" fill="none" stroke="#64748B" stroke-width="2.5"/><line x1="130" y1="48" x2="130" y2="142" stroke="#CBD5E1" stroke-width="2"/><circle cx="130" cy="68" r="2.5" fill="#64748B"/><circle cx="130" cy="92" r="2.5" fill="#64748B"/><circle cx="130" cy="116" r="2.5" fill="#64748B"/>',
-    blouson_noir: '<rect width="260" height="165" rx="12" fill="#F1F5F9"/><path d="M88 30 H172 L206 78 L184 96 L168 74 V134 H92 V74 L76 96 L54 78 Z" fill="#1F2937" stroke="#0F172A" stroke-width="3"/><line x1="130" y1="30" x2="130" y2="134" stroke="#94A3B8" stroke-width="3"/><rect x="92" y="124" width="76" height="10" fill="#111827"/>'
+    blouson_noir: '<rect width="260" height="165" rx="12" fill="#F1F5F9"/><path d="M88 30 H172 L206 78 L184 96 L168 74 V134 H92 V74 L76 96 L54 78 Z" fill="#1F2937" stroke="#0F172A" stroke-width="3"/><line x1="130" y1="30" x2="130" y2="134" stroke="#94A3B8" stroke-width="3"/><rect x="92" y="124" width="76" height="10" fill="#111827"/>',
+    cahier: '<rect width="260" height="165" rx="12" fill="#ECFDF5"/><rect x="78" y="20" width="104" height="126" rx="8" fill="#10B981" stroke="#047857" stroke-width="3"/><rect x="68" y="34" width="18" height="10" rx="4" fill="#CBD5E1" stroke="#475569"/><rect x="68" y="62" width="18" height="10" rx="4" fill="#CBD5E1" stroke="#475569"/><rect x="68" y="90" width="18" height="10" rx="4" fill="#CBD5E1" stroke="#475569"/><rect x="68" y="118" width="18" height="10" rx="4" fill="#CBD5E1" stroke="#475569"/><rect x="102" y="44" width="60" height="28" rx="4" fill="#FFFFFF" stroke="#047857"/><line x1="112" y1="54" x2="152" y2="54" stroke="#64748B" stroke-width="2.5"/><line x1="112" y1="64" x2="144" y2="64" stroke="#94A3B8" stroke-width="2"/>',
+    stylo: '<rect width="260" height="165" rx="12" fill="#EFF6FF"/><g transform="translate(130 84) rotate(-25)"><rect x="-70" y="-12" width="120" height="24" rx="6" fill="#2563EB" stroke="#1E3A8A" stroke-width="2.5"/><rect x="-70" y="-12" width="34" height="24" rx="4" fill="#1D4ED8"/><line x1="-60" y1="-12" x2="-60" y2="-22" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/><line x1="-60" y1="-20" x2="-24" y2="-20" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/><polygon points="50,-12 82,0 50,12" fill="#FDE68A" stroke="#D97706" stroke-width="2"/><polygon points="72,-4 82,0 72,4" fill="#0F172A"/></g>',
+    tableau_classe: '<rect width="260" height="165" rx="12" fill="#F8FAFC"/><rect x="34" y="24" width="192" height="106" rx="4" fill="#065F46" stroke="#92400E" stroke-width="8"/><text x="130" y="68" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">Bonjour !</text><line x1="76" y1="90" x2="184" y2="90" stroke="#A7F3D0" stroke-width="3"/><rect x="86" y="130" width="88" height="8" rx="2" fill="#92400E"/><rect x="104" y="124" width="22" height="6" rx="2" fill="#FFFFFF"/><rect x="136" y="124" width="18" height="6" rx="2" fill="#FACC15"/>'
   };
   var ILLUSTRATION_KEYS = Object.keys(ILLUS);
 
@@ -584,6 +596,219 @@
     var inner = ILLUS[preset] || '<rect width="260" height="165" rx="12" fill="#F1F5F9"/><text x="130" y="88" text-anchor="middle" fill="#64748B" font-size="14">' + esc(preset || 'illustration') + '</text>';
     return '<figure class="illus-box"><svg class="illus-svg" viewBox="0 0 260 165" role="img" aria-label="' + esc(caption || preset) + '" xmlns="http://www.w3.org/2000/svg">' + inner + '</svg>' +
       (caption ? '<figcaption class="illus-caption">' + esc(caption) + '</figcaption>' : '') + '</figure>';
+  }
+
+  /* ===================================================================
+   * 4B) DYNAMIC SCENE BUILDERS (room_prep, garment, portrait, preset)
+   * =================================================================== */
+  function drawMiniObj(id, cx, cy, col) {
+    col = col || '#DC2626';
+    switch (id) {
+      case 'chat':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><path d="M-16 6 Q-24 -2 -18 -10" stroke="#475569" stroke-width="4" fill="none" stroke-linecap="round"/>' +
+          '<ellipse cx="0" cy="6" rx="15" ry="9" fill="#64748B"/><circle cx="13" cy="-5" r="8" fill="#64748B"/>' +
+          '<polygon points="7,-10 9,-19 13,-12" fill="#64748B"/><polygon points="14,-12 18,-19 19,-10" fill="#64748B"/>' +
+          '<circle cx="10" cy="-6" r="1.5" fill="#FDE047"/><circle cx="16" cy="-6" r="1.5" fill="#FDE047"/></g>';
+      case 'livre':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-18" y="-7" width="36" height="14" rx="2" fill="#DC2626" stroke="#991B1B" stroke-width="1.5"/><rect x="-15" y="-4" width="28" height="4" fill="#FEE2E2"/></g>';
+      case 'chapeau':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-12" y="-12" width="24" height="14" rx="5" fill="' + (col === '#DC2626' ? '#1E293B' : col) + '"/><ellipse cx="0" cy="3" rx="20" ry="5" fill="#111827"/><rect x="-12" y="-3" width="24" height="3" fill="#DC2626"/></g>';
+      case 'vase':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><path d="M-8 -16 H8 L12 16 H-12 Z" fill="#38BDF8" stroke="#0284C7" stroke-width="1.5"/><line x1="0" y1="-16" x2="-4" y2="-28" stroke="#16A34A" stroke-width="2"/><line x1="0" y1="-16" x2="5" y2="-27" stroke="#16A34A" stroke-width="2"/><circle cx="-4" cy="-29" r="4" fill="#F43F5E"/><circle cx="5" cy="-28" r="4" fill="#FACC15"/></g>';
+      case 'fleurs':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><line x1="0" y1="8" x2="-6" y2="-10" stroke="#16A34A" stroke-width="2.5"/><line x1="0" y1="8" x2="6" y2="-10" stroke="#16A34A" stroke-width="2.5"/><circle cx="-6" cy="-12" r="6" fill="#F43F5E"/><circle cx="6" cy="-12" r="6" fill="#FACC15"/></g>';
+      case 'ordinateur':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-18" y="-18" width="36" height="22" rx="2" fill="#1E293B"/><rect x="-15" y="-15" width="30" height="16" fill="#38BDF8"/><polygon points="-22,6 22,6 25,13 -25,13" fill="#94A3B8"/></g>';
+      case 'telephone':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-10" y="-15" width="20" height="30" rx="4" fill="#1E293B"/><rect x="-7" y="-11" width="14" height="19" fill="#60A5FA"/><circle cx="0" cy="11" r="1.8" fill="#CBD5E1"/></g>';
+      case 'sac':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><path d="M-9 -10 C-9 -20 9 -20 9 -10" fill="none" stroke="#92400E" stroke-width="4"/><rect x="-16" y="-10" width="32" height="24" rx="5" fill="#D97706" stroke="#78350F" stroke-width="2"/><rect x="-5" y="-2" width="10" height="6" rx="2" fill="#FDE047"/></g>';
+      case 'stylo':
+        return '<g transform="translate(' + cx + ' ' + cy + ') rotate(-20)"><rect x="-18" y="-3" width="32" height="6" rx="2" fill="#2563EB"/><polygon points="14,-3 22,0 14,3" fill="#FACC15"/></g>';
+      case 'cahier':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-15" y="-17" width="30" height="34" rx="3" fill="#10B981" stroke="#047857" stroke-width="2"/><rect x="-8" y="-8" width="16" height="9" rx="2" fill="#fff"/></g>';
+      case 'assiette':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><ellipse cx="0" cy="0" rx="20" ry="8" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/><ellipse cx="0" cy="0" rx="12" ry="4" fill="#F1F5F9" stroke="#CBD5E1"/></g>';
+      case 'verre':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><polygon points="-10,-14 10,-14 7,14 -7,14" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/></g>';
+      case 'affiche':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-18" y="-22" width="36" height="44" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="2"/><circle cx="8" cy="-10" r="4" fill="#FACC15"/><polygon points="-13,16 -2,-4 8,16" fill="#22C55E"/></g>';
+      case 'miroir':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><ellipse cx="0" cy="0" rx="16" ry="22" fill="#E0F2FE" stroke="#CA8A04" stroke-width="3"/><line x1="-6" y1="-8" x2="4" y2="-16" stroke="#fff" stroke-width="2"/></g>';
+      case 'blouson':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-16" y="-14" width="32" height="28" rx="5" fill="#1D4ED8" stroke="#1E3A8A" stroke-width="2"/><line x1="0" y1="-14" x2="0" y2="14" stroke="#93C5FD" stroke-width="2"/></g>';
+      case 'lunettes':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><circle cx="-9" cy="0" r="7" fill="#BAE6FD" stroke="#0F172A" stroke-width="2.5"/><circle cx="9" cy="0" r="7" fill="#BAE6FD" stroke="#0F172A" stroke-width="2.5"/><line x1="-2" y1="0" x2="2" y2="0" stroke="#0F172A" stroke-width="2"/></g>';
+      default:
+        return '<circle cx="' + cx + '" cy="' + cy + '" r="13" fill="' + col + '" stroke="#0F172A" stroke-width="2"/>';
+    }
+  }
+
+  function drawRefObj(id, cx, cy) {
+    switch (id) {
+      case 'table':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-46" y="-14" width="92" height="10" rx="3" fill="#92400E"/><rect x="-38" y="-4" width="9" height="40" fill="#78350F"/><rect x="29" y="-4" width="9" height="40" fill="#78350F"/></g>';
+      case 'chaise':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-20" y="-34" width="8" height="36" fill="#92400E"/><rect x="12" y="-34" width="8" height="36" fill="#92400E"/><rect x="-20" y="-28" width="40" height="8" fill="#B45309"/><rect x="-24" y="0" width="48" height="8" rx="2" fill="#B45309"/><rect x="-19" y="8" width="7" height="26" fill="#78350F"/><rect x="12" y="8" width="7" height="26" fill="#78350F"/></g>';
+      case 'lit':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-50" y="-16" width="10" height="48" fill="#78350F"/><rect x="40" y="0" width="10" height="32" fill="#78350F"/><rect x="-42" y="6" width="84" height="18" rx="4" fill="#A5B4FC" stroke="#4F46E5" stroke-width="1.5"/><rect x="-38" y="-6" width="24" height="12" rx="5" fill="#fff" stroke="#CBD5E1"/><rect x="-42" y="22" width="84" height="7" fill="#78350F"/></g>';
+      case 'fauteuil':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-34" y="-30" width="68" height="44" rx="10" fill="#8B5CF6"/><rect x="-40" y="-6" width="14" height="32" rx="6" fill="#6D28D9"/><rect x="26" y="-6" width="14" height="32" rx="6" fill="#6D28D9"/><rect x="-28" y="4" width="56" height="18" rx="5" fill="#7C3AED"/></g>';
+      case 'etagere':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-32" y="-44" width="64" height="84" rx="3" fill="#FDE68A" stroke="#92400E" stroke-width="3"/><line x1="-32" y1="-16" x2="32" y2="-16" stroke="#92400E" stroke-width="4"/><line x1="-32" y1="12" x2="32" y2="12" stroke="#92400E" stroke-width="4"/></g>';
+      case 'fenetre':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-34" y="-36" width="68" height="68" rx="3" fill="#BAE6FD" stroke="#78350F" stroke-width="4"/><line x1="0" y1="-36" x2="0" y2="32" stroke="#78350F" stroke-width="3"/><line x1="-34" y1="-2" x2="34" y2="-2" stroke="#78350F" stroke-width="3"/></g>';
+      case 'mur':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-54" y="-46" width="108" height="82" rx="3" fill="#FED7AA" stroke="#C2410C" stroke-width="2"/><line x1="-54" y1="-18" x2="54" y2="-18" stroke="#EA580C" stroke-opacity=".35"/><line x1="-54" y1="10" x2="54" y2="10" stroke="#EA580C" stroke-opacity=".35"/></g>';
+      case 'porte':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><rect x="-24" y="-42" width="48" height="78" rx="3" fill="#B45309" stroke="#78350F" stroke-width="3"/><circle cx="14" cy="0" r="4" fill="#FACC15"/></g>';
+      case 'vase':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><path d="M-16 -14 H16 L24 32 H-24 Z" fill="#38BDF8" stroke="#0284C7" stroke-width="2.5"/></g>';
+      case 'sac':
+        return '<g transform="translate(' + cx + ' ' + cy + ')"><path d="M-16 -12 C-16 -30 16 -30 16 -12" fill="none" stroke="#92400E" stroke-width="5"/><rect x="-28" y="-12" width="56" height="44" rx="8" fill="#FDE68A" stroke="#92400E" stroke-width="3"/></g>';
+      default:
+        return drawRefObj('table', cx, cy);
+    }
+  }
+
+  function renderRoomPrepScene(spec) {
+    var prep = spec.prep || 'sur';
+    var obj = spec.obj || 'livre';
+    var ref = spec.ref || 'table';
+    var s = '<rect width="260" height="165" rx="12" fill="#FFFBEB"/><rect x="0" y="132" width="260" height="33" fill="#E2C799"/>';
+    if (prep === 'entre' && spec.ref2) {
+      s += drawRefObj(ref, 62, 102) + drawRefObj(spec.ref2, 198, 102) + drawMiniObj(obj, 130, 114, spec.objColor);
+    } else if (prep === 'sur') {
+      var topY = ref === 'lit' ? 92 : (ref === 'chaise' ? 88 : (ref === 'fauteuil' ? 90 : (ref === 'etagere' ? 42 : 76)));
+      s += drawRefObj(ref, 130, 100) + drawMiniObj(obj, 130, topY, spec.objColor);
+    } else if (prep === 'sous') {
+      s += drawRefObj(ref, 130, 86) + drawMiniObj(obj, 130, 126, spec.objColor);
+    } else if (prep === 'dans') {
+      var inY = ref === 'vase' ? 84 : (ref === 'sac' ? 86 : 94);
+      s += drawRefObj(ref, 130, 102) + drawMiniObj(obj, 130, inY, spec.objColor);
+    } else if (prep === 'devant') {
+      s += drawRefObj(ref, 130, 88) + drawMiniObj(obj, 130, 124, spec.objColor);
+    } else if (prep === 'derriere') {
+      s += drawMiniObj(obj, 152, 74, spec.objColor) + drawRefObj(ref, 122, 102);
+    } else if (prep === 'contre') {
+      s += '<rect x="34" y="20" width="22" height="114" fill="#94A3B8"/><rect x="56" y="76" width="76" height="58" rx="4" fill="#B45309"/>' + drawRefObj(ref === 'mur' ? 'etagere' : ref, 90, 96);
+    } else if (prep === 'a_gauche') {
+      s += drawMiniObj(obj, 70, 114, spec.objColor) + drawRefObj(ref, 168, 100);
+    } else if (prep === 'a_droite' || prep === 'a_cote') {
+      s += drawRefObj(ref, 92, 100) + drawMiniObj(obj, 192, 114, spec.objColor);
+    } else if (prep === 'au_dessus') {
+      s += drawRefObj(ref, 130, 106) + drawMiniObj(obj, 130, 38, spec.objColor);
+    } else if (prep === 'au_dessous') {
+      s += drawRefObj(ref, 130, 62) + drawMiniObj(obj, 130, 120, spec.objColor);
+    }
+    return '<figure class="illus-box"><svg class="illus-svg" viewBox="0 0 260 165" role="img" aria-label="' + esc(spec.caption_vi || 'Hình minh họa vị trí') + '" xmlns="http://www.w3.org/2000/svg">' + s + '</svg>' +
+      (spec.caption_vi ? '<figcaption class="illus-caption">' + esc(spec.caption_vi) + '</figcaption>' : '') + '</figure>';
+  }
+
+  function drawGarmentItem(name, colorKey, cx, cy, scale) {
+    var col = (COLORS[colorKey] || COLORS.bleu).hex;
+    var st = colorKey === 'blanc' ? '#64748B' : '#0F172A';
+    var g = '';
+    switch (name) {
+      case 'pantalon':
+      case 'jean':
+        g = '<path d="M-38 -52 H38 L46 56 H10 L0 -4 L-10 56 H-46 Z" fill="' + col + '" stroke="' + st + '" stroke-width="3"/>';
+        if (name === 'jean') g += '<line x1="-32" y1="-42" x2="32" y2="-42" stroke="#FACC15" stroke-width="2" stroke-dasharray="4 3"/>';
+        break;
+      case 'robe':
+        g = '<path d="M-26 -54 H26 L20 -14 L52 56 H-52 L-20 -14 Z" fill="' + col + '" stroke="' + st + '" stroke-width="3"/>';
+        break;
+      case 'chemise':
+        g = '<path d="M-36 -48 L0 -56 L36 -48 L66 -8 L46 8 L32 -8 V56 H-32 V-8 L-46 8 L-66 -8 Z" fill="' + col + '" stroke="' + st + '" stroke-width="3"/><path d="M-14 -50 L0 -32 L14 -50" fill="none" stroke="' + st + '" stroke-width="2"/>';
+        break;
+      case 'tee-shirt':
+        g = '<path d="M-38 -48 H38 L68 -14 L48 6 L32 -10 V54 H-32 V-10 L-48 6 L-68 -14 Z" fill="' + col + '" stroke="' + st + '" stroke-width="3"/><path d="M-18 -48 Q0 -30 18 -48" fill="none" stroke="' + st + '" stroke-width="2.5"/>';
+        break;
+      case 'pull-over':
+        g = '<path d="M-38 -46 H38 L68 0 L48 14 L32 -10 V54 H-32 V-10 L-48 14 L-68 0 Z" fill="' + col + '" stroke="' + st + '" stroke-width="3"/><rect x="-18" y="-54" width="36" height="10" rx="3" fill="' + col + '" stroke="' + st + '" stroke-width="2"/>';
+        break;
+      case 'blouson':
+      case 'veste':
+        g = '<path d="M-38 -48 H38 L68 -4 L48 12 L32 -8 V52 H-32 V-8 L-48 12 L-68 -4 Z" fill="' + col + '" stroke="' + st + '" stroke-width="3"/><line x1="0" y1="-48" x2="0" y2="52" stroke="' + st + '" stroke-width="2.5"/>';
+        break;
+      case 'manteau':
+        g = '<path d="M-36 -56 H36 L66 0 L46 14 L32 -10 V60 H-32 V-10 L-46 14 L-66 0 Z" fill="' + col + '" stroke="' + st + '" stroke-width="3"/><line x1="0" y1="-46" x2="0" y2="60" stroke="' + st + '" stroke-width="2.5"/>';
+        break;
+      case 'chaussures':
+      case 'baskets':
+        g = '<path d="M-64 10 L-38 -24 H-8 L6 10 L42 18 Q50 30 42 36 H-64 Z" fill="' + col + '" stroke="' + st + '" stroke-width="3"/>' +
+          '<path d="M-10 -2 L14 -34 H44 L56 0 L86 8 Q94 20 86 26 H-10 Z" fill="' + col + '" stroke="' + st + '" stroke-width="3"/>';
+        break;
+      case 'lunettes':
+        g = '<circle cx="-36" cy="0" r="24" fill="#E0F2FE" stroke="' + col + '" stroke-width="6"/><circle cx="36" cy="0" r="24" fill="#E0F2FE" stroke="' + col + '" stroke-width="6"/><line x1="-12" y1="0" x2="12" y2="0" stroke="' + col + '" stroke-width="5"/>';
+        break;
+      case 'chapeau':
+        g = '<rect x="-38" y="-34" width="76" height="52" rx="16" fill="' + col + '" stroke="' + st + '" stroke-width="3"/><ellipse cx="0" cy="22" rx="68" ry="14" fill="' + col + '" stroke="' + st + '" stroke-width="3"/>';
+        break;
+      case 'sac':
+        g = '<path d="M-24 -24 C-24 -50 24 -50 24 -24" fill="none" stroke="' + st + '" stroke-width="6"/><rect x="-48" y="-24" width="96" height="66" rx="10" fill="' + col + '" stroke="' + st + '" stroke-width="3"/>';
+        break;
+      default:
+        g = '<rect x="-36" y="-44" width="72" height="88" rx="10" fill="' + col + '" stroke="' + st + '" stroke-width="3"/>';
+    }
+    if (scale && scale !== 1) return '<g transform="translate(' + cx + ' ' + cy + ') scale(' + scale + ')">' + g + '</g>';
+    return '<g transform="translate(' + cx + ' ' + cy + ')">' + g + '</g>';
+  }
+
+  function renderGarmentScene(spec) {
+    var s = '<rect width="260" height="165" rx="12" fill="#F8FAFC"/>';
+    if (spec.item2) {
+      s += drawGarmentItem(spec.item, spec.color || 'bleu', 74, 84, 0.72);
+      s += drawGarmentItem(spec.item2, spec.color2 || 'noir', 186, 84, 0.72);
+    } else if (spec.plural && !['chaussures', 'baskets', 'lunettes'].includes(spec.item)) {
+      s += drawGarmentItem(spec.item, spec.color || 'bleu', 76, 84, 0.72);
+      s += drawGarmentItem(spec.item, spec.color || 'bleu', 184, 84, 0.72);
+    } else {
+      s += drawGarmentItem(spec.item || 'tee-shirt', spec.color || 'bleu', 130, 84, 0.92);
+    }
+    return '<figure class="illus-box"><svg class="illus-svg" viewBox="0 0 260 165" role="img" aria-label="' + esc(spec.caption_vi || 'Hình minh họa trang phục') + '" xmlns="http://www.w3.org/2000/svg">' + s + '</svg>' +
+      (spec.caption_vi ? '<figcaption class="illus-caption">' + esc(spec.caption_vi) + '</figcaption>' : '') + '</figure>';
+  }
+
+  function renderPortraitScene(spec) {
+    var c = {
+      sex: spec.sex || 'f',
+      tall: spec.tall !== false,
+      build: spec.build || 'normal',
+      hair: spec.hair || 'brun',
+      eyes: spec.eyes || null,
+      glasses: !!spec.glasses,
+      top: spec.top || 'chemise',
+      topColor: spec.topColor || 'bleu',
+      bottom: spec.bottom || 'pantalon',
+      bottomColor: spec.bottomColor || 'noir',
+      shoes: spec.shoes || 'chaussures',
+      shoeColor: spec.shoeColor || 'noir'
+    };
+    var av = avatarSVG(c);
+    var eyeBadge = spec.eyes ? '<span class="eye-pill"><span class="eye-dot" style="background:' + (EYE_HEX[spec.eyes] || '#78350F') + '"></span>Mắt ' + esc({ bleu: 'xanh dương', vert: 'xanh lá', marron: 'nâu', noir: 'đen' }[spec.eyes] || spec.eyes) + '</span>' : '';
+    return '<figure class="illus-box illus-portrait">' + av + eyeBadge +
+      (spec.caption_vi ? '<figcaption class="illus-caption">' + esc(spec.caption_vi) + '</figcaption>' : '') + '</figure>';
+  }
+
+  function renderQuestionVisual(q) {
+    if (!q) return '';
+    if (q.visual_scene && q.visual_scene.kind) {
+      var vs = q.visual_scene;
+      if (vs.kind === 'room_prep') return '<div class="q-visual-stage">' + renderRoomPrepScene(vs) + '</div>';
+      if (vs.kind === 'garment') return '<div class="q-visual-stage">' + renderGarmentScene(vs) + '</div>';
+      if (vs.kind === 'portrait') return '<div class="q-visual-stage">' + renderPortraitScene(vs) + '</div>';
+      if (vs.kind === 'preset' && vs.key) {
+        if (root.VisualVocab && root.VisualVocab.hasKey(vs.key)) {
+          return '<div class="q-visual-stage"><figure class="illus-box">' +
+            root.VisualVocab.renderSVG(vs.key, vs.caption_vi || '', { quizMode: !!vs.hide_text }) +
+            (vs.caption_vi ? '<figcaption class="illus-caption">' + esc(vs.caption_vi) + '</figcaption>' : '') + '</figure></div>';
+        }
+        return '<div class="q-visual-stage">' + renderIllustration(vs.key, vs.caption_vi) + '</div>';
+      }
+    }
+    if (q.svg_preset) return '<div class="img-write-stage">' + renderIllustration(q.svg_preset, q.image_caption_vi) + '</div>';
+    return '';
   }
 
   /* ===================================================================
@@ -694,6 +919,8 @@
     accentBar: accentBar, initAccentBars: initAccentBars, insertAtCursor: insertAtCursor,
     mountRoom: mountRoom, mountPortrait: mountPortrait, speakBtns: speakBtns,
     renderIllustration: renderIllustration, ILLUSTRATION_KEYS: ILLUSTRATION_KEYS, mountAudioPlayer: mountAudioPlayer,
+    renderRoomPrepScene: renderRoomPrepScene, renderGarmentScene: renderGarmentScene,
+    renderPortraitScene: renderPortraitScene, renderQuestionVisual: renderQuestionVisual,
     // phơi bày để kiểm thử
     _room: { FACTS: FACTS, R: R, sentenceOf: sentenceOf, withPrep: withPrep, np: np },
     _portrait: { describe: describe, randomChar: randomChar, distinctSet: distinctSet, avatarSVG: avatarSVG, colorForm: colorForm }

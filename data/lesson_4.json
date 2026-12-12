@@ -357,6 +357,177 @@
       "example_fr": "J'aime le cinéma. — Moi aussi !",
       "example_vi": "Tôi thích điện ảnh. — Tôi cũng vậy!",
       "source_ref": "Livre L4"
+    },
+    {
+      "id": "L4_voc_25",
+      "term_fr": "une fiche d'inscription",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "phiếu đăng ký thông tin",
+      "ipa": "/yn fiʃ dɛ̃s.kʁip.sjɔ̃/",
+      "example_fr": "Complétez la fiche d'inscription.",
+      "example_vi": "Hãy điền vào phiếu đăng ký.",
+      "visual_svg_key": "fiche_inscription",
+      "visual_topic": "nombres_contact",
+      "image_url": null,
+      "source_ref": "Livre p. 22 (Savoir-faire)"
+    },
+    {
+      "id": "L4_voc_26",
+      "term_fr": "un courriel",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "thư điện tử (e-mail, dùng phổ biến ở Québec)",
+      "ipa": "/œ̃ ku.ʁjɛl/",
+      "example_fr": "Quel est votre courriel ?",
+      "example_vi": "Địa chỉ thư điện tử của bạn là gì?",
+      "visual_svg_key": "email_screen",
+      "visual_topic": "nombres_contact",
+      "image_url": null,
+      "source_ref": "Leçon 4"
+    },
+    {
+      "id": "L4_voc_27",
+      "term_fr": "une école",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "ngôi trường (giống cái + nguyên âm → mon/ton/son école)",
+      "ipa": "/yn e.kɔl/",
+      "example_fr": "C'est son école à Paris.",
+      "example_vi": "Đó là trường học của cô ấy ở Paris.",
+      "visual_svg_key": "ecole",
+      "visual_topic": "professions",
+      "image_url": null,
+      "source_ref": "Leçon 4 (bẫy nguyên âm)"
+    },
+    {
+      "id": "L4_voc_28",
+      "term_fr": "le rap",
+      "article": "le",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "nhạc rap",
+      "ipa": "/lə ʁap/",
+      "example_fr": "Luc aime le sport, le rap et le cinéma.",
+      "example_vi": "Luc thích thể thao, nhạc rap và điện ảnh.",
+      "visual_svg_key": "rap",
+      "visual_topic": "loisirs_famille",
+      "image_url": null,
+      "source_ref": "Livre p. 20"
+    },
+    {
+      "id": "L4_voc_29",
+      "term_fr": "le rock",
+      "article": "le",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "nhạc rock",
+      "ipa": "/lə ʁɔk/",
+      "example_fr": "J'aime le rock et le cinéma.",
+      "example_vi": "Tôi thích nhạc rock và điện ảnh.",
+      "visual_svg_key": "rock",
+      "visual_topic": "loisirs_famille",
+      "image_url": null,
+      "source_ref": "Vocabulaire thématique p. 109"
+    },
+    {
+      "id": "L4_voc_30",
+      "term_fr": "un peu",
+      "article": null,
+      "gender": null,
+      "pos": "adv",
+      "meaning_vi": "một chút, một ít",
+      "ipa": "/œ̃ pø/",
+      "example_fr": "Je parle français un peu.",
+      "example_vi": "Tôi nói được một chút tiếng Pháp.",
+      "source_ref": "Livre p. 21"
+    },
+    {
+      "id": "L4_voc_31",
+      "term_fr": "souvent",
+      "article": null,
+      "gender": null,
+      "pos": "adv",
+      "meaning_vi": "thường xuyên",
+      "ipa": "/su.vɑ̃/",
+      "example_fr": "J'écoute souvent la musique classique.",
+      "example_vi": "Tôi thường xuyên nghe nhạc cổ điển.",
+      "source_ref": "Vocabulaire thématique p. 110"
+    },
+    {
+      "id": "L4_voc_32",
+      "term_fr": "travailler",
+      "article": null,
+      "gender": null,
+      "pos": "verb",
+      "meaning_vi": "làm việc (động từ nhóm 1)",
+      "ipa": "/tʁa.va.je/",
+      "example_fr": "Elle travaille à Genève.",
+      "example_vi": "Cô ấy làm việc ở Genève.",
+      "source_ref": "Leçon 2–4"
+    },
+    {
+      "id": "L4_voc_33",
+      "term_fr": "regarder",
+      "article": null,
+      "gender": null,
+      "pos": "verb",
+      "meaning_vi": "nhìn, xem (động từ nhóm 1)",
+      "ipa": "/ʁə.ɡaʁ.de/",
+      "example_fr": "Regardez le dessin et écoutez.",
+      "example_vi": "Hãy nhìn bức tranh và lắng nghe.",
+      "source_ref": "Livre p. 16, 20, 24"
+    },
+    {
+      "id": "L4_voc_34",
+      "term_fr": "écouter",
+      "article": null,
+      "gender": null,
+      "pos": "verb",
+      "meaning_vi": "lắng nghe (động từ nhóm 1)",
+      "ipa": "/e.ku.te/",
+      "example_fr": "Écoutez le dialogue.",
+      "example_vi": "Hãy nghe đoạn hội thoại.",
+      "source_ref": "Livre p. 15, 18, 24"
+    },
+    {
+      "id": "L4_voc_35",
+      "term_fr": "guyanais / guyanaise",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "người Guyane (vùng hải ngoại nói tiếng Pháp)",
+      "ipa": "/ɡɥi.ja.nɛ/",
+      "example_fr": "Pauline est guyanaise.",
+      "example_vi": "Pauline là người Guyane.",
+      "source_ref": "Vocabulaire thématique p. 109"
+    },
+    {
+      "id": "L4_voc_36",
+      "term_fr": "québécois / québécoise",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "người Québec (Canada nói tiếng Pháp)",
+      "ipa": "/ke.be.kwa/",
+      "example_fr": "Marion est québécoise, elle habite à Montréal.",
+      "example_vi": "Marion là người Québec, sống ở Montréal.",
+      "source_ref": "Vocabulaire thématique p. 109"
+    },
+    {
+      "id": "L4_voc_37",
+      "term_fr": "sénégalais / sénégalaise",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "người Sénégal (châu Phi nói tiếng Pháp)",
+      "ipa": "/se.ne.ɡa.lɛ/",
+      "example_fr": "À Dakar, un Sénégalais parle français.",
+      "example_vi": "Ở Dakar, người Sénégal nói tiếng Pháp.",
+      "source_ref": "Livre p. 20"
     }
   ],
   "grammar_points": [
@@ -441,6 +612,27 @@
         {
           "fr": "Je cherche un correspondant. À bientôt !",
           "vi": "Tôi đang tìm một người bạn qua thư. Hẹn sớm gặp lại!"
+        }
+      ]
+    },
+    {
+      "id": "L4_gr_05",
+      "title_fr": "La fiche d'inscription & le piège mon/ton/son",
+      "title_vi": "Phiếu thông tin cá nhân (Fiche d'inscription) & bẫy sở hữu",
+      "rule_vi": "• Điền Fiche d'inscription gồm: Nom (họ), Prénom (tên), Âge (tuổi — dùng avoir), Nationalité (quốc tịch — không viết hoa), Profession (nghề nghiệp — không mạo từ sau être), Adresse, Courriel / E-mail, Téléphone.\n• Nhắc lại bẫy vàng L3–L4: trước danh từ giống cái bắt đầu bằng nguyên âm hoặc h câm (adresse, amie, école, étudiante, affiche, étagère), phải dùng mon / ton / son thay cho ma / ta / sa.",
+      "common_trap_vi": "Hay sai *ma adresse, *sa école, *ta amie → PHẢI sửa thành mon adresse, son école, ton amie.",
+      "examples": [
+        {
+          "fr": "Quelle est votre adresse ? — Mon adresse est 15, rue Mazarine.",
+          "vi": "Địa chỉ của bạn là gì? — Địa chỉ của tôi là 15 phố Mazarine."
+        },
+        {
+          "fr": "Elle travaille dans son école à Genève.",
+          "vi": "Cô ấy làm việc ở trường học của cô ấy tại Genève."
+        },
+        {
+          "fr": "Quel est votre courriel ? — C'est marco@webzine.net.",
+          "vi": "E-mail của bạn là gì? — Là marco@webzine.net."
         }
       ]
     }
@@ -922,6 +1114,74 @@
       ],
       "explanation_vi": "Theo Livre de l'élève — Leçon 4 (trang 21): 'une sœur' viết với chữ ghép 'œ' (bấm nút œ trên thanh gõ dấu).",
       "source_ref": "Livre L4 - p.21"
+    },
+    {
+      "id": "L4_ex_29",
+      "lesson": 4,
+      "skill_tag": "possessive_vowel_trap",
+      "type": "mcq",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Choisissez les bons adjectifs possessifs : « C'est ___ école à Montréal et voilà ___ amie Caroline. » (je)",
+      "prompt_vi": "Chọn cặp tính từ sở hữu ngôi « je » trước 2 danh từ giống cái bắt đầu bằng nguyên âm:",
+      "options": [
+        "mon / mon",
+        "ma / ma",
+        "mon / ma",
+        "ma / mon"
+      ],
+      "answer": "mon / mon",
+      "explanation_vi": "Cả « école » và « amie » đều là giống cái nhưng bắt đầu bằng nguyên âm → bắt buộc dùng « mon ».",
+      "source_ref": "Leçon 3–4"
+    },
+    {
+      "id": "L4_ex_30",
+      "lesson": 4,
+      "skill_tag": "vocab_general",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Marco travaille à Paris et nous ___ beaucoup la musique classique.",
+      "prompt_vi": "Chọn động từ chia đúng với ngôi « nous »:",
+      "options": [
+        "écoutons",
+        "écoutez",
+        "écoutent",
+        "écoute"
+      ],
+      "answer": "écoutons",
+      "explanation_vi": "Động từ nhóm 1 « écouter » chia với « nous » bỏ -er thêm -ons → écoutons.",
+      "source_ref": "Leçon 4"
+    },
+    {
+      "id": "L4_ex_31",
+      "lesson": 4,
+      "skill_tag": "reading_dialogue",
+      "type": "question_formulation",
+      "difficulty": "medium",
+      "given_answer_fr": "C'est marco@webzine.net.",
+      "prompt_fr": "Posez la question pour demander l'adresse électronique (courriel).",
+      "prompt_vi": "Cho câu trả lời là địa chỉ e-mail như trên. Hãy viết câu hỏi tiếng Pháp lịch sự tương ứng:",
+      "answer": "Quel est votre courriel ?",
+      "accepted_variants": [
+        "Quel est votre courriel ?",
+        "Quel est votre e-mail ?",
+        "Quelle est votre adresse e-mail ?",
+        "Quelle est ton adresse e-mail ?",
+        "Quel est ton e-mail ?"
+      ],
+      "explanation_vi": "Lưu ý giống từ: « un courriel / un e-mail » (Quel est…) khác với « une adresse e-mail » (Quelle est…).",
+      "source_ref": "Livre p. 19, 21"
+    },
+    {
+      "id": "L4_ex_32",
+      "lesson": 4,
+      "skill_tag": "vocab_general",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt_fr": "Livre p. 20 (correspond@nce.com) : « À Montréal, les Québécois parlent français. » Vrai ou Faux ?",
+      "prompt_vi": "Đúng hay Sai theo bản đồ Pháp ngữ SGK (trang 20)? Ở Montréal, người Québec nói tiếng Pháp.",
+      "answer": true,
+      "explanation_vi": "Đúng (Vrai). Montréal (Québec, Canada) là thành phố nói tiếng Pháp nổi tiếng trong SGK Leçon 3–4.",
+      "source_ref": "Livre p. 20"
     }
   ]
 }

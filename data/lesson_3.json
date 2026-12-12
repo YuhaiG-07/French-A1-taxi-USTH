@@ -372,6 +372,147 @@
       "visual_svg_key": "num_69",
       "visual_topic": "nombres_contact",
       "image_url": null
+    },
+    {
+      "id": "L3_voc_25",
+      "term_fr": "une rue",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "con phố / đường phố",
+      "ipa": "/yn ʁy/",
+      "example_fr": "J'habite 35, rue Notre-Dame.",
+      "example_vi": "Tôi sống ở số 35, phố Notre-Dame.",
+      "visual_svg_key": "rue",
+      "visual_topic": "nombres_contact",
+      "image_url": null,
+      "source_ref": "Livre p. 18"
+    },
+    {
+      "id": "L3_voc_26",
+      "term_fr": "un club",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "câu lạc bộ (vd: Club Océan)",
+      "ipa": "/œ̃ klœb/",
+      "example_fr": "Bienvenue au club Océan !",
+      "example_vi": "Chào mừng đến câu lạc bộ Océan!",
+      "visual_svg_key": "club",
+      "visual_topic": "nombres_contact",
+      "image_url": null,
+      "source_ref": "Livre p. 14"
+    },
+    {
+      "id": "L3_voc_27",
+      "term_fr": "un bar",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "quán bar / quán nước",
+      "ipa": "/œ̃ baʁ/",
+      "example_fr": "Émilie est serveuse dans un bar.",
+      "example_vi": "Émilie làm phục vụ trong một quán nước.",
+      "visual_svg_key": "bar",
+      "visual_topic": "nombres_contact",
+      "image_url": null,
+      "source_ref": "Livre p. 20"
+    },
+    {
+      "id": "L3_voc_28",
+      "term_fr": "maintenant",
+      "article": null,
+      "gender": null,
+      "pos": "adv",
+      "meaning_vi": "bây giờ, hiện tại",
+      "ipa": "/mɛ̃t.nɑ̃/",
+      "example_fr": "J'habite à Montréal maintenant.",
+      "example_vi": "Hiện tại tôi sống ở Montréal.",
+      "source_ref": "Livre p. 18"
+    },
+    {
+      "id": "L3_voc_29",
+      "term_fr": "trente",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 30",
+      "ipa": "/tʁɑ̃t/",
+      "example_fr": "Elle a trente ans.",
+      "example_vi": "Cô ấy 30 tuổi.",
+      "visual_svg_key": "num_30",
+      "visual_topic": "nombres_contact",
+      "image_url": null,
+      "source_ref": "Livre p. 19"
+    },
+    {
+      "id": "L3_voc_30",
+      "term_fr": "quarante",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 40",
+      "ipa": "/ka.ʁɑ̃t/",
+      "example_fr": "Numéro quarante-deux.",
+      "example_vi": "Số bốn mươi hai.",
+      "visual_svg_key": "num_40",
+      "visual_topic": "nombres_contact",
+      "image_url": null,
+      "source_ref": "Livre p. 19"
+    },
+    {
+      "id": "L3_voc_31",
+      "term_fr": "cinquante",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 50",
+      "ipa": "/sɛ̃.kɑ̃t/",
+      "example_fr": "Cinquante et un.",
+      "example_vi": "Năm mươi mốt.",
+      "visual_svg_key": "num_50",
+      "visual_topic": "nombres_contact",
+      "image_url": null,
+      "source_ref": "Livre p. 19"
+    },
+    {
+      "id": "L3_voc_32",
+      "term_fr": "soixante",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 60",
+      "ipa": "/swa.sɑ̃t/",
+      "example_fr": "Il a soixante ans.",
+      "example_vi": "Ông ấy 60 tuổi.",
+      "visual_svg_key": "num_60",
+      "visual_topic": "nombres_contact",
+      "image_url": null,
+      "source_ref": "Livre p. 19"
+    },
+    {
+      "id": "L3_voc_33",
+      "term_fr": "Quel âge avez-vous ?",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "Bạn / Ông bà bao nhiêu tuổi?",
+      "ipa": "/kɛl aʒ a.ve vu/",
+      "example_fr": "Quel âge avez-vous ? — J'ai 24 ans.",
+      "example_vi": "Bạn bao nhiêu tuổi? — Tôi 24 tuổi.",
+      "source_ref": "Livre p. 19"
+    },
+    {
+      "id": "L3_voc_34",
+      "term_fr": "ne... pas",
+      "article": null,
+      "gender": null,
+      "pos": "adv",
+      "meaning_vi": "không (cấu trúc phủ định kẹp quanh động từ)",
+      "ipa": "/nə pa/",
+      "example_fr": "Je n'ai pas d'adresse à Paris.",
+      "example_vi": "Tôi không có địa chỉ ở Paris.",
+      "source_ref": "Leçon 0, 3 & 6"
     }
   ],
   "grammar_points": [
@@ -442,7 +583,7 @@
       "id": "L3_gr_04",
       "title_fr": "L'interrogatif « Quel / Quelle » et le registre Tu / Vous",
       "title_vi": "Từ hỏi « Quel / Quelle » và phân biệt xưng hô Tu / Vous",
-      "rule_vi": "Dùng 'Quel' trước danh từ giống đực (Quel est votre nom / âge / numéro ?) và 'Quelle' trước danh từ giống cái (Quelle est ton adresse ?). Khi giao tiếp, phải nhất quán: dùng 'Tu / Salut / ton / ta / Et toi ?' cho bạn bè, người thân; dùng 'Vous / Bonjour monsieur-madame / votre / Et vous ?' cho người lạ, lễ tân, cấp trên.",
+      "rule_vi": "Dùng 'Quel' trước danh từ giống đực (Quel est votre nom / âge / numéro ?) và 'Quelle' trước danh từ giống cái (Quelle est ton adresse ?). Khi giao tiếp, phải nhất quán: dùng 'Tu / Salut / ton / ta / Et toi ?' cho bạn bè, người thân; dùng 'Vous / Bonjour monsieur-madame / votre / Et vous ?' cho người lạ, lễ tân, cấp trên.\n• Bảng đầy đủ 4 dạng hợp giống/số: quel (đực ít), quelle (cái ít), quels (đực nhiều), quelles (cái nhiều) — cả 4 đều đọc là [kɛl].",
       "common_trap_vi": "Hỏi 'Quel est votre adresse ?' (sai giống, phải là Quelle) hoặc trộn 'Bonjour monsieur, tu vas bien ?' trong cùng một câu.",
       "examples": [
         {
@@ -477,6 +618,27 @@
         {
           "fr": "01 42 35 61 18 : zéro un, quarante-deux, trente-cinq, soixante et un, dix-huit.",
           "vi": "Cách đọc số điện thoại kiểu Pháp theo từng cặp hai số."
+        }
+      ]
+    },
+    {
+      "id": "L3_gr_06",
+      "title_fr": "La négation simple : ne... pas / n'... pas",
+      "title_vi": "Câu phủ định cơ bản ne... pas (và n'... pas trước nguyên âm)",
+      "rule_vi": "• Công thức: Chủ ngữ + ne (n') + động từ chia + pas + phần còn lại.\n• Trước động từ bắt đầu bằng nguyên âm hoặc h câm (ai, as, a, est, habite, aime…), « ne » rút gọn thành « n' ».\n• Ví dụ trong L3–L4: Je ne comprends pas. / Je n'ai pas d'adresse. / Je n'aime pas le football.",
+      "common_trap_vi": "Quên rút gọn *Je ne ai pas hoặc đặt « pas » sai chỗ trước động từ. Nhớ kẹp « ne... pas » hai bên động từ chia.",
+      "examples": [
+        {
+          "fr": "Je ne comprends pas.",
+          "vi": "Tôi không hiểu."
+        },
+        {
+          "fr": "Il n'habite pas à Paris.",
+          "vi": "Anh ấy không sống ở Paris."
+        },
+        {
+          "fr": "Je n'aime pas le football.",
+          "vi": "Tôi không thích bóng đá."
         }
       ]
     }
@@ -968,6 +1130,76 @@
       ],
       "explanation_vi": "Theo Livre de l'élève — Leçon 3 (trang 19, Bingo): số 48 viết là 'quarante-huit' (có dấu gạch nối '-').",
       "source_ref": "Livre L3 - p.19"
+    },
+    {
+      "id": "L3_ex_29",
+      "lesson": 3,
+      "skill_tag": "negation_article_de",
+      "type": "transform",
+      "difficulty": "medium",
+      "prompt_fr": "Mettez à la forme négative : J'ai une adresse à Genève.",
+      "prompt_vi": "Chuyển câu sau sang thể phủ định (lưu ý rút gọn n' và đổi une → d'):",
+      "answer": "Je n'ai pas d'adresse à Genève.",
+      "accepted_variants": [
+        "Je n'ai pas d'adresse à Genève"
+      ],
+      "explanation_vi": "Động từ « ai » bắt đầu bằng nguyên âm nên dùng « n'... pas », và « une adresse » đổi thành « d'adresse ».",
+      "source_ref": "Leçon 3 / Leçon 6"
+    },
+    {
+      "id": "L3_ex_30",
+      "lesson": 3,
+      "skill_tag": "gender_agreement",
+      "type": "mcq",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Complétez : ___ sont vos coordonnées et ___ est votre âge ?",
+      "prompt_vi": "Chọn cặp từ hỏi « Quel / Quelles » hợp giống và số:",
+      "options": [
+        "Quelles / quel",
+        "Quels / quelle",
+        "Quelle / quel",
+        "Quels / quel"
+      ],
+      "answer": "Quelles / quel",
+      "explanation_vi": "« les coordonnées » (tọa độ / thông tin liên lạc — giống cái số nhiều) → Quelles ; « un âge » (đực ít) → quel.",
+      "source_ref": "Livre p. 14, 18"
+    },
+    {
+      "id": "L3_ex_31",
+      "lesson": 3,
+      "skill_tag": "reading_dialogue",
+      "type": "question_formulation",
+      "difficulty": "easy",
+      "given_answer_fr": "Il a vingt-cinq ans.",
+      "prompt_fr": "Posez la question sur l'âge de Paul.",
+      "prompt_vi": "Cho câu trả lời « Anh ấy 25 tuổi ». Hãy viết câu hỏi về tuổi của Paul bằng tiếng Pháp:",
+      "answer": "Quel âge a-t-il ?",
+      "accepted_variants": [
+        "Quel âge a-t-il ?",
+        "Il a quel âge ?",
+        "Quel âge il a ?",
+        "Quel âge a Paul ?",
+        "Paul a quel âge ?"
+      ],
+      "explanation_vi": "Dùng động từ « avoir »: « Il a quel âge ? » hoặc « Quel âge a-t-il ? ».",
+      "source_ref": "Livre p. 19"
+    },
+    {
+      "id": "L3_ex_32",
+      "lesson": 3,
+      "skill_tag": "numbers_1_69",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Cahier L3 (Ex.8A) : « zéro un, quarante-quatre, soixante et un, douze, vingt-sept » → Écrivez en chiffres.",
+      "prompt_vi": "Viết bằng chữ số dãy số điện thoại trên (Cahier L3):",
+      "answer": "01 44 61 12 27",
+      "accepted_variants": [
+        "01 44 61 12 27",
+        "0144611227",
+        "01.44.61.12.27"
+      ],
+      "explanation_vi": "zéro un (01) · quarante-quatre (44) · soixante et un (61) · douze (12) · vingt-sept (27).",
+      "source_ref": "Cahier L3 p. 9 Ex.8A"
     }
   ]
 }

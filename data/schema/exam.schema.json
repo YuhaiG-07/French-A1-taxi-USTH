@@ -58,10 +58,11 @@
           "section_id": {
             "type": "string",
             "enum": [
-              "comprehension_ecrits",
+              "comprehension_orale",
               "grammaire_conjugaison",
-              "vocabulaire_communication",
-              "production_ecrite"
+              "comprehension_ecrits",
+              "production_ecrite_questions",
+              "production_ecrite_bio"
             ]
           },
           "name_fr": {
@@ -76,6 +77,44 @@
           },
           "section_instruction_vi": {
             "type": "string"
+          },
+          "listening_passages": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "title_fr",
+                "title_vi",
+                "max_plays",
+                "dialogue_lines",
+                "transcript_fr",
+                "transcript_vi"
+              ],
+              "properties": {
+                "id": { "type": "string" },
+                "title_fr": { "type": "string" },
+                "title_vi": { "type": "string" },
+                "max_plays": { "type": "integer", "const": 3 },
+                "audio_src": { "type": ["string", "null"] },
+                "source_ref": { "type": "string" },
+                "dialogue_lines": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "type": "object",
+                    "required": ["speaker", "voice_gender", "text_fr"],
+                    "properties": {
+                      "speaker": { "type": "string" },
+                      "voice_gender": { "type": "string", "enum": ["f", "m"] },
+                      "text_fr": { "type": "string" }
+                    }
+                  }
+                },
+                "transcript_fr": { "type": "string" },
+                "transcript_vi": { "type": "string" }
+              }
+            }
           },
           "reading_passage_fr": {
             "type": "string"
@@ -122,9 +161,17 @@
                     "transform",
                     "true_false",
                     "accent_fix",
-                    "short_writing"
+                    "short_writing",
+                    "question_formulation",
+                    "bio_writing"
                   ]
                 },
+                "passage_ref": { "type": "string" },
+                "visual_scene": { "type": "object" },
+                "given_answer_fr": { "type": "string" },
+                "profile_card": { "type": "object" },
+                "auto_check": { "type": "object" },
+                "model_answer_fr": { "type": "string" },
                 "prompt_fr": {
                   "type": "string"
                 },

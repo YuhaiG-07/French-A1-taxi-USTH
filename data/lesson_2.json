@@ -362,6 +362,225 @@
       "visual_svg_key": "pays_italie",
       "visual_topic": "pays_nationalites",
       "image_url": null
+    },
+    {
+      "id": "L2_voc_25",
+      "term_fr": "un médecin",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "bác sĩ (thường dùng dạng giống đực)",
+      "ipa": "/œ̃ med.sɛ̃/",
+      "example_fr": "Il est médecin à Paris.",
+      "example_vi": "Anh ấy là bác sĩ ở Paris.",
+      "visual_svg_key": "medecin",
+      "visual_topic": "professions",
+      "image_url": null,
+      "source_ref": "Leçon 2–3 (nghề nghiệp)"
+    },
+    {
+      "id": "L2_voc_26",
+      "term_fr": "un journaliste",
+      "article": "un",
+      "gender": "m/f",
+      "pos": "noun",
+      "meaning_vi": "nhà báo / phóng viên (đực/cái viết giống nhau)",
+      "ipa": "/œ̃ ʒuʁ.na.list/",
+      "example_fr": "Elle est journaliste à Montréal.",
+      "example_vi": "Cô ấy là nhà báo ở Montréal.",
+      "visual_svg_key": "journaliste",
+      "visual_topic": "professions",
+      "image_url": null,
+      "source_ref": "Leçon 2 (bất biến -iste)"
+    },
+    {
+      "id": "L2_voc_27",
+      "term_fr": "un acteur / une actrice",
+      "article": "un",
+      "gender": "m/f",
+      "pos": "noun",
+      "meaning_vi": "diễn viên (nam -teur / nữ -trice)",
+      "ipa": "/œ̃n ak.tœʁ/",
+      "example_fr": "C'est une actrice française.",
+      "example_vi": "Đó là một nữ diễn viên người Pháp.",
+      "visual_svg_key": "acteur",
+      "visual_topic": "professions",
+      "image_url": null,
+      "source_ref": "Leçon 2 (-teur/-trice)"
+    },
+    {
+      "id": "L2_voc_28",
+      "term_fr": "un chanteur / une chanteuse",
+      "article": "un",
+      "gender": "m/f",
+      "pos": "noun",
+      "meaning_vi": "ca sĩ (nam -eur / nữ -euse)",
+      "ipa": "/œ̃ ʃɑ̃.tœʁ/",
+      "example_fr": "Il est chanteur et elle est chanteuse.",
+      "example_vi": "Anh ấy là ca sĩ và cô ấy cũng là ca sĩ.",
+      "visual_svg_key": "chanteur",
+      "visual_topic": "professions",
+      "image_url": null,
+      "source_ref": "Leçon 2 (-eur/-euse)"
+    },
+    {
+      "id": "L2_voc_29",
+      "term_fr": "un pharmacien / une pharmacienne",
+      "article": "un",
+      "gender": "m/f",
+      "pos": "noun",
+      "meaning_vi": "dược sĩ (nam -ien / nữ -ienne)",
+      "ipa": "/œ̃ faʁ.ma.sjɛ̃/",
+      "example_fr": "Ma sœur est pharmacienne.",
+      "example_vi": "Chị gái tôi là dược sĩ.",
+      "visual_svg_key": "pharmacien",
+      "visual_topic": "professions",
+      "image_url": null,
+      "source_ref": "Leçon 2 (-ien/-ienne)"
+    },
+    {
+      "id": "L2_voc_30",
+      "term_fr": "les États-Unis",
+      "article": "les",
+      "gender": "m.pl",
+      "pos": "noun",
+      "meaning_vi": "nước Mỹ / Hoa Kỳ (số nhiều → aux États-Unis)",
+      "ipa": "/le.z‿e.ta.z‿y.ni/",
+      "example_fr": "John habite aux États-Unis.",
+      "example_vi": "John sống ở Mỹ.",
+      "visual_svg_key": "pays_usa",
+      "visual_topic": "pays_nationalites",
+      "image_url": null,
+      "source_ref": "Cahier L1 p. 4 (l'Américain)"
+    },
+    {
+      "id": "L2_voc_31",
+      "term_fr": "le Canada",
+      "article": "le",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "nước Canada (giống đực → au Canada)",
+      "ipa": "/lə ka.na.da/",
+      "example_fr": "David habite à Montréal, au Canada.",
+      "example_vi": "David sống ở Montréal, nước Canada.",
+      "visual_svg_key": "pays_canada",
+      "visual_topic": "pays_nationalites",
+      "image_url": null,
+      "source_ref": "Livre p. 18"
+    },
+    {
+      "id": "L2_voc_32",
+      "term_fr": "le Mexique",
+      "article": "le",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "nước Mexico (ngoại lệ tận cùng -e nhưng giống đực → au Mexique)",
+      "ipa": "/lə mɛk.sik/",
+      "example_fr": "Puebla est au Mexique.",
+      "example_vi": "Thành phố Puebla ở nước Mexico.",
+      "visual_svg_key": "pays_mexique",
+      "visual_topic": "pays_nationalites",
+      "image_url": null,
+      "source_ref": "Cahier p. 7 Ex.5"
+    },
+    {
+      "id": "L2_voc_33",
+      "term_fr": "la Belgique",
+      "article": "la",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "nước Bỉ (giống cái → en Belgique)",
+      "ipa": "/la bɛl.ʒik/",
+      "example_fr": "Anna habite à Bruxelles, en Belgique.",
+      "example_vi": "Anna sống ở Bruxelles, nước Bỉ.",
+      "visual_svg_key": "pays_belgique",
+      "visual_topic": "pays_nationalites",
+      "image_url": null,
+      "source_ref": "Livre p. 17"
+    },
+    {
+      "id": "L2_voc_34",
+      "term_fr": "la Suisse",
+      "article": "la",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "nước Thụy Sĩ (giống cái → en Suisse)",
+      "ipa": "/la sɥis/",
+      "example_fr": "Genève est en Suisse.",
+      "example_vi": "Genève ở nước Thụy Sĩ.",
+      "visual_svg_key": "pays_suisse",
+      "visual_topic": "pays_nationalites",
+      "image_url": null,
+      "source_ref": "Livre p. 16"
+    },
+    {
+      "id": "L2_voc_35",
+      "term_fr": "l'Espagne",
+      "article": "l'",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "nước Tây Ban Nha (nguyên âm → en Espagne)",
+      "ipa": "/lɛs.paɲ/",
+      "example_fr": "Madrid est en Espagne.",
+      "example_vi": "Madrid ở Tây Ban Nha.",
+      "visual_svg_key": "pays_espagne",
+      "visual_topic": "pays_nationalites",
+      "image_url": null,
+      "source_ref": "Livre p. 17"
+    },
+    {
+      "id": "L2_voc_36",
+      "term_fr": "l'Allemagne",
+      "article": "l'",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "nước Đức (nguyên âm → en Allemagne)",
+      "ipa": "/lal.maɲ/",
+      "example_fr": "Il habite en Allemagne.",
+      "example_vi": "Anh ấy sống ở Đức.",
+      "visual_svg_key": "pays_allemagne",
+      "visual_topic": "pays_nationalites",
+      "image_url": null,
+      "source_ref": "Cahier p. 7 Ex.5"
+    },
+    {
+      "id": "L2_voc_37",
+      "term_fr": "russe",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "(thuộc) Nga / người Nga (bất biến -e)",
+      "ipa": "/ʁys/",
+      "example_fr": "Il est russe, elle est russe aussi.",
+      "example_vi": "Anh ấy là người Nga, cô ấy cũng là người Nga.",
+      "visual_svg_key": "flag_russie",
+      "visual_topic": "pays_nationalites",
+      "image_url": null,
+      "source_ref": "Unité 1"
+    },
+    {
+      "id": "L2_voc_38",
+      "term_fr": "Vous êtes d'où ?",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "Ông/Bà từ đâu đến? (hỏi quê quán)",
+      "ipa": "/vu.z‿ɛt du/",
+      "example_fr": "Vous êtes d'où ? — Je suis de Rome.",
+      "example_vi": "Ông từ đâu đến? — Tôi đến từ Rome.",
+      "source_ref": "Leçon 2 (giao tiếp)"
+    },
+    {
+      "id": "L2_voc_39",
+      "term_fr": "Quelle est votre nationalité ?",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "Quốc tịch của bạn là gì?",
+      "ipa": "/kɛl ɛ vɔtʁ na.sjɔ.na.li.te/",
+      "example_fr": "Quelle est votre nationalité ? — Je suis japonais.",
+      "example_vi": "Quốc tịch của bạn là gì? — Tôi là người Nhật.",
+      "source_ref": "Leçon 2 (giao tiếp)"
     }
   ],
   "grammar_points": [
@@ -390,7 +609,7 @@
       "id": "L2_gr_02",
       "title_fr": "Le féminin des noms de professions",
       "title_vi": "Giống đực và giống cái của danh từ nghề nghiệp",
-      "rule_vi": "1) Quy tắc chung: thêm '-e' (un assistant → une assistante, un étudiant → une étudiante). 2) Đuôi '-teur' đổi thành '-trice' (un directeur → une directrice). 3) Đuôi '-e' giữ nguyên cả 2 giống, chỉ đổi mạo từ (le/la secrétaire, le/la dentiste, le/la photographe). 4) Danh từ 'le professeur' luôn dùng dạng giống đực trong L2. Lưu ý: khi nói nghề nghiệp trực tiếp sau 'être', không dùng mạo từ (Elle est photographe).",
+      "rule_vi": "1) Quy tắc chung: thêm '-e' (un assistant → une assistante, un étudiant → une étudiante). 2) Đuôi '-teur' đổi thành '-trice' (un directeur → une directrice). 3) Đuôi '-e' giữ nguyên cả 2 giống, chỉ đổi mạo từ (le/la secrétaire, le/la dentiste, le/la photographe). 4) Danh từ 'le professeur' luôn dùng dạng giống đực trong L2. Lưu ý: khi nói nghề nghiệp trực tiếp sau 'être', không dùng mạo từ (Elle est photographe).\n• Nhóm nghề tận cùng -e giữ nguyên giống: un/une secrétaire, dentiste, photographe, journaliste.\n• Nhóm giữ dạng đực: professeur, médecin.\n• Đuôi đặc biệt: -eur → -euse (chanteur/chanteuse, serveur/serveuse), -teur → -trice (directeur/directrice, acteur/actrice), -ien → -ienne (pharmacien/pharmacienne).\n• QUY TẮC VÀNG: Giới thiệu nghề với « Il/Elle est… » KHÔNG dùng mạo từ (Il est journaliste ≠ C'est un journaliste).",
       "common_trap_vi": "Thêm mạo từ sau động từ 'être' khi nói nghề nghiệp (*Il est un dentiste* là sai; phải nói *Il est dentiste* hoặc *C'est un dentiste*).",
       "examples": [
         {
@@ -411,7 +630,7 @@
       "id": "L2_gr_03",
       "title_fr": "Les prépositions avec les pays et les villes : en, au, à",
       "title_vi": "Giới từ đi với tên quốc gia và thành phố: en, au, à",
-      "rule_vi": "• Dùng 'à' trước tên thành phố (à Paris, à Tokyo, à Bruxelles, à Genève, à Rome). • Dùng 'en' trước tên quốc gia giống cái (thường kết thúc bằng -e: en France, en Belgique, en Suisse, en Chine, en Pologne) hoặc quốc gia bắt đầu bằng nguyên âm (en Italie, en Espagne, en Allemagne, en Autriche). • Dùng 'au' trước tên quốc gia giống đực bắt đầu bằng phụ âm (au Japon, au Canada, au Mexique, au Portugal, au Sénégal, au Brésil).",
+      "rule_vi": "• Dùng 'à' trước tên thành phố (à Paris, à Tokyo, à Bruxelles, à Genève, à Rome). • Dùng 'en' trước tên quốc gia giống cái (thường kết thúc bằng -e: en France, en Belgique, en Suisse, en Chine, en Pologne) hoặc quốc gia bắt đầu bằng nguyên âm (en Italie, en Espagne, en Allemagne, en Autriche). • Dùng 'au' trước tên quốc gia giống đực bắt đầu bằng phụ âm (au Japon, au Canada, au Mexique, au Portugal, au Sénégal, au Brésil).\n• Bổ sung bắt buộc: « aux » + quốc gia số nhiều (aux États-Unis). Hỏi quê quán: « Vous êtes d'où ? » / « Quelle est votre nationalité ? ».",
       "common_trap_vi": "'le Mexique' kết thúc bằng -e nhưng là giống đực nên phải dùng 'au Mexique' (không dùng 'en Mexique'). Ngược lại 'en Italie / en Espagne' luôn dùng 'en'.",
       "examples": [
         {
@@ -425,6 +644,10 @@
         {
           "fr": "Carlos habite au Mexique et Sofia habite en Italie.",
           "vi": "Carlos sống ở Mexico và Sofia sống ở Ý."
+        },
+        {
+          "fr": "Bill habite à New York, aux États-Unis.",
+          "vi": "Bill sống ở New York, nước Mỹ. (số nhiều → aux)"
         }
       ]
     },
@@ -928,6 +1151,77 @@
       ],
       "explanation_vi": "Theo Livre de l'élève — Leçon 2 (trang 17, Ex.3): 'une carte de visite' (danh thiếp).",
       "source_ref": "Livre L2 - p.17"
+    },
+    {
+      "id": "L2_ex_29",
+      "lesson": 2,
+      "skill_tag": "article_choice",
+      "type": "mcq",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Choisissez la phrase 100 % correcte (attention à l'article devant la profession) :",
+      "prompt_vi": "Chọn câu giới thiệu nghề nghiệp đúng ngữ pháp tiếng Pháp (lưu ý mạo từ sau động từ être):",
+      "options": [
+        "Elle est journaliste et lui, c'est un photographe.",
+        "Elle est une journaliste et lui est un photographe.",
+        "C'est journaliste et il est un photographe.",
+        "Elle est la journaliste, il est un médecin."
+      ],
+      "answer": "Elle est journaliste et lui, c'est un photographe.",
+      "explanation_vi": "Quy tắc vàng: « Il/Elle est + nghề nghiệp » KHÔNG có mạo từ; còn « C'est un/une + nghề nghiệp » BẮT BUỘC có mạo từ.",
+      "source_ref": "Livre L2 p. 16"
+    },
+    {
+      "id": "L2_ex_30",
+      "lesson": 2,
+      "skill_tag": "country_preposition",
+      "type": "mcq",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Bill est américain : il habite ___ New York, ___ États-Unis. Et Maria habite ___ Mexico, ___ Mexique.",
+      "prompt_vi": "Chọn bộ giới từ đúng trước New York, États-Unis (số nhiều), Mexico và Mexique (đực):",
+      "options": [
+        "à / aux / à / au",
+        "à / en / à / en",
+        "en / aux / à / au",
+        "à / aux / au / au"
+      ],
+      "answer": "à / aux / à / au",
+      "explanation_vi": "Thành phố dùng « à »; « les États-Unis » (số nhiều) dùng « aux »; « le Mexique » (giống đực ngoại lệ tận cùng -e) dùng « au ».",
+      "source_ref": "Cahier L1 p. 4 & L2 p. 7"
+    },
+    {
+      "id": "L2_ex_31",
+      "lesson": 2,
+      "skill_tag": "gender_agreement",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt_fr": "Complétez au féminin : Mon père est acteur et chanteur. Ma mère est ___ et ___.",
+      "prompt_vi": "Đổi 2 danh từ nghề nghiệp sang giống cái (ngăn cách bằng dấu phẩy):",
+      "answer": "actrice, chanteuse",
+      "accepted_variants": [
+        "actrice, chanteuse",
+        "actrice , chanteuse"
+      ],
+      "explanation_vi": "Quy tắc đổi giống cái: -teur → -trice (actrice) ; -eur → -euse (chanteuse).",
+      "source_ref": "Leçon 2 (nghề nghiệp)"
+    },
+    {
+      "id": "L2_ex_32",
+      "lesson": 2,
+      "skill_tag": "reading_dialogue",
+      "type": "question_formulation",
+      "difficulty": "medium",
+      "given_answer_fr": "Je suis japonaise, de Tokyo.",
+      "prompt_fr": "Posez une question sur la nationalité (forme polie).",
+      "prompt_vi": "Cho câu trả lời về quốc tịch trên. Hãy viết câu hỏi tiếng Pháp lịch sự tương ứng:",
+      "answer": "Quelle est votre nationalité ?",
+      "accepted_variants": [
+        "Quelle est votre nationalité ?",
+        "Vous êtes de quelle nationalité ?",
+        "Vous êtes japonaise ?",
+        "Vous êtes d'où ?"
+      ],
+      "explanation_vi": "Câu hỏi chuẩn trong Leçon 2: « Quelle est votre nationalité ? » hoặc « Vous êtes d'où ? ».",
+      "source_ref": "Leçon 2"
     }
   ]
 }

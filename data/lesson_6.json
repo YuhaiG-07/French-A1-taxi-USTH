@@ -412,6 +412,138 @@
       "example_fr": "Le pantalon est de quelle couleur ? — Il est noir.",
       "example_vi": "Chiếc quần dài màu gì? — Nó màu đen.",
       "source_ref": "Livre L6"
+    },
+    {
+      "id": "L6_voc_26",
+      "term_fr": "mince",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "gầy, mảnh khảnh (đực và cái giống nhau)",
+      "ipa": "/mɛ̃s/",
+      "example_fr": "Il est grand et mince.",
+      "example_vi": "Anh ấy cao và gầy.",
+      "visual_svg_key": "app_mince",
+      "visual_topic": "apparence",
+      "image_url": null,
+      "source_ref": "Leçon 6 (miêu tả ngoại hình)"
+    },
+    {
+      "id": "L6_voc_27",
+      "term_fr": "gros / grosse",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "mập, béo (giống cái gấp đôi s: grosse)",
+      "ipa": "/ɡʁo/",
+      "example_fr": "Mon chat est gros.",
+      "example_vi": "Con mèo của tôi béo.",
+      "visual_svg_key": "app_gros",
+      "visual_topic": "apparence",
+      "image_url": null,
+      "source_ref": "Leçon 6 (miêu tả ngoại hình)"
+    },
+    {
+      "id": "L6_voc_28",
+      "term_fr": "châtain",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "tóc màu hạt dẻ (thường bất biến ở số ít)",
+      "ipa": "/ʃa.tɛ̃/",
+      "example_fr": "Elle a les cheveux châtain.",
+      "example_vi": "Cô ấy tóc màu hạt dẻ.",
+      "visual_svg_key": "app_chatain",
+      "visual_topic": "apparence",
+      "image_url": null,
+      "source_ref": "Leçon 6 (tóc)"
+    },
+    {
+      "id": "L6_voc_29",
+      "term_fr": "roux / rousse",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "tóc màu hung đỏ (đực roux / cái rousse)",
+      "ipa": "/ʁu/",
+      "example_fr": "Elle est petite et rousse.",
+      "example_vi": "Cô ấy thấp và tóc hung đỏ.",
+      "visual_svg_key": "app_roux",
+      "visual_topic": "apparence",
+      "image_url": null,
+      "source_ref": "Leçon 6 (tóc)"
+    },
+    {
+      "id": "L6_voc_30",
+      "term_fr": "les yeux",
+      "article": "les",
+      "gender": "m.pl",
+      "pos": "noun",
+      "meaning_vi": "đôi mắt (luôn dùng số nhiều giống đực)",
+      "ipa": "/le.z‿jø/",
+      "example_fr": "Elle a les yeux bleus.",
+      "example_vi": "Cô ấy có đôi mắt xanh dương.",
+      "visual_svg_key": "yeux",
+      "visual_topic": "apparence",
+      "image_url": null,
+      "source_ref": "Leçon 6 (miêu tả)"
+    },
+    {
+      "id": "L6_voc_31",
+      "term_fr": "gris / grise",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "màu xám (cái: grise, đực nhiều giữ nguyên: gris)",
+      "ipa": "/ɡʁi/",
+      "example_fr": "Il porte un pantalon gris et une veste grise.",
+      "example_vi": "Anh ấy mặc quần xám và áo vest xám.",
+      "visual_svg_key": "col_gris",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null,
+      "source_ref": "Vocabulaire thématique p. 110"
+    },
+    {
+      "id": "L6_voc_32",
+      "term_fr": "marron",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "màu nâu (ĐẶC BIỆT BẤT BIẾN: không thêm -e, -s)",
+      "ipa": "/ma.ʁɔ̃/",
+      "example_fr": "Elle a des chaussures marron et les yeux marron.",
+      "example_vi": "Cô ấy đi giày nâu và có đôi mắt nâu.",
+      "visual_svg_key": "col_marron",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null,
+      "source_ref": "Leçon 6 (ngoại lệ màu sắc)"
+    },
+    {
+      "id": "L6_voc_33",
+      "term_fr": "orange",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "màu cam (ĐẶC BIỆT BẤT BIẾN: không thêm -s)",
+      "ipa": "/ɔ.ʁɑ̃ʒ/",
+      "example_fr": "Ce sont des robes orange.",
+      "example_vi": "Đó là những chiếc váy màu cam.",
+      "visual_svg_key": "col_orange",
+      "visual_topic": "vetements_couleurs",
+      "image_url": null,
+      "source_ref": "Leçon 6 (ngoại lệ màu sắc)"
+    },
+    {
+      "id": "L6_voc_34",
+      "term_fr": "une couleur",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "màu sắc (de quelle couleur)",
+      "ipa": "/yn ku.lœʁ/",
+      "example_fr": "Le jean est de quelle couleur ?",
+      "example_vi": "Chiếc quần jean màu gì?",
+      "source_ref": "Livre p. 26"
     }
   ],
   "grammar_points": [
@@ -440,7 +572,7 @@
       "id": "L6_gr_02",
       "title_fr": "L'accord des adjectifs (apparence et couleurs)",
       "title_vi": "Hợp giống và số của tính từ (ngoại hình & màu sắc)",
-      "rule_vi": "Tính từ tiếng Pháp đứng sau danh từ và phải hợp giống (đực/cái) và số (ít/nhiều) với danh từ đó: • Quy tắc chung: +e (cái), +s (nhiều), +es (cái nhiều): vert / verte / verts / vertes; noir / noire / noirs / noires; bleu / bleue / bleus / bleues; grand / grande / grands / grandes; blond / blonde / blonds / blondes. • Ngoại lệ 'blanc': blanc / blanche / blancs / blanches. • Bất biến về giống (tận cùng sẵn -e): rouge / rouges; jaune / jaunes.",
+      "rule_vi": "Tính từ tiếng Pháp đứng sau danh từ và phải hợp giống (đực/cái) và số (ít/nhiều) với danh từ đó: • Quy tắc chung: +e (cái), +s (nhiều), +es (cái nhiều): vert / verte / verts / vertes; noir / noire / noirs / noires; bleu / bleue / bleus / bleues; grand / grande / grands / grandes; blond / blonde / blonds / blondes. • Ngoại lệ 'blanc': blanc / blanche / blancs / blanches. • Bất biến về giống (tận cùng sẵn -e): rouge / rouges; jaune / jaunes.\n• ĐẶC BIỆT BẤT BIẾN: Hai tính từ màu « marron » (nâu) và « orange » (cam) KHÔNG BAO GIỜ thêm -e hay -s (des yeux marron, des chaussures marron, des robes orange).\n• Ngoại hình bổ sung: mince (gầy, bất biến), gros/grosse (béo), châtain (hạt dẻ), roux/rousse (tóc hung), gris/grise (xám).\n• Vị trí: tính từ miêu tả ngoại hình & màu sắc thường đứng SAU danh từ (un pantalon bleu, des yeux verts).",
       "common_trap_vi": "Quên rằng 'chaussures', 'baskets', 'lunettes' là danh từ GIỐNG CÁI SỐ NHIỀU nên tính từ đi kèm phải ở dạng -es / -ches: 'des chaussures noires', 'des lunettes blanches'.",
       "examples": [
         {
@@ -538,7 +670,13 @@
       ],
       "answer": "de",
       "explanation_vi": "Sau động từ thường ở thể phủ định ('n'a pas'), mạo từ không xác định 'des' bắt buộc đổi thành 'de'.",
-      "source_ref": "Cahier L6"
+      "source_ref": "Cahier L6",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "lunettes",
+        "color": "noir",
+        "caption_vi": "Minh họa cặp kính mắt"
+      }
     },
     {
       "id": "L6_ex_02",
@@ -556,7 +694,14 @@
       ],
       "answer": "blanches",
       "explanation_vi": "'des baskets' là danh từ giống cái số nhiều → tính từ 'blanc' đổi thành 'blanche' (cái ít) → 'blanches' (cái nhiều).",
-      "source_ref": "Cahier L6"
+      "source_ref": "Cahier L6",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "baskets",
+        "color": "blanc",
+        "plural": true,
+        "caption_vi": "Minh họa đôi giày thể thao màu trắng"
+      }
     },
     {
       "id": "L6_ex_03",
@@ -574,7 +719,16 @@
       ],
       "answer": "verte / noires",
       "explanation_vi": "'une robe' (cái ít) → 'verte'; 'des chaussures' (cái nhiều) → 'noires'.",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "robe",
+        "color": "vert",
+        "item2": "chaussures",
+        "color2": "noir",
+        "plural2": true,
+        "caption_vi": "Minh họa váy xanh lá và giày đen"
+      }
     },
     {
       "id": "L6_ex_04",
@@ -592,7 +746,13 @@
       ],
       "answer": "lui",
       "explanation_vi": "Sau giới từ 'à' khi chỉ người nam (Paul) dùng đại từ nhấn mạnh 'lui' (il est à lui).",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "blouson",
+        "color": "bleu",
+        "caption_vi": "Minh họa chiếc áo blouson màu xanh dương"
+      }
     },
     {
       "id": "L6_ex_05",
@@ -610,7 +770,14 @@
       ],
       "answer": "ont",
       "explanation_vi": "Pierre et Lucas = ils → động từ 'avoir' chia là 'ont' (họ có/mặc áo phông vàng).",
-      "source_ref": "Livre L6"
+      "source_ref": "Livre L6",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "tee-shirt",
+        "color": "jaune",
+        "plural": true,
+        "caption_vi": "Minh họa áo phông màu vàng"
+      }
     },
     {
       "id": "L6_ex_06",
@@ -625,7 +792,13 @@
         "Ils ne portent pas de lunettes"
       ],
       "explanation_vi": "Kẹp 'ne... pas' quanh động từ 'portent', và đổi 'des' thành 'de'.",
-      "source_ref": "Cahier L6 - Ex.7"
+      "source_ref": "Cahier L6 - Ex.7",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "lunettes",
+        "color": "noir",
+        "caption_vi": "Minh họa cặp kính mắt"
+      }
     },
     {
       "id": "L6_ex_07",
@@ -640,7 +813,13 @@
         "Je n'ai pas de veste verte"
       ],
       "explanation_vi": "Trước nguyên âm 'ai', 'ne' rút gọn thành 'n'' (Je n'ai pas), và 'une' đổi thành 'de'.",
-      "source_ref": "Cahier L6"
+      "source_ref": "Cahier L6",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "veste",
+        "color": "vert",
+        "caption_vi": "Minh họa chiếc áo vest màu xanh lá"
+      }
     },
     {
       "id": "L6_ex_08",
@@ -655,7 +834,15 @@
         "Ils ont des manteaux noirs et des chapeaux blancs"
       ],
       "explanation_vi": "Il a → Ils ont ; un manteau noir → des manteaux noirs (-eau thêm x) ; un chapeau blanc → des chapeaux blancs.",
-      "source_ref": "Cahier L6"
+      "source_ref": "Cahier L6",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "manteau",
+        "color": "noir",
+        "item2": "chapeau",
+        "color2": "blanc",
+        "caption_vi": "Minh họa áo măng tô đen và mũ trắng"
+      }
     },
     {
       "id": "L6_ex_09",
@@ -686,7 +873,15 @@
         "mes , tes"
       ],
       "explanation_vi": "Với vật sở hữu số nhiều: je → mes (mes lunettes) ; tu → tes (tes chaussures).",
-      "source_ref": "Cahier L6"
+      "source_ref": "Cahier L6",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "lunettes",
+        "color": "noir",
+        "item2": "chaussures",
+        "color2": "noir",
+        "caption_vi": "Minh họa kính và giày"
+      }
     },
     {
       "id": "L6_ex_11",
@@ -768,7 +963,21 @@
       ],
       "answer": "Marc : grand, blond, sans lunettes, blouson noir et jean bleu",
       "explanation_vi": "Chỉ có Marc thỏa mãn tất cả chi tiết: cao (grand), tóc vàng (blond), không đeo kính (n'a pas de lunettes), áo blouson đen và quần jean xanh.",
-      "source_ref": "Livre L6 - Portrait-robot"
+      "source_ref": "Livre L6 - Portrait-robot",
+      "visual_scene": {
+        "kind": "portrait",
+        "sex": "m",
+        "tall": true,
+        "hair": "blond",
+        "glasses": false,
+        "top": "blouson",
+        "topColor": "noir",
+        "bottom": "jean",
+        "bottomColor": "bleu",
+        "shoes": "baskets",
+        "shoeColor": "blanc",
+        "caption_vi": "Chân dung minh họa nhân vật nam"
+      }
     },
     {
       "id": "L6_ex_15",
@@ -792,7 +1001,14 @@
       "prompt_vi": "Đúng hay Sai? Câu « Ce ne sont pas de chaussures » viết đúng ngữ pháp với động từ 'être'.",
       "answer": false,
       "explanation_vi": "Sai (Faux). Ngoại lệ quan trọng: sau phủ định với động từ 'être', mạo từ 'des' KHÔNG đổi thành 'de'. Phải viết: 'Ce ne sont pas des chaussures.'",
-      "source_ref": "Cahier L6"
+      "source_ref": "Cahier L6",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "chaussures",
+        "color": "noir",
+        "plural": true,
+        "caption_vi": "Minh họa đôi giày (des chaussures)"
+      }
     },
     {
       "id": "L6_ex_17",
@@ -809,7 +1025,15 @@
         "Elle n'a pas de manteau bleu et pas de lunettes."
       ],
       "explanation_vi": "Sau phủ định 'n'a pas', cả 'un' (un manteau) và 'des' (des lunettes) đều phải đổi thành 'de'.",
-      "source_ref": "Cahier L6 - Ex.7"
+      "source_ref": "Cahier L6 - Ex.7",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "manteau",
+        "color": "bleu",
+        "item2": "lunettes",
+        "color2": "noir",
+        "caption_vi": "Minh họa áo măng tô xanh dương và kính"
+      }
     },
     {
       "id": "L6_ex_18",
@@ -825,7 +1049,15 @@
         "blanche , bleue , noires , vert"
       ],
       "explanation_vi": "chemise (cái ít) → blanche ; robe (cái ít) → bleue ; chaussures (cái nhiều) → noires ; sac (đực ít) → vert.",
-      "source_ref": "Livre & Cahier L6"
+      "source_ref": "Livre & Cahier L6",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "chemise",
+        "color": "blanc",
+        "item2": "robe",
+        "color2": "bleu",
+        "caption_vi": "Minh họa áo sơ mi trắng và váy xanh dương"
+      }
     },
     {
       "id": "L6_ex_19",
@@ -843,7 +1075,16 @@
       ],
       "answer": "Elle porte des chaussures marron et une veste orange.",
       "explanation_vi": "[Ví dụ bổ sung] Các màu xuất phát từ danh từ (marron, orange) luôn BẤT BIẾN (không thêm -e hay -s); trong khi blanc/vert/noir/bleu phải hợp giống và số.",
-      "source_ref": "Cahier L6 [Ví dụ bổ sung]"
+      "source_ref": "Cahier L6 [Ví dụ bổ sung]",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "chaussures",
+        "color": "marron",
+        "plural": true,
+        "item2": "sac",
+        "color2": "orange",
+        "caption_vi": "Minh họa giày màu nâu (marron) và túi màu cam (orange)"
+      }
     },
     {
       "id": "L6_ex_20",
@@ -878,7 +1119,21 @@
       ],
       "answer": "Claire : petite, blonde, lunettes, veste rouge, jean bleu, chaussures noires",
       "explanation_vi": "Khớp toàn bộ chi tiết: nữ thấp (petite), tóc vàng (blonde), đeo kính (porte des lunettes), áo vest đỏ, quần jean xanh và giày đen.",
-      "source_ref": "Livre L6 - Portrait-robot"
+      "source_ref": "Livre L6 - Portrait-robot",
+      "visual_scene": {
+        "kind": "portrait",
+        "sex": "f",
+        "tall": false,
+        "hair": "blond",
+        "glasses": true,
+        "top": "veste",
+        "topColor": "rouge",
+        "bottom": "jean",
+        "bottomColor": "bleu",
+        "shoes": "chaussures",
+        "shoeColor": "noir",
+        "caption_vi": "Chân dung minh họa nhân vật nữ"
+      }
     },
     {
       "id": "L6_ex_22",
@@ -895,7 +1150,14 @@
         "Elles ont des baskets rouges"
       ],
       "explanation_vi": "Theo Cahier d'exercices — Leçon 6 (trang 14, Ex.6): 'Leurs' tương ứng chủ ngữ 'Ils/Elles', chia 'avoir' là 'ont' và dùng 'des baskets rouges'.",
-      "source_ref": "Cahier L6 - p.14, Ex.6"
+      "source_ref": "Cahier L6 - p.14, Ex.6",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "baskets",
+        "color": "rouge",
+        "plural": true,
+        "caption_vi": "Minh họa đôi giày thể thao màu đỏ"
+      }
     },
     {
       "id": "L6_ex_23",
@@ -924,7 +1186,15 @@
         }
       ],
       "explanation_vi": "Theo Livre de l'élève — Leçon 6 (trang 27, Ex.4): luyện phản xạ đại từ nhấn mạnh (à moi, à elle) và phủ định với être ('ce ne sont pas tes baskets').",
-      "source_ref": "Livre L6 - p.27, Ex.4"
+      "source_ref": "Livre L6 - p.27, Ex.4",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "robe",
+        "color": "bleu",
+        "item2": "pull-over",
+        "color2": "jaune",
+        "caption_vi": "Minh họa váy xanh dương và áo len vàng"
+      }
     },
     {
       "id": "L6_ex_24",
@@ -1015,6 +1285,113 @@
       ],
       "explanation_vi": "Theo Livre de l'élève — Leçon 6 (trang 26): 'un blouson noir' (giống đực số ít).",
       "source_ref": "Livre L6 - p.26"
+    },
+    {
+      "id": "L6_ex_29",
+      "lesson": 6,
+      "skill_tag": "gender_agreement",
+      "type": "mcq",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Regardez le dessin. Complétez : Elle a des chaussures ___ et les yeux ___.",
+      "prompt_vi": "Nhìn hình minh họa và chọn dạng đúng của tính từ màu nâu (trường hợp ngoại lệ bất biến):",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "chaussures",
+        "color": "marron",
+        "plural": true,
+        "caption_vi": "Đôi giày màu nâu (marron)"
+      },
+      "options": [
+        "marron / marron",
+        "marrons / marrons",
+        "marronne / marronnes",
+        "marrone / marrons"
+      ],
+      "answer": "marron / marron",
+      "explanation_vi": "NGOẠI LỆ ĐẶC BIỆT: Tính từ « marron » (và « orange ») luôn bất biến — không thêm -e, không thêm -s ở mọi giống/số!",
+      "source_ref": "Leçon 6 (ngoại lệ màu sắc)"
+    },
+    {
+      "id": "L6_ex_30",
+      "lesson": 6,
+      "skill_tag": "gender_agreement",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Regardez le portrait. Choisissez la bonne description (yeux + cheveux + vêtement).",
+      "prompt_vi": "Quan sát chân dung nhân vật và chọn mô tả đúng chuẩn ngữ pháp:",
+      "visual_scene": {
+        "kind": "portrait",
+        "sex": "f",
+        "tall": true,
+        "build": "mince",
+        "hair": "roux",
+        "eyes": "vert",
+        "glasses": false,
+        "top": "robe",
+        "topColor": "gris",
+        "shoes": "chaussures",
+        "shoeColor": "noir",
+        "caption_vi": "Nữ, cao mảnh khảnh, tóc hung đỏ, mắt xanh lá, váy xám"
+      },
+      "options": [
+        "Elle est grande, mince et rousse. Elle a les yeux verts et porte une robe grise.",
+        "Elle est grand, mince et roux. Elle a les yeux vertes et porte une robe gris.",
+        "Elle est grande, mince et rouse. Elle a les yeux vert et porte un robe grise.",
+        "Elle est grande et blonds. Elle porte une robe orange et des lunettes."
+      ],
+      "answer": "Elle est grande, mince et rousse. Elle a les yeux verts et porte une robe grise.",
+      "explanation_vi": "Hợp giống/số: grande (nữ), mince (bất biến), rousse (nữ của roux), les yeux verts (đực nhiều), une robe grise (nữ của gris).",
+      "source_ref": "Leçon 6"
+    },
+    {
+      "id": "L6_ex_31",
+      "lesson": 6,
+      "skill_tag": "reading_dialogue",
+      "type": "question_formulation",
+      "difficulty": "medium",
+      "given_answer_fr": "Il est noir.",
+      "prompt_fr": "Regardez le pantalon et posez la question sur sa couleur.",
+      "prompt_vi": "Nhìn chiếc quần và viết câu hỏi « Chiếc quần dài màu gì? » bằng tiếng Pháp:",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "pantalon",
+        "color": "noir",
+        "caption_vi": "Chiếc quần dài màu đen"
+      },
+      "answer": "Le pantalon est de quelle couleur ?",
+      "accepted_variants": [
+        "Le pantalon est de quelle couleur ?",
+        "De quelle couleur est le pantalon ?",
+        "Il est de quelle couleur, le pantalon ?",
+        "Il est de quelle couleur ?"
+      ],
+      "explanation_vi": "Mẫu câu hỏi màu sắc chuẩn Leçon 6: « Le pantalon est de quelle couleur ? » hoặc « De quelle couleur est le pantalon ? ».",
+      "source_ref": "Livre p. 26"
+    },
+    {
+      "id": "L6_ex_32",
+      "lesson": 6,
+      "skill_tag": "negation_article_de",
+      "type": "fill_blank",
+      "difficulty": "exam_ready",
+      "prompt_fr": "Observez les vêtements : Elle porte un manteau gris, mais elle ne porte pas ___ lunettes et ce ne sont pas ___ baskets blanches.",
+      "prompt_vi": "Điền cặp từ đúng (phân biệt phủ định động từ thường « porter » vs động từ « être »):",
+      "visual_scene": {
+        "kind": "garment",
+        "item": "manteau",
+        "color": "gris",
+        "item2": "baskets",
+        "color2": "blanc",
+        "plural2": true,
+        "caption_vi": "Áo măng tô xám (không kính, không phải giày thể thao trắng)"
+      },
+      "answer": "de, des",
+      "accepted_variants": [
+        "de, des",
+        "de , des"
+      ],
+      "explanation_vi": "Sau « ne porte pas » đổi thành « de lunettes »; còn sau « ce ne sont pas » (động từ être) giữ nguyên « des baskets ».",
+      "source_ref": "Livre p. 26"
     }
   ]
 }

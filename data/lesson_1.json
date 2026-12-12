@@ -354,6 +354,123 @@
       "example_fr": "Qui est-ce ? — C'est Aldo Falco.",
       "example_vi": "Đây là ai? — Đó là Aldo Falco.",
       "source_ref": "Livre L1"
+    },
+    {
+      "id": "L1_voc_23",
+      "term_fr": "enchanté / enchantée",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "rất hân hạnh được làm quen (nữ thêm -e)",
+      "ipa": "/ɑ̃.ʃɑ̃.te/",
+      "example_fr": "Bonjour, je suis Claire. — Enchanté !",
+      "example_vi": "Xin chào, tôi là Claire. — Rất hân hạnh!",
+      "visual_svg_key": "enchante",
+      "visual_topic": "premiers_mots",
+      "image_url": null,
+      "source_ref": "Unité 1 (giao tiếp)"
+    },
+    {
+      "id": "L1_voc_24",
+      "term_fr": "merci",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "cảm ơn",
+      "ipa": "/mɛʁ.si/",
+      "example_fr": "Très bien, merci !",
+      "example_vi": "Rất khỏe, cảm ơn!",
+      "visual_svg_key": "merci",
+      "visual_topic": "premiers_mots",
+      "image_url": null,
+      "source_ref": "Vocabulaire thématique p. 109"
+    },
+    {
+      "id": "L1_voc_25",
+      "term_fr": "pardon",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "xin lỗi (khi làm phiền / hỏi lại)",
+      "ipa": "/paʁ.dɔ̃/",
+      "example_fr": "Pardon, monsieur ? Vous pouvez répéter ?",
+      "example_vi": "Xin lỗi ông ạ? Ông có thể nhắc lại không?",
+      "visual_svg_key": "pardon",
+      "visual_topic": "premiers_mots",
+      "image_url": null,
+      "source_ref": "Vocabulaire thématique p. 109"
+    },
+    {
+      "id": "L1_voc_26",
+      "term_fr": "s'il vous plaît",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "làm ơn / xin vui lòng (lịch sự)",
+      "ipa": "/sil vu plɛ/",
+      "example_fr": "Un café, s'il vous plaît.",
+      "example_vi": "Cho một ly cà phê, làm ơn.",
+      "source_ref": "Vocabulaire thématique p. 109"
+    },
+    {
+      "id": "L1_voc_27",
+      "term_fr": "autrichien / autrichienne",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "(thuộc) Áo / người Áo (-ien → -ienne)",
+      "ipa": "/o.tʁi.ʃjɛ̃/",
+      "example_fr": "Karl est autrichien, Hilde est autrichienne.",
+      "example_vi": "Karl là người Áo, Hilde là người Áo.",
+      "visual_svg_key": "flag_autriche",
+      "visual_topic": "pays_nationalites",
+      "image_url": null,
+      "source_ref": "Livre p. 17 / Cahier L3 Ex.2"
+    },
+    {
+      "id": "L1_voc_28",
+      "term_fr": "suisse",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "(thuộc) Thụy Sĩ / người Thụy Sĩ (đực và cái giống nhau)",
+      "ipa": "/sɥis/",
+      "example_fr": "Elle habite à Genève, elle est suisse.",
+      "example_vi": "Cô ấy sống ở Genève, cô ấy là người Thụy Sĩ.",
+      "visual_svg_key": "flag_suisse",
+      "visual_topic": "pays_nationalites",
+      "image_url": null,
+      "source_ref": "Unité 1"
+    },
+    {
+      "id": "L1_voc_29",
+      "term_fr": "grec / grecque",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "(thuộc) Hy Lạp / người Hy Lạp (bất quy tắc: thêm -que)",
+      "ipa": "/ɡʁɛk/",
+      "example_fr": "Tu es grec ? — Non, elle est grecque.",
+      "example_vi": "Bạn là người Hy Lạp à? — Không, cô ấy là người Hy Lạp.",
+      "visual_svg_key": "flag_grece",
+      "visual_topic": "pays_nationalites",
+      "image_url": null,
+      "source_ref": "Cahier p. 5 Ex.4"
+    },
+    {
+      "id": "L1_voc_30",
+      "term_fr": "mexicain / mexicaine",
+      "article": null,
+      "gender": null,
+      "pos": "adj",
+      "meaning_vi": "(thuộc) Mexico / người Mexico (-ain → -aine)",
+      "ipa": "/mɛk.si.kɛ̃/",
+      "example_fr": "Carlos est mexicain, Roberta est mexicaine.",
+      "example_vi": "Carlos là người Mexico, Roberta là người Mexico.",
+      "visual_svg_key": "flag_mexique",
+      "visual_topic": "pays_nationalites",
+      "image_url": null,
+      "source_ref": "Cahier L3 Ex.2"
     }
   ],
   "grammar_points": [
@@ -438,6 +555,27 @@
         {
           "fr": "Voici Nicole, c'est ma voisine.",
           "vi": "Đây là Nicole, cô ấy là hàng xóm của tôi."
+        }
+      ]
+    },
+    {
+      "id": "L1_gr_05",
+      "title_fr": "Les pronoms sujets et les salutations",
+      "title_vi": "Đại từ nhân xưng chủ ngữ & Chào hỏi theo tình huống",
+      "rule_vi": "• 8 đại từ chủ ngữ bắt buộc có trong câu: je (tôi), tu (bạn - thân mật), il (anh ấy/nó), elle (cô ấy/nó), nous (chúng tôi), vous (ông/bà lịch sự hoặc các bạn), ils (họ - nam/hỗn hợp), elles (họ - toàn nữ).\n• Lưu ý: đại từ « vous » có thể chỉ 1 người (xưng hô lịch sự: Vous êtes madame Falco ?) hoặc nhiều người.\n• Chào ban ngày lịch sự: Bonjour (+ monsieur/madame). Chào thân mật bạn bè: Salut. Chào buổi tối: Bonsoir. Chào trước khi ngủ: Bonne nuit. Hẹn gặp lại: À bientôt / Au revoir.",
+      "common_trap_vi": "Không được lược bỏ đại từ chủ ngữ như tiếng Việt (*Suis étudiant → SAI; phải viết Je suis étudiant). Không trộn « Bonjour monsieur » với « tu ».",
+      "examples": [
+        {
+          "fr": "Bonjour, madame. Vous êtes française ?",
+          "vi": "Xin chào bà. Bà là người Pháp phải không ạ?"
+        },
+        {
+          "fr": "Salut ! Je m'appelle Léa, et toi ?",
+          "vi": "Chào cậu! Tớ tên là Léa, còn cậu?"
+        },
+        {
+          "fr": "Qui est-ce ? — C'est Aldo. Il est italien.",
+          "vi": "Đây là ai? — Đây là Aldo. Anh ấy là người Ý."
         }
       ]
     }
@@ -931,6 +1069,77 @@
       ],
       "explanation_vi": "Theo Livre de l'élève — Leçon 1 (trang 15): 'un prénom' là tên riêng (nhớ dấu sắc é), phân biệt với 'un nom' (họ).",
       "source_ref": "Livre L1 - p.15"
+    },
+    {
+      "id": "L1_ex_29",
+      "lesson": 1,
+      "skill_tag": "gender_agreement",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Cahier L1 : « Dimitri est ___, et Hélène est ___. » (Grèce — exception)",
+      "prompt_vi": "Chọn cặp tính từ quốc tịch Hy Lạp đúng giống (chú ý ngoại lệ đặc biệt trong Cahier L1):",
+      "options": [
+        "grec / grecque",
+        "grec / grèque",
+        "grecque / grecque",
+        "grecs / greces"
+      ],
+      "answer": "grec / grecque",
+      "explanation_vi": "Ngoại lệ Cahier L1 p. 5: giống đực « grec » → giống cái « grecque » (thêm -que).",
+      "source_ref": "Cahier L1 p. 5 Ex.4"
+    },
+    {
+      "id": "L1_ex_30",
+      "lesson": 1,
+      "skill_tag": "conj_etre_avoir",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Quel pronom sujet est obligatoire devant « sont italiennes » ?",
+      "prompt_vi": "Đại từ chủ ngữ nào đúng khi chủ ngữ là nhóm toàn nữ (« italiennes »)?",
+      "options": [
+        "Elles",
+        "Ils",
+        "Vous",
+        "Nous"
+      ],
+      "answer": "Elles",
+      "explanation_vi": "Tính từ « italiennes » là giống cái số nhiều → bắt buộc dùng đại từ « Elles ».",
+      "source_ref": "Livre L1 p. 14"
+    },
+    {
+      "id": "L1_ex_31",
+      "lesson": 1,
+      "skill_tag": "reading_dialogue",
+      "type": "question_formulation",
+      "difficulty": "medium",
+      "given_answer_fr": "C'est Aldo Falco. Il est italien.",
+      "prompt_fr": "Posez la question pour identifier la personne.",
+      "prompt_vi": "Viết câu hỏi tiếng Pháp để hỏi « Đây là ai? » cho câu trả lời trên:",
+      "answer": "Qui est-ce ?",
+      "accepted_variants": [
+        "Qui est-ce ?",
+        "C'est qui ?"
+      ],
+      "explanation_vi": "Để hỏi nhận diện một người, câu chuẩn trong Leçon 1 là « Qui est-ce ? ».",
+      "source_ref": "Livre p. 14"
+    },
+    {
+      "id": "L1_ex_32",
+      "lesson": 1,
+      "skill_tag": "register_tu_vous",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt_fr": "Quand vous rencontrez un collègue pour la première fois (en français), que dites-vous ?",
+      "prompt_vi": "Khi lần đầu gặp một người mới và muốn nói « Rất hân hạnh được làm quen », bạn nói:",
+      "options": [
+        "Enchanté !",
+        "Bonne nuit !",
+        "Merci !",
+        "Au revoir !"
+      ],
+      "answer": "Enchanté !",
+      "explanation_vi": "« Enchanté ! » (hoặc « Enchantée ! » nếu người nói là nữ) = Rất hân hạnh.",
+      "source_ref": "Unité 1"
     }
   ]
 }

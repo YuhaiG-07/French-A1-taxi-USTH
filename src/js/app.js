@@ -118,7 +118,9 @@
     Data.exam = exams[0] || null;
     Data.qIndex = new Map();
     lessons.forEach(l => l.exercises.forEach(q => Data.qIndex.set(q.id, q)));
-    exams.forEach(ex => ex.sections.forEach(s => s.questions.forEach(q => { if (q.type !== 'short_writing') Data.qIndex.set(q.id, q); })));
+    exams.forEach(ex => ex.sections.forEach(s => s.questions.forEach(q => {
+      if (q.type !== 'short_writing' && q.type !== 'bio_writing') Data.qIndex.set(q.id, q);
+    })));
   }
   function buildCatalog() {
     const cat = {};
@@ -285,7 +287,7 @@
    * ===================================================================== */
   let cur = null; // { q, st, rerender(), onChange() }
   const CHOICE = ['mcq', 'odd_one_out', 'visual_identify'];
-  const TEXTY = ['fill_blank', 'transform', 'accent_fix', 'image_write', 'short_writing'];
+  const TEXTY = ['fill_blank', 'transform', 'accent_fix', 'image_write', 'question_formulation', 'bio_writing', 'short_writing'];
   const PAIR_COLORS = 6;
   const wordCount = t => String(t || '').trim().split(/\s+/).filter(Boolean).length;
 
@@ -334,13 +336,25 @@
         return `<div class="options tf-row">${b(true, 'Vrai <small>(Đúng)</small>')}${b(false, 'Faux <small>(Sai)</small>')}</div>`;
       }
       if (TEXTY.includes(q.type)) {
-        const multi = q.type !== 'fill_blank' && q.type !== 'image_write';
-        const ph = q.type === 'short_writing' ? 'Viết e-mail của bạn bằng tiếng Pháp (40–60 từ)…' : (q.type === 'accent_fix' ? 'Sửa lại đoạn văn: thêm dấu & viết hoa…' : (q.type === 'image_write' ? 'Nhìn hình và gõ từ/cụm từ tiếng Pháp…' : 'Gõ đáp án tiếng Pháp…'));
-        const illus = q.type === 'image_write' ? `<div class="img-write-stage">${C.renderIllustration(q.svg_preset, q.image_caption_vi)}</div>` : '';
+        const multi = q.type !== 'fill_blank' && q.type !== 'image_write' && q.type !== 'question_formulation';
+        const isBio = q.type === 'bio_writing';
+        const isLong = q.type === 'short_writing' || isBio;
+        const ph = isBio ? 'Viết đoạn văn giới thiệu nhân vật bằng tiếng Pháp (40–70 từ, ngôi Il / Elle)…'
+          : (q.type === 'short_writing' ? 'Viết e-mail của bạn bằng tiếng Pháp (40–60 từ)…'
+          : (q.type === 'question_formulation' ? 'Viết câu hỏi tiếng Pháp tương ứng với câu trả lời trên…'
+          : (q.type === 'accent_fix' ? 'Sửa lại đoạn văn: thêm dấu & viết hoa…'
+          : (q.type === 'image_write' ? 'Nhìn hình và gõ từ/cụm từ tiếng Pháp…' : 'Gõ đáp án tiếng Pháp…'))));
+        let preBox = '';
+        if (q.type === 'question_formulation' && q.given_answer_fr) {
+          preBox = `<div class="given-answer-box"><span class="small muted">💬 Câu trả lời cho sẵn:</span><div class="fr-text"><b>${esc(q.given_answer_fr)}</b> ${L ? '' : `<span class="speak-row">${speakBtns(q.given_answer_fr)}</span>`}</div></div>`;
+        } else if (isBio && q.profile_card) {
+          const rows = Object.keys(q.profile_card).map(k => `<tr><th>${esc(k)}</th><td>${esc(q.profile_card[k])}</td></tr>`).join('');
+          preBox = `<div class="bio-card"><div class="bio-portrait">${C.renderQuestionVisual(q)}</div><div class="bio-card-info"><h3>🪪 Fiche d'identité</h3><table class="tbl bio-tbl"><tbody>${rows}</tbody></table></div></div>`;
+        }
         const field = multi
-          ? `<textarea id="qw-input" class="txt fr-text" rows="${q.type === 'short_writing' ? 9 : 3}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ph}" ${L ? 'readonly' : ''}>${esc(st.text)}</textarea>`
+          ? `<textarea id="qw-input" class="txt fr-text" rows="${isLong ? 8 : 3}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ph}" ${L ? 'readonly' : ''}>${esc(st.text)}</textarea>`
           : `<input id="qw-input" class="txt fr-text" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ph}" value="${esc(st.text)}" ${L ? 'readonly' : ''}>`;
-        return illus + (L ? '' : C.accentBar('qw-input')) + field + (q.type === 'short_writing' ? '<div class="wc" id="wc" aria-live="polite"></div>' : '');
+        return preBox + (L ? '' : C.accentBar('qw-input')) + field + (isLong ? '<div class="wc" id="wc" aria-live="polite"></div>' : '');
       }
       if (q.type === 'matching') {
         const lefts = q.pairs.map(p => p.left);
@@ -372,9 +386,12 @@
     },
     updateWc() {
       const w = $('#wc'); if (!w || !cur) return;
-      const n = wordCount(cur.st.text), ok = n >= 40 && n <= 60;
+      const isBio = cur.q && cur.q.type === 'bio_writing';
+      const minW = (cur.q && cur.q.writing_rubric && cur.q.writing_rubric.word_count_min) || 40;
+      const maxW = (cur.q && cur.q.writing_rubric && cur.q.writing_rubric.word_count_max) || (isBio ? 70 : 60);
+      const n = wordCount(cur.st.text), ok = n >= minW && n <= maxW;
       w.className = 'wc ' + (ok ? 'ok' : (n === 0 ? '' : 'warn'));
-      w.textContent = `${n} từ — yêu cầu 40–60 từ ${ok ? '✔' : ''}`;
+      w.textContent = `${n} từ — yêu cầu ${minW}–${maxW} từ ${ok ? '✔' : ''}`;
     },
     reveal(q, st, res) {
       st.locked = true; st.res = res;
@@ -453,8 +470,9 @@
         <div class="runner-top"><button type="button" class="icon-btn" data-action="run-exit" aria-label="Thoát" title="Thoát">✕</button>${bar(pct(i, list.length), 'brand')}<span class="runner-count">${i + 1}/${list.length}</span></div>
         <article class="q-card">
           <div class="q-meta"><div class="q-meta-chips"><span class="chip">${esc(Grader.TYPE_LABELS[q.type] || q.type)}</span><span class="chip chip-soft">Leçon ${lesson} · ${esc(Grader.skillLabel(q.skill_tag))}</span></div></div>
+          ${q.type !== 'bio_writing' ? C.renderQuestionVisual(q) : ''}
           <p class="q-vi">${esc(q.prompt_vi)}</p>
-          <p class="q-fr fr-text">${esc(q.prompt_fr)}${q.type === 'accent_fix' || q.type === 'image_write' ? '' : ` <span class="speak-row">${speakBtns(gradeSpeech(q.prompt_fr))}</span>`}</p>
+          <p class="q-fr fr-text">${esc(q.prompt_fr)}${q.type === 'accent_fix' || q.type === 'image_write' || q.type === 'question_formulation' ? '' : ` <span class="speak-row">${speakBtns(gradeSpeech(q.prompt_fr))}</span>`}</p>
           <div id="qw-body" class="qw-body"></div>
         </article>
         <div class="runner-actions"><button type="button" class="btn btn-primary btn-lg" id="check-btn" data-action="run-check" disabled>Kiểm tra</button></div></div>`;
@@ -737,9 +755,9 @@
   function viewExam() {
     const avg = Math.round(Store.avgMastery()), rawHist = Store.examHistory(), hist = rawHist.slice().reverse();
     const examMeta = {
-      mock_exam_01: { label: 'Đề 01 · Tổng hợp cân bằng L0–L6', focus: 'Đọc hiểu e-mail + phòng/chân dung, chia động từ, mạo từ, phủ định và viết giới thiệu bản thân.' },
-      mock_exam_02: { label: 'Đề 02 · Giao tiếp & Sở hữu (L1–L4)', focus: 'Trọng tâm hội thoại lễ tân, nghề nghiệp, quốc tịch, tuổi với avoir, sở hữu nguyên âm & viết giới thiệu bạn.' },
-      mock_exam_03: { label: 'Đề 03 · Căn phòng & Chân dung (L4–L6)', focus: 'Trọng tâm mô tả phòng, 12 giới từ vị trí, ngoại hình, trang phục màu sắc, ne… pas de & đại từ nhấn mạnh.' }
+      mock_exam_01: { label: 'Đề 01 · Chuẩn 5 phần L0–L6', focus: 'Nghe (À l\'institut + Tìm đồ vật L5), 20 MCQ ngữ pháp, 2 bài đọc (correspond@nce + phòng Paul), 5 câu đặt câu hỏi & viết tiểu sử Camille Laurent.' },
+      mock_exam_02: { label: 'Đề 02 · Giao tiếp & Nghề nghiệp (L1–L4)', focus: 'Nghe (Hỏi thăm L3 + Lấy chìa khóa phòng 23), 20 MCQ ngữ pháp, 2 bài đọc (Lễ tân Genève + Dakar), 5 câu đặt câu hỏi & viết tiểu sử Kenji Sato.' },
+      mock_exam_03: { label: 'Đề 03 · Căn phòng & Chân dung (L4–L6)', focus: 'Nghe (Bingo-Bingo + Portrait-robot L6), 20 MCQ ngữ pháp, 2 bài đọc (Phòng Sophie + Hai chân dung), 5 câu đặt câu hỏi & viết tiểu sử Sofia Rossi.' }
     };
     const bestFor = id => {
       const tries = rawHist.filter(h => h.examId === id);
@@ -748,10 +766,10 @@
     };
 
     appEl.innerHTML = `
-      <header class="page-head"><h1>📝 Phòng Thi Thử (Mock Exam)</h1><p class="lead">Tự đánh giá năng lực Leçon 0 – Leçon 6 trước kỳ thi thật (${Data.exams.length} đề tổng hợp 45 phút + kiểm tra nhanh 15 phút).</p></header>
+      <header class="page-head"><h1>📝 Phòng Thi Thử (Mock Exam Chuẩn 5 Phần)</h1><p class="lead">Tự đánh giá năng lực Leçon 0 – Leçon 6 theo đúng cấu trúc đề thi chính thức (${Data.exams.length} đề tổng hợp 60 phút + kiểm tra nhanh 15 phút).</p></header>
       <section class="card readiness-note">
-        <span class="chip ${avg >= 70 ? 'chip-done' : 'chip-warn'}">${avg >= 70 ? '✅ Khuyến nghị: Sẵn sàng làm đề tổng hợp 45 phút' : `💡 Mastery trung bình ${avg}% (khuyến nghị ≥ 70% trước khi thi thử)`}</span>
-        <span class="muted small">Mỗi đề tổng hợp 45 phút gồm <b>100 điểm</b> (quy đổi thang 20): Đọc hiểu (25đ) · Ngữ pháp & Chia động từ (35đ) · Từ vựng & Giao tiếp (20đ) · Viết ngắn 40–60 từ (20đ).</span>
+        <span class="chip ${avg >= 70 ? 'chip-done' : 'chip-warn'}">${avg >= 70 ? '✅ Khuyến nghị: Sẵn sàng làm đề tổng hợp 60 phút' : `💡 Mastery trung bình ${avg}% (khuyến nghị ≥ 70% trước khi thi thử)`}</span>
+        <span class="muted small">Cấu trúc <b>100 điểm</b> (5 phần): <b>1.</b> Nghe hiểu 2 bài × tối đa 3 lượt (20đ) · <b>2.</b> 20 câu MCQ Ngữ pháp (30đ) · <b>3.</b> 2 bài Đọc hiểu (20đ) · <b>4.</b> Viết đặt 5 câu hỏi (15đ) · <b>5.</b> Viết giới thiệu nhân vật kèm chân dung (15đ).</span>
       </section>
       <div class="exam-grid">
         ${Data.exams.map((ex, idx) => {
@@ -763,7 +781,7 @@
               <span class="chip ${best == null ? 'chip-todo' : (best >= 80 ? 'chip-done' : 'chip-warn')}">${best == null ? 'Chưa làm' : `✔ Cao nhất: ${best}/100 (${(best / 5).toFixed(1)}/20)`}</span></div>
             <h2>Đề thi thử 0${idx + 1} — ${ex.duration_minutes} phút</h2>
             <p class="muted small">${esc(meta.focus)}</p>
-            <p class="small"><b>${qTotal}</b> câu hỏi · 4 phần chuẩn A1 · Rubric viết 20đ</p>
+            <p class="small"><b>${qTotal}</b> câu hỏi · Đủ 5 phần chuẩn · Tự chấm + Transcript</p>
             <div class="exam-card-actions">
               <button type="button" class="btn ${best == null ? 'btn-primary' : 'btn-outline'} btn-lg exam-go" data-action="exm-start-mock" data-exam-id="${esc(ex.exam_id)}">${best == null ? `Bắt đầu Đề 0${idx + 1} →` : `Làm lại Đề 0${idx + 1} →`}</button>
               <button type="button" class="btn btn-ghost btn-sm" data-action="exm-print" data-exam-id="${esc(ex.exam_id)}">🖨 In / Lưu PDF Đề thi</button>
@@ -782,7 +800,7 @@
       </article>
       <section class="card"><h2>📊 Lịch sử làm đề (${hist.length})</h2>
         ${hist.length ? `<div class="table-wrap"><table class="tbl"><thead><tr><th>Ngày</th><th>Chế độ</th><th>Nội dung</th><th>Điểm /100</th><th>Quy đổi /20</th></tr></thead><tbody>
-          ${hist.slice(0, 12).map(h => `<tr><td>${esc(fmtDate(h.date))}</td><td><span class="chip">${h.mode === 'mock' ? 'Tổng hợp 45p' : 'Nhanh 15p'}</span></td><td>${esc(h.title || h.examId)}</td><td><b>${h.score}</b>/100</td><td><b>${(h.score / 5).toFixed(1)}</b>/20</td></tr>`).join('')}
+          ${hist.slice(0, 12).map(h => `<tr><td>${esc(fmtDate(h.date))}</td><td><span class="chip">${h.mode === 'mock' ? 'Tổng hợp 5 phần' : 'Nhanh 15p'}</span></td><td>${esc(h.title || h.examId)}</td><td><b>${h.score}</b>/100</td><td><b>${(h.score / 5).toFixed(1)}</b>/20</td></tr>`).join('')}
         </tbody></table></div>` : '<p class="muted">Bạn chưa hoàn thành bài thi thử nào.</p>'}
       </section>`;
 
@@ -833,6 +851,34 @@
     const items = cfg.items, states = items.map(it => QW.init(it.q));
     let idx = 0, secLeft = cfg.durationSec, submitted = false;
     const trState = { all: false, passages: {}, questions: {} };
+
+    // Bộ đếm tối đa 3 lượt nghe cho mỗi bài nghe Phần 1
+    const listeningMap = {};
+    const listeningOrder = [];
+    items.forEach(it => {
+      (it.sec.listening_passages || []).forEach(lp => {
+        if (!listeningMap[lp.id]) {
+          listeningMap[lp.id] = lp;
+          listeningOrder.push(lp);
+        }
+      });
+    });
+    const audioState = { playsLeft: {}, playingId: null, audioEl: null, cancelTts: null };
+    listeningOrder.forEach(lp => { audioState.playsLeft[lp.id] = lp.max_plays || 3; });
+
+    function stopExamAudio() {
+      if (audioState.audioEl) {
+        try { audioState.audioEl.pause(); audioState.audioEl.removeAttribute('src'); } catch (e) { /* ignore */ }
+        audioState.audioEl = null;
+      }
+      if (audioState.cancelTts) {
+        try { audioState.cancelTts(); } catch (e) { /* ignore */ }
+        audioState.cancelTts = null;
+      }
+      Speech.stop();
+      audioState.playingId = null;
+    }
+    cleanupFn = stopExamAudio;
     Object.assign(actions, QW_ACTIONS);
 
     const syncCur = () => {
@@ -857,6 +903,45 @@
       btn.textContent = open ? '🌐 Ẩn dịch' : '🌐 Dịch đề';
     }
 
+    function refreshAudioCardUI(pid, statusMsg) {
+      const left = audioState.playsLeft[pid] || 0;
+      const lp = listeningMap[pid];
+      const maxP = (lp && lp.max_plays) || 3;
+      const isPlaying = audioState.playingId === pid;
+      const badge = $(`#lp-left-${pid}`);
+      if (badge) {
+        badge.className = 'chip ' + (left > 0 ? 'chip-soft' : 'chip-bad');
+        badge.textContent = left > 0 ? `Còn ${left}/${maxP} lượt nghe` : `🔒 Đã hết ${maxP} lượt nghe`;
+      }
+      const btn = $(`[data-action="exm-play-audio"][data-pid="${pid}"]`);
+      if (btn) {
+        btn.disabled = isPlaying || left <= 0;
+        btn.classList.toggle('locked', left <= 0 && !isPlaying);
+        btn.textContent = isPlaying ? '🔊 Đang phát bài nghe…' : (left > 0 ? `▶ Nghe hội thoại (còn ${left}/${maxP} lượt)` : `🔒 Đã hết ${maxP} lượt nghe`);
+      }
+      const stEl = $(`#lp-status-${pid}`);
+      if (stEl && statusMsg !== undefined) stEl.textContent = statusMsg;
+    }
+
+    function renderListeningCard(lp) {
+      const left = audioState.playsLeft[lp.id] || 0;
+      const maxP = lp.max_plays || 3;
+      const isPlaying = audioState.playingId === lp.id;
+      const hasAnyPlaying = !!audioState.playingId;
+      return `<section class="card listening-card" data-lp-id="${esc(lp.id)}">
+        <div class="listen-head">
+          <div><b class="fr-title">🎧 ${esc(lp.title_fr)}</b><div class="muted small">${esc(lp.title_vi)}</div></div>
+          <span class="chip ${left > 0 ? 'chip-soft' : 'chip-bad'}" id="lp-left-${esc(lp.id)}">${left > 0 ? `Còn ${left}/${maxP} lượt nghe` : `🔒 Đã hết ${maxP} lượt nghe`}</span>
+        </div>
+        <div class="listen-controls">
+          <button type="button" class="btn btn-primary btn-sm listen-btn${left <= 0 && !isPlaying ? ' locked' : ''}" data-action="exm-play-audio" data-pid="${esc(lp.id)}" ${(isPlaying || hasAnyPlaying || left <= 0) ? 'disabled' : ''}>
+            ${isPlaying ? '🔊 Đang phát bài nghe…' : (left > 0 ? `▶ Nghe hội thoại (còn ${left}/${maxP} lượt)` : `🔒 Đã hết ${maxP} lượt nghe`)}
+          </button>
+          <span class="muted small" id="lp-status-${esc(lp.id)}">${isPlaying ? 'Đang phát…' : 'Lời thoại được ẩn trong lúc làm bài thi.'}</span>
+        </div>
+      </section>`;
+    }
+
     function renderFrame() {
       const it = items[idx], q = it.q, sec = it.sec;
       const pts = it.customPts != null ? Math.round(it.customPts * 10) / 10 : q.points;
@@ -864,6 +949,8 @@
       const answeredTotal = items.filter((_, k) => isItemDone(k)).length;
       const qOpen = !!(trState.all || trState.questions[q.id]);
       const qTrText = q.question_vi || q.prompt_vi;
+      const lp = q.passage_ref ? listeningMap[q.passage_ref] : null;
+      const hidePromptSpeak = ['accent_fix', 'short_writing', 'bio_writing', 'question_formulation', 'image_write'].includes(q.type) || sec.section_id === 'comprehension_orale';
 
       appEl.innerHTML = `<div class="exam-shell">
         <div class="exam-bar card">
@@ -875,13 +962,15 @@
         </div>
         <div class="exam-layout">
           <div class="exam-main">
+            ${lp ? renderListeningCard(lp) : ''}
             ${sec.reading_passage_fr ? `<details class="card passage-card" open><summary>📖 Bài đọc hiểu (${esc(sec.name_fr)})</summary>${sec.section_instruction_vi ? `<div class="tr-box${trState.all ? ' open' : ''}" data-tr-sec-instr="1"><div class="tr-box-inner"><div class="tr-card-body"><div class="tr-sec-note">📌 <b>Yêu cầu phần thi:</b> ${esc(sec.section_instruction_vi)}</div></div></div></div>` : ''}${formatPassages(sec.reading_passage_fr, sec.reading_passage_vi, trState.passages, trState.all)}</details>` : ''}
             <article class="q-card">
               <div class="q-meta">
                 <div class="q-meta-chips"><span class="chip">${esc(sec.name_vi || sec.name_fr)}</span><span class="chip chip-soft">${pts} điểm · Leçon ${lesson} · ${esc(Grader.TYPE_LABELS[q.type] || q.type)}</span></div>
                 <button type="button" class="btn-translate-toggle${qOpen ? ' active' : ''}" data-action="exm-toggle-q" data-qid="${esc(q.id)}" aria-expanded="${qOpen}">🌐 ${qOpen ? 'Ẩn dịch' : 'Dịch đề'}</button>
               </div>
-              <p class="q-fr fr-text">${esc(q.prompt_fr)}${q.type === 'accent_fix' || q.type === 'short_writing' ? '' : ` <span class="speak-row">${speakBtns(gradeSpeech(q.prompt_fr))}</span>`}</p>
+              ${q.type !== 'bio_writing' ? C.renderQuestionVisual(q) : ''}
+              <p class="q-fr fr-text">${esc(q.prompt_fr)}${hidePromptSpeak ? '' : ` <span class="speak-row">${speakBtns(gradeSpeech(q.prompt_fr))}</span>`}</p>
               <div class="tr-box${qOpen ? ' open' : ''}" data-tr-q="${esc(q.id)}"><div class="tr-box-inner"><div class="tr-card-body">
                 ${sec.section_instruction_vi ? `<div class="tr-sec-note">📌 ${esc(sec.section_instruction_vi)}</div>` : ''}
                 <p class="tr-q-text">🇻🇳 ${esc(qTrText)}</p>
@@ -899,6 +988,57 @@
         </div></div>`;
       syncCur(); renderBody();
     }
+
+    actions['exm-play-audio'] = b => {
+      const pid = b.getAttribute('data-pid');
+      const lp = listeningMap[pid];
+      if (!lp || audioState.playingId || (audioState.playsLeft[pid] || 0) <= 0) return;
+
+      stopExamAudio();
+      audioState.playsLeft[pid]--;
+      audioState.playingId = pid;
+      refreshAudioCardUI(pid, 'Đang phát hội thoại…');
+
+      const finishPlayback = () => {
+        audioState.audioEl = null;
+        audioState.cancelTts = null;
+        audioState.playingId = null;
+        const leftNow = audioState.playsLeft[pid] || 0;
+        refreshAudioCardUI(pid, leftNow > 0 ? `Đã phát xong lượt vừa rồi. Còn ${leftNow} lượt nghe.` : 'Đã dùng hết cả 3 lượt nghe.');
+      };
+
+      const startTtsFallback = () => {
+        const totalLines = (lp.dialogue_lines || []).length;
+        audioState.cancelTts = Speech.playDialogue(lp.dialogue_lines, {
+          onLine: li => refreshAudioCardUI(pid, `Đang đọc lượt ${li + 1}/${totalLines}…`),
+          onEnd: finishPlayback,
+          onUnsupported: () => toast('Thiết bị không có giọng đọc — đang chạy bộ đếm mô phỏng lượt nghe.', 'info', 3000)
+        });
+      };
+
+      if (lp.audio_src) {
+        const aud = new Audio(lp.audio_src);
+        audioState.audioEl = aud;
+        aud.addEventListener('ended', finishPlayback);
+        aud.addEventListener('error', () => {
+          if (audioState.audioEl === aud) {
+            audioState.audioEl = null;
+            startTtsFallback();
+          }
+        });
+        const p = aud.play();
+        if (p && p.catch) {
+          p.catch(() => {
+            if (audioState.audioEl === aud) {
+              audioState.audioEl = null;
+              startTtsFallback();
+            }
+          });
+        }
+      } else {
+        startTtsFallback();
+      }
+    };
 
     actions['exm-toggle-q'] = b => {
       const qid = b.getAttribute('data-qid');
@@ -947,15 +1087,23 @@
       const missed = items.filter((_, k) => !isItemDone(k)).length;
       if (!auto && missed > 0 && !confirm(`Bạn còn ${missed} câu chưa trả lời. Vẫn muốn nộp bài?`)) return;
       submitted = true;
+      stopExamAudio();
       timers.forEach(clearInterval); timers = []; keyHandler = null; cur = null;
 
-      let objScore = 0; const secMap = {};
+      let objScore = 0, bioAutoScore = 0;
+      const secMap = {};
       const reviewed = items.map((it, k) => {
         const q = it.q, st = states[k], pts = it.customPts != null ? it.customPts : (q.points || 0);
         const sid = it.sec.section_id;
         if (!secMap[sid]) secMap[sid] = { id: sid, name: it.sec.name_vi || it.sec.name_fr, earned: 0, max: it.sec.max_points || 100 };
         if (q.type === 'short_writing') {
-          return { q, st, pts, res: { status: 'MANUAL', score: 0, user: st.text, correct: '' } };
+          return { q, st, pts, res: { status: 'MANUAL', score: 0, user: st.text, correct: '' }, earned: 0 };
+        }
+        if (q.type === 'bio_writing') {
+          const bRes = Grader.gradeBioWriting(q, st.text);
+          bioAutoScore = bRes.earned;
+          secMap[sid].earned += bRes.earned;
+          return { q, st, pts, res: bRes, earned: bRes.earned };
         }
         const ans = QW.answer(q, st);
         const res = isItemDone(k) ? Grader.grade(q, ans) : { status: 'INCORRECT', score: 0, user: '', correct: Grader.correctText(q), hint: 'Bạn bỏ trống câu này.' };
@@ -966,25 +1114,27 @@
       });
 
       Store.addXP(25);
-      const totalRounded = Math.round(objScore);
+      const totalRounded = Math.round(objScore + bioAutoScore);
       const examIdx = Store.addExam({
         examId: cfg.examId, mode: cfg.mode, title: cfg.title, date: Store.today(),
-        score: totalRounded, maxScore: 100, objectiveScore: +objScore.toFixed(1), writingScore: 0,
+        score: totalRounded, maxScore: 100, objectiveScore: +objScore.toFixed(1), writingScore: +bioAutoScore.toFixed(1),
         sectionScores: Object.keys(secMap).reduce((m, k) => { m[k] = Math.round(pct(secMap[k].earned, secMap[k].max)); return m; }, {})
       });
       refreshHeader(); announceBadges();
-      renderExamResult(cfg, reviewed, secMap, objScore, examIdx);
+      renderExamResult(cfg, reviewed, secMap, objScore, bioAutoScore, examIdx, listeningOrder);
     }
 
-    function renderExamResult(cfg, reviewed, secMap, objScore, examIdx) {
+    function renderExamResult(cfg, reviewed, secMap, objScore, bioInitial, examIdx, listenList) {
+      const bioItem = reviewed.find(r => r.q.type === 'bio_writing');
       const writingItem = reviewed.find(r => r.q.type === 'short_writing');
-      let writingScore = 0;
+      let writingScore = bioItem ? bioInitial : 0;
+      const objMax = bioItem ? 85 : (writingItem ? 80 : 100);
       const drawScore = () => {
         const total = Math.round(objScore + writingScore);
         const box = $('#exm-score-box');
         if (box) box.innerHTML = `<div class="summary-ring">${ringSVG(total, '/100')}</div>
           <div><h2>Kết quả ${esc(cfg.title)}</h2>
-          <p class="lead">Tổng điểm: <b>${(objScore + writingScore).toFixed(1)}/100</b> · Quy đổi thang 20: <b>${((objScore + writingScore) / 5).toFixed(1)}/20</b>${writingItem ? ` <span class="muted small">(Trắc nghiệm/tự động: ${objScore.toFixed(1)}/80 + Viết tự chấm: ${writingScore.toFixed(1)}/20)</span>` : ''}</p></div>`;
+          <p class="lead">Tổng điểm: <b>${(objScore + writingScore).toFixed(1)}/100</b> · Quy đổi thang 20: <b>${((objScore + writingScore) / 5).toFixed(1)}/20</b> <span class="muted small">(Phần 1–4: ${objScore.toFixed(1)}/${objMax}${bioItem ? ` + Phần 5 Viết nhân vật: ${writingScore.toFixed(1)}/15` : ''})</span></p></div>`;
       };
 
       appEl.innerHTML = `
@@ -996,35 +1146,51 @@
           <div class="btn-row"><button type="button" class="btn btn-primary" data-action="exm-back">Quay lại Phòng thi</button><a class="btn btn-outline" href="#tools/mistakes">Mở Sổ tay lỗi sai</a><a class="btn btn-ghost" href="#analytics">Xem phân tích</a></div>
         </section>
 
-        ${writingItem ? (() => {
-          const wq = writingItem.q, wc = wordCount(writingItem.st.text), crit = (wq.writing_rubric && wq.writing_rubric.criteria) || [];
+        ${listenList && listenList.length ? `<section class="card">
+          <h2>🎧 Lời thoại &amp; Bản dịch Phần Nghe hiểu (Transcript)</h2>
+          <p class="muted small">Sau khi nộp bài, bạn có thể xem lời thoại đầy đủ và bấm nghe lại không giới hạn số lượt:</p>
+          ${listenList.map((lp, li) => `<div class="transcript-box card-soft">
+            <div class="passage-head"><b>${esc(lp.title_fr)}</b>
+              <div class="rev-head-actions">${speakBtns(lp.transcript_fr)}<button type="button" class="btn-translate-toggle" data-action="rev-toggle-tr" data-tid="${esc(lp.id)}" aria-expanded="false">🌐 Dịch lời thoại</button></div></div>
+            <p class="fr-text passage-txt">${esc(lp.transcript_fr).replace(/\n/g, '<br>')}</p>
+            <div class="tr-box" data-rev-tr-box="${esc(lp.id)}"><div class="tr-box-inner"><div class="tr-card-body"><div class="tr-label">🇻🇳 Bản dịch tiếng Việt</div><p class="tr-q-text">${esc(lp.transcript_vi).replace(/\n/g, '<br>')}</p></div></div></div>
+          </div>`).join('')}
+        </section>` : ''}
+
+        ${bioItem ? (() => {
+          const wq = bioItem.q, br = bioItem.res, crits = br.criteria || [];
           return `<section class="card rubric-card">
-            <div class="sec-title-row"><h2>✍️ Phần Viết ngắn (20 điểm) — Tự chấm theo Rubric</h2>
+            <div class="sec-title-row"><h2>🪪 Phần 5: Viết giới thiệu nhân vật — Chấm tự động (${br.earned}/15đ)</h2>
               <button type="button" class="btn-translate-toggle" data-action="rev-toggle-q" data-qid="${esc(wq.id)}" aria-expanded="false">🌐 Dịch đề</button></div>
-            <p class="fr-text">${esc(wq.prompt_fr)}</p>
             <div class="tr-box" data-rev-tr="${esc(wq.id)}"><div class="tr-box-inner"><div class="tr-card-body"><p class="tr-q-text">🇻🇳 ${esc(wq.question_vi || wq.prompt_vi)}</p></div></div></div>
-            <p class="muted small">Bài viết của bạn (${wc} từ — yêu cầu ${wq.writing_rubric.word_count_min}–${wq.writing_rubric.word_count_max} từ):</p>
-            <div class="card-soft fr-text">${writingItem.st.text ? esc(writingItem.st.text).replace(/\n/g, '<br>') : '<i class="muted">(Bạn chưa viết nội dung)</i>'}</div>
-            <div class="rubric-grid">${crit.map((c, ci) => `<div class="rubric-row">
-              <div><b>${esc(c.name)}</b> <span class="chip chip-soft">Tối đa ${c.max_points}đ</span><div class="muted small">${esc(c.description_vi)}</div></div>
-              <label class="rubric-inp"><input type="number" class="rub-val" data-max="${c.max_points}" min="0" max="${c.max_points}" step="0.5" value="0"> / ${c.max_points}</label>
+            <div class="bio-card"><div class="bio-portrait">${C.renderQuestionVisual(wq)}</div>
+              <div class="bio-card-info"><p class="muted small">Bài viết của bạn (${br.wordCount} từ — khuyến nghị 40–70 từ):</p>
+                <div class="card-soft fr-text">${bioItem.st.text ? esc(bioItem.st.text).replace(/\n/g, '<br>') : '<i class="muted">(Bạn chưa viết nội dung)</i>'}</div></div></div>
+            ${br.warnings && br.warnings.length ? `<div class="trap"><b>⚠ Lưu ý ngữ pháp &amp; dấu phát hiện được</b><ul>${br.warnings.map(w => `<li>${esc(w)}</li>`).join('')}</ul></div>` : ''}
+            <div class="rubric-grid">${crits.map((c, ci) => `<div class="rubric-row">
+              <div><b>${esc(c.name)}</b> <span class="chip chip-soft">Tối đa ${c.max_points}đ</span><div class="muted small">${esc(c.detail)}</div></div>
+              <label class="rubric-inp"><input type="number" class="rub-val" data-max="${c.max_points}" min="0" max="${c.max_points}" step="0.5" value="${c.earned}"> / ${c.max_points}</label>
             </div>`).join('')}</div>
-            <div class="btn-row"><button type="button" class="btn btn-primary" data-action="exm-save-writing">Cập nhật điểm Viết (<span id="rub-sum">0</span>/20) vào kết quả</button></div>
-            <details class="model-box"><summary>📄 Xem dàn ý &amp; bài mẫu chuẩn A1</summary><p class="fb-exp">${esc(wq.explanation_vi)}</p></details>
+            <div class="btn-row"><button type="button" class="btn btn-outline btn-sm" data-action="exm-save-writing">Cập nhật điểm Phần 5 (<span id="rub-sum">${br.earned.toFixed(1)}</span>/15) nếu tự chỉnh</button></div>
+            <details class="model-box" open><summary>📄 Bài viết mẫu hoàn chỉnh chuẩn A1 (Ngôi thứ 3)</summary>
+              <p class="fr-text">${esc(wq.model_answer_fr)} ${speakBtns(wq.model_answer_fr)}</p>
+              <p class="muted small">💡 ${esc(wq.explanation_vi)}</p></details>
           </section>`;
         })() : ''}
 
         <section class="card">
           <div class="sec-title-row"><h2>🔎 Đáp án &amp; Giải thích chi tiết</h2>
             <button type="button" class="btn btn-ghost btn-sm btn-translate-all" id="rev-tr-all" data-action="rev-toggle-all" aria-pressed="false">🌐 Dịch toàn bộ đề</button></div>
-          <ol class="review-list">${reviewed.filter(r => r.q.type !== 'short_writing').map((r, ri) => {
+          <ol class="review-list">${reviewed.filter(r => r.q.type !== 'short_writing' && r.q.type !== 'bio_writing').map((r, ri) => {
             const stCls = r.res.status === 'EXACT' ? 'ok' : (r.res.status === 'ACCENT_WARNING' ? 'warn' : 'bad');
             const stTxt = r.res.status === 'EXACT' ? '✔ Đúng' : (r.res.status === 'ACCENT_WARNING' ? '⚠ Thiếu dấu (0.5×)' : '✘ Sai');
             return `<li class="rev-item ${stCls}">
               <div class="rev-head"><span class="chip chip-${stCls}">${stTxt}</span><div class="rev-head-actions"><span class="muted small">Câu ${ri + 1} · Leçon ${r.q.lesson != null ? r.q.lesson : r.q.lesson_ref} · ${r.earned.toFixed(1)}/${r.pts}đ</span><button type="button" class="btn-translate-toggle" data-action="rev-toggle-q" data-qid="${esc(r.q.id)}" aria-expanded="false">🌐 Dịch đề</button></div></div>
-              <div class="rev-q"><span class="fr-text">${esc(r.q.prompt_fr)}</span></div>
+              <div class="rev-q">${r.q.given_answer_fr ? `<div class="muted small">Câu trả lời cho sẵn: <b class="fr-text">${esc(r.q.given_answer_fr)}</b></div>` : ''}<span class="fr-text">${esc(r.q.prompt_fr)}</span></div>
+              ${C.renderQuestionVisual(r.q)}
               <div class="tr-box" data-rev-tr="${esc(r.q.id)}"><div class="tr-box-inner"><div class="tr-card-body"><p class="tr-q-text">🇻🇳 ${esc(r.q.question_vi || r.q.prompt_vi)}</p></div></div></div>
-              <div class="rev-ans">Bạn chọn: <b class="fr-text">${esc(r.res.user || '—')}</b>${r.res.status !== 'EXACT' ? ` · Đáp án đúng: <b class="fr-text c-ok">${esc(r.res.correct)}</b>` : ''}</div>
+              <div class="rev-ans">Bạn trả lời: <b class="fr-text">${esc(r.res.user || '—')}</b>${r.res.status !== 'EXACT' ? ` · Đáp án chuẩn: <b class="fr-text c-ok">${esc(r.res.correct)}</b>` : ''}</div>
+              ${r.q.type === 'question_formulation' && r.q.accepted_variants ? `<div class="muted small">Các cách đặt câu hỏi chấp nhận: <span class="fr-text">${esc(r.q.accepted_variants.join(' | '))}</span></div>` : ''}
               ${r.res.hint ? `<div class="fb-hint">👉 ${esc(r.res.hint)}</div>` : ''}
               ${r.q.explanation_vi ? `<div class="muted small">💡 ${esc(r.q.explanation_vi)}</div>` : ''}
             </li>`;
@@ -1038,6 +1204,14 @@
         const open = box ? box.classList.toggle('open') : false;
         applyTrBtnState(b, open);
       };
+      actions['rev-toggle-tr'] = b => {
+        const tid = b.getAttribute('data-tid');
+        const box = $(`[data-rev-tr-box="${tid}"]`);
+        const open = box ? box.classList.toggle('open') : false;
+        b.classList.toggle('active', open);
+        b.setAttribute('aria-expanded', open ? 'true' : 'false');
+        b.textContent = open ? '🌐 Ẩn dịch' : '🌐 Dịch lời thoại';
+      };
       actions['rev-toggle-all'] = b => {
         revAll = !revAll;
         b.classList.toggle('active', revAll);
@@ -1048,7 +1222,7 @@
       };
 
       drawScore();
-      if (writingItem) {
+      if (bioItem) {
         const calcRub = () => {
           let s = 0;
           $$('.rub-val').forEach(inp => { const mx = +inp.getAttribute('data-max'); let v = Math.max(0, Math.min(mx, parseFloat(inp.value) || 0)); s += v; });
@@ -1059,21 +1233,21 @@
         actions['exm-save-writing'] = () => {
           writingScore = calcRub();
           const newTotal = Math.round(objScore + writingScore);
-          const sc = Object.assign({}, Store.examHistory()[examIdx].sectionScores, { production_ecrite: Math.round(pct(writingScore, 20)) });
+          const sc = Object.assign({}, Store.examHistory()[examIdx].sectionScores, { production_ecrite_bio: Math.round(pct(writingScore, 15)) });
           Store.updateExam(examIdx, { writingScore: +writingScore.toFixed(1), score: newTotal, sectionScores: sc });
           drawScore(); announceBadges();
-          toast(`Đã cập nhật điểm Viết (${writingScore.toFixed(1)}/20) → Tổng ${newTotal}/100`, 'success');
+          toast(`Đã cập nhật điểm Phần 5 (${writingScore.toFixed(1)}/15) → Tổng ${newTotal}/100`, 'success');
         };
       }
       window.scrollTo(0, 0);
     }
 
-    actions['exm-back'] = () => viewExam();
-    actions['exm-prev'] = () => { if (idx > 0) { idx--; renderFrame(); window.scrollTo(0, 0); } };
-    actions['exm-next'] = () => { if (idx < items.length - 1) { idx++; renderFrame(); window.scrollTo(0, 0); } };
-    actions['exm-jump'] = b => { idx = +b.getAttribute('data-i'); renderFrame(); window.scrollTo(0, 0); };
+    actions['exm-back'] = () => { stopExamAudio(); viewExam(); };
+    actions['exm-prev'] = () => { if (idx > 0) { stopExamAudio(); idx--; renderFrame(); window.scrollTo(0, 0); } };
+    actions['exm-next'] = () => { if (idx < items.length - 1) { stopExamAudio(); idx++; renderFrame(); window.scrollTo(0, 0); } };
+    actions['exm-jump'] = b => { stopExamAudio(); idx = +b.getAttribute('data-i'); renderFrame(); window.scrollTo(0, 0); };
     actions['exm-submit'] = () => submit(false);
-    actions['exm-quit'] = () => { if (confirm('Thoát bài thi hiện tại? Kết quả chưa nộp sẽ không được lưu.')) viewExam(); };
+    actions['exm-quit'] = () => { if (confirm('Thoát bài thi hiện tại? Kết quả chưa nộp sẽ không được lưu.')) { stopExamAudio(); viewExam(); } };
     keyHandler = e => { if (widgetKey(e)) e.preventDefault(); };
 
     timers.push(setInterval(() => {
@@ -1118,10 +1292,19 @@
   function renderPrintableExam(ex) {
     const printQ = (q, idx) => {
       let body = '';
+      const vis = q.type !== 'bio_writing' ? C.renderQuestionVisual(q) : '';
       if (q.type === 'mcq' && q.options) {
         body = `<div class="p-opts">${q.options.map((o, k) => `<span>☐ ${String.fromCharCode(65 + k)}. ${esc(o)}</span>`).join('')}</div>`;
       } else if (q.type === 'true_false') {
         body = `<div class="p-opts"><span>☐ Vrai (Đúng)</span><span>☐ Faux (Sai)</span></div>`;
+      } else if (q.type === 'question_formulation') {
+        body = `<div class="p-given"><i>Câu trả lời cho sẵn:</i> <b>${esc(q.given_answer_fr || '')}</b></div><div class="p-line">Câu hỏi của bạn: _______________________________________________________</div>`;
+      } else if (q.type === 'bio_writing') {
+        const crit = (q.writing_rubric && q.writing_rubric.criteria) || [];
+        const rows = q.profile_card ? Object.keys(q.profile_card).map(k => `<span><b>${esc(k)}:</b> ${esc(q.profile_card[k])}</span>`).join(' · ') : '';
+        body = `<div class="bio-card">${C.renderQuestionVisual(q)}<div class="p-bio-meta">${rows}</div></div>` +
+          `<div class="p-lines">${'<div class="p-line">&nbsp;</div>'.repeat(6)}</div>` +
+          (crit.length ? `<div class="p-rubric"><b>Rubric chấm điểm (15đ):</b> ${crit.map(c => `${esc(c.name)} (${c.max_points}đ)`).join(' · ')}</div>` : '');
       } else if (q.type === 'matching' && q.pairs) {
         const rights = shuffle(q.pairs.map(p => p.right));
         body = `<div class="p-match"><div>${q.pairs.map((p, k) => `<div>${k + 1}. ${esc(p.left)}</div>`).join('')}</div><div>${rights.map((r, k) => `<div>${String.fromCharCode(97 + k)}. ${esc(r)}</div>`).join('')}</div></div><div class="p-line">Trả lời: ________________________________________________</div>`;
@@ -1136,7 +1319,7 @@
         body = `<div class="p-line">Đáp án: ______________________________________________________________</div>`;
       }
       return `<div class="p-q"><div class="p-q-head"><b>Câu ${idx + 1}</b> <span>(${q.points}đ — Leçon ${q.lesson_ref})</span></div>
-        <div class="p-q-vi">${esc(q.prompt_vi)}</div><div class="p-q-fr">${esc(q.prompt_fr)}</div>${body}</div>`;
+        <div class="p-q-vi">${esc(q.prompt_vi)}</div><div class="p-q-fr">${esc(q.prompt_fr)}</div>${vis}${body}</div>`;
     };
 
     appEl.innerHTML = `
@@ -1152,6 +1335,7 @@
         </header>
         ${ex.sections.map(sec => `<section class="print-sec">
           <h2>${esc(sec.name_fr)} <small>(${esc(sec.name_vi)})</small></h2>
+          ${sec.listening_passages ? `<div class="print-passage"><i>Phần Nghe hiểu gồm ${sec.listening_passages.length} bài nghe (mỗi bài nghe tối đa 3 lần trực tiếp trên Web App):</i> ${sec.listening_passages.map(p => esc(p.title_fr)).join(' · ')}</div>` : ''}
           ${sec.reading_passage_fr ? `<div class="print-passage">${esc(sec.reading_passage_fr).replace(/\n/g, '<br>')}</div>` : ''}
           ${sec.questions.map((q, qi) => printQ(q, qi)).join('')}
         </section>`).join('')}

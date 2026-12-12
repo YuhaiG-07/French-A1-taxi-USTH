@@ -343,6 +343,108 @@
       "example_fr": "Je ne comprends pas. Vous pouvez répéter, s'il vous plaît ?",
       "example_vi": "Tôi không hiểu. Bạn có thể nhắc lại không?",
       "source_ref": "Livre L0"
+    },
+    {
+      "id": "L0_voc_23",
+      "term_fr": "un cahier",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "quyển vở ghi chép",
+      "ipa": "/œ̃ ka.je/",
+      "example_fr": "Voici un cahier et un stylo.",
+      "example_vi": "Đây là một quyển vở và một cây bút.",
+      "visual_svg_key": "cahier",
+      "visual_topic": "premiers_mots",
+      "image_url": null,
+      "source_ref": "Leçon 0–1 (lớp học)"
+    },
+    {
+      "id": "L0_voc_24",
+      "term_fr": "un stylo",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "cây bút viết",
+      "ipa": "/œ̃ sti.lo/",
+      "example_fr": "J'ai un stylo bleu.",
+      "example_vi": "Tôi có một cây bút màu xanh dương.",
+      "visual_svg_key": "stylo",
+      "visual_topic": "premiers_mots",
+      "image_url": null,
+      "source_ref": "Leçon 0–1 (lớp học)"
+    },
+    {
+      "id": "L0_voc_25",
+      "term_fr": "un tableau",
+      "article": "un",
+      "gender": "m",
+      "pos": "noun",
+      "meaning_vi": "cái bảng (hoặc bức tranh)",
+      "ipa": "/œ̃ ta.blo/",
+      "example_fr": "Le tableau est dans la classe.",
+      "example_vi": "Cái bảng ở trong lớp học.",
+      "visual_svg_key": "tableau_classe",
+      "visual_topic": "premiers_mots",
+      "image_url": null,
+      "source_ref": "Leçon 0 / Unité 2"
+    },
+    {
+      "id": "L0_voc_26",
+      "term_fr": "une classe",
+      "article": "une",
+      "gender": "f",
+      "pos": "noun",
+      "meaning_vi": "lớp học / phòng học",
+      "ipa": "/yn klas/",
+      "example_fr": "Dans la classe, il y a dix étudiants.",
+      "example_vi": "Trong lớp học có mười sinh viên.",
+      "visual_svg_key": "classe",
+      "visual_topic": "premiers_mots",
+      "image_url": null,
+      "source_ref": "Leçon 0"
+    },
+    {
+      "id": "L0_voc_27",
+      "term_fr": "zéro",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 0 (đọc ở đầu số điện thoại)",
+      "ipa": "/ze.ʁo/",
+      "example_fr": "Zéro un, quarante-deux…",
+      "example_vi": "Không một, bốn mươi hai…",
+      "visual_svg_key": "num_0",
+      "visual_topic": "nombres_contact",
+      "image_url": null,
+      "source_ref": "Leçon 0 / Leçon 3"
+    },
+    {
+      "id": "L0_voc_28",
+      "term_fr": "vingt",
+      "article": null,
+      "gender": null,
+      "pos": "number",
+      "meaning_vi": "số 20",
+      "ipa": "/vɛ̃/",
+      "example_fr": "J'ai vingt ans.",
+      "example_vi": "Tôi 20 tuổi.",
+      "visual_svg_key": "num_20",
+      "visual_topic": "nombres_contact",
+      "image_url": null,
+      "source_ref": "Livre p. 12"
+    },
+    {
+      "id": "L0_voc_29",
+      "term_fr": "Comment ça s'écrit ?",
+      "article": null,
+      "gender": null,
+      "pos": "phrase",
+      "meaning_vi": "Từ đó viết như thế nào?",
+      "ipa": "/kɔ.mɑ̃ sa se.kʁi/",
+      "example_fr": "« Joubert », comment ça s'écrit ? — J-O-U-B-E-R-T.",
+      "example_vi": "« Joubert » viết thế nào? — J-O-U-B-E-R-T.",
+      "source_ref": "Livre p. 12"
     }
   ],
   "grammar_points": [
@@ -406,6 +508,27 @@
         {
           "fr": "Vous pouvez répéter, s'il vous plaît ?",
           "vi": "Bạn có thể nhắc lại được không, làm ơn?"
+        }
+      ]
+    },
+    {
+      "id": "L0_gr_04",
+      "title_fr": "Les accents et signes orthographiques",
+      "title_vi": "5 dấu thanh & dấu phụ tiếng Pháp (cực kỳ quan trọng)",
+      "rule_vi": "• Accent aigu (´) trên e → é [e]: étudiant, café, répéter, téléphone.\n• Accent grave (`) trên a, e, u → à, è, ù: à Paris, mère, père, frère.\n• Accent circonflexe (^) trên a, e, i, o, u → â, ê, î, ô, û: hôtel, âge, fenêtre, s'il vous plaît.\n• Cédille (¸) dưới c trước a, o, u → ç đọc là [s]: français, garçon, ça va.\n• Tréma (¨) trên e, i, u tách âm 2 nguyên âm: Noël, maïs.",
+      "common_trap_vi": "Tuyệt đối phân biệt à (giới từ: à Paris) với a (động từ avoir: Il a 20 ans), và nhớ dùng ç trước a/o/u để phát âm [s].",
+      "examples": [
+        {
+          "fr": "Je suis étudiante à Paris.",
+          "vi": "Tôi là nữ sinh viên ở Paris. (aigu + grave)"
+        },
+        {
+          "fr": "Mon père est à l'hôtel.",
+          "vi": "Bố tôi đang ở khách sạn. (grave + circonflexe)"
+        },
+        {
+          "fr": "Ça va ? Je parle français.",
+          "vi": "Khỏe không? Tôi nói tiếng Pháp. (cédille ç)"
         }
       ]
     }
@@ -916,6 +1039,81 @@
       ],
       "explanation_vi": "Theo Livre de l'élève — Leçon 0: 'une photo' / 'la photo' (danh từ giống cái).",
       "source_ref": "Livre L0 - p.12"
+    },
+    {
+      "id": "L0_ex_29",
+      "lesson": 0,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "prompt_fr": "Regardez le dessin. Écrivez le mot avec l'article indéfini (un / une).",
+      "prompt_vi": "Nhìn hình đồ vật lớp học và gõ đúng từ tiếng Pháp kèm mạo từ (un / une):",
+      "svg_preset": "cahier",
+      "image_caption_vi": "Quyển vở ghi chép (giống đực)",
+      "answer": "un cahier",
+      "accepted_variants": [
+        "un cahier",
+        "cahier",
+        "le cahier"
+      ],
+      "explanation_vi": "Từ vựng lớp học: « un cahier » (quyển vở — giống đực).",
+      "source_ref": "Leçon 0 (đồ vật lớp học)"
+    },
+    {
+      "id": "L0_ex_30",
+      "lesson": 0,
+      "skill_tag": "vocab_general",
+      "type": "image_write",
+      "difficulty": "easy",
+      "prompt_fr": "Regardez le dessin. Écrivez le mot avec l'article indéfini (un / une).",
+      "prompt_vi": "Nhìn hình đồ vật lớp học và gõ đúng từ tiếng Pháp kèm mạo từ:",
+      "svg_preset": "stylo",
+      "image_caption_vi": "Cây bút viết (giống đực)",
+      "answer": "un stylo",
+      "accepted_variants": [
+        "un stylo",
+        "stylo",
+        "le stylo"
+      ],
+      "explanation_vi": "Từ vựng lớp học: « un stylo » (cây bút — giống đực).",
+      "source_ref": "Leçon 0 (đồ vật lớp học)"
+    },
+    {
+      "id": "L0_ex_31",
+      "lesson": 0,
+      "skill_tag": "accent_orthographe",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt_fr": "Dans le mot « français », quel signe utilise-t-on sous la lettre « c » pour obtenir le son [s] ?",
+      "prompt_vi": "Trong từ « français », ký hiệu nào dưới chữ « c » giúp phát âm thành [s]?",
+      "options": [
+        "La cédille (ç)",
+        "L'accent aigu (é)",
+        "L'accent grave (è)",
+        "L'accent circonflexe (ê)"
+      ],
+      "answer": "La cédille (ç)",
+      "explanation_vi": "Dấu móc dưới « c » gọi là « la cédille » (ç) để đọc là [s] trước a, o, u (français, garçon, ça va).",
+      "source_ref": "Leçon 0 / Leçon 4"
+    },
+    {
+      "id": "L0_ex_32",
+      "lesson": 0,
+      "skill_tag": "reading_dialogue",
+      "type": "question_formulation",
+      "difficulty": "medium",
+      "given_answer_fr": "Oui : D - U - B - O - I - S.",
+      "prompt_fr": "Posez une question polie pour obtenir la réponse ci-dessus.",
+      "prompt_vi": "Cho câu trả lời đánh vần họ như trên. Hãy viết câu hỏi tiếng Pháp lịch sự tương ứng:",
+      "answer": "Vous pouvez épeler, s'il vous plaît ?",
+      "accepted_variants": [
+        "Vous pouvez épeler, s'il vous plaît ?",
+        "Vous pouvez épeler ?",
+        "Pouvez-vous épeler ?",
+        "Comment ça s'écrit ?"
+      ],
+      "explanation_vi": "Có thể hỏi « Vous pouvez épeler, s'il vous plaît ? » hoặc « Comment ça s'écrit ? » (Livre p. 12).",
+      "source_ref": "Livre p. 12"
     }
   ]
 }

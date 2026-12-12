@@ -103,13 +103,82 @@
     if (synth) { try { synth.cancel(); } catch (e) { /* ignore */ } }
   }
 
+  /**
+   * Phát hội thoại nhiều lượt bằng TTS fr-FR, tự phân biệt giọng nam/nữ (pitch + voice).
+   * opts: { rate, onLine(idx), onEnd(), onUnsupported() }
+   */
+  function playDialogue(lines, opts) {
+    opts = opts || {};
+    var list = Array.isArray(lines) ? lines : [];
+    if (!list.length) { if (opts.onEnd) opts.onEnd(); return function () {}; }
+    pauseAudioElements();
+    var my = ++token;
+    var rate = opts.rate || 0.96;
+
+    if (!synth) {
+      if (!warnedUnsupported) { warnedUnsupported = true; notify('unsupported'); }
+      if (opts.onUnsupported) opts.onUnsupported();
+      var k = 0;
+      var tId = setInterval(function () {
+        if (my !== token) { clearInterval(tId); return; }
+        if (k >= list.length) { clearInterval(tId); if (opts.onEnd) opts.onEnd(); return; }
+        if (opts.onLine) opts.onLine(k);
+        k++;
+      }, 400);
+      return function () { clearInterval(tId); if (my === token) token++; };
+    }
+
+    try { synth.cancel(); } catch (e) { /* ignore */ }
+    if (!voices.length) loadVoices();
+    var frVoices = voices.filter(function (v) { return /^fr([-_]|$)/i.test(v.lang || ''); });
+    var maleVoice = frVoices.find(function (v) { return /paul|henri|thomas|nicolas|daniel|male|homme/i.test(v.name || ''); }) || frVoices[0] || null;
+    var femVoice = frVoices.find(function (v) { return /hortense|julie|amelie|celine|marie|audrey|denise|female|femme/i.test(v.name || ''); }) || frVoices[1] || frVoices[0] || null;
+
+    var i = 0;
+    function nextLine() {
+      if (my !== token) return;
+      if (i >= list.length) {
+        if (opts.onEnd) opts.onEnd();
+        return;
+      }
+      var item = list[i];
+      if (opts.onLine) opts.onLine(i);
+      var txt = clean(item.text_fr || '');
+      if (!txt) { i++; nextLine(); return; }
+      try {
+        try { synth.resume(); } catch (e) { /* ignore */ }
+        var u = new window.SpeechSynthesisUtterance(txt);
+        var isFem = item.voice_gender === 'f';
+        var v = isFem ? femVoice : maleVoice;
+        u.lang = 'fr-FR';
+        if (v) { u.voice = v; u.lang = v.lang; }
+        u.rate = rate;
+        u.pitch = isFem ? 1.12 : 0.88;
+        u.onend = u.onerror = function () {
+          if (current === u) current = null;
+          if (my !== token) return;
+          i++;
+          setTimeout(nextLine, 220);
+        };
+        current = u;
+        synth.speak(u);
+      } catch (e) {
+        if (my === token && opts.onEnd) opts.onEnd();
+      }
+    }
+    setTimeout(nextLine, 50);
+    return function cancelDialogue() {
+      if (my === token) stop();
+    };
+  }
+
   function status() {
     var v = synth ? pickVoice() : null;
     return { supported: !!synth, hasFrenchVoice: !!v, voice: v ? v.name + ' (' + v.lang + ')' : null };
   }
 
   root.Speech = {
-    speak: speak, stop: stop, status: status, clean: clean,
+    speak: speak, stop: stop, playDialogue: playDialogue, status: status, clean: clean,
     onNotice: function (fn) { if (typeof fn === 'function') listeners.push(fn); }
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = root.Speech;

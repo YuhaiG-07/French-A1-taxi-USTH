@@ -42,7 +42,8 @@
   var TYPE_LABELS = {
     mcq: 'Trắc nghiệm', fill_blank: 'Điền từ', matching: 'Nối cặp', ordering: 'Sắp xếp thứ tự',
     odd_one_out: 'Tìm từ khác loại', transform: 'Chuyển đổi câu', true_false: 'Đúng / Sai',
-    accent_fix: 'Sửa dấu & viết hoa', visual_identify: 'Nhận diện qua mô tả', image_write: 'Nhìn hình viết từ', short_writing: 'Viết ngắn'
+    accent_fix: 'Sửa dấu & viết hoa', visual_identify: 'Nhận diện qua mô tả', image_write: 'Nhìn hình viết từ',
+    question_formulation: 'Viết đặt câu hỏi', bio_writing: 'Viết giới thiệu nhân vật', short_writing: 'Viết ngắn'
   };
 
   /* ---------- Chuẩn hóa chuỗi ---------- */
@@ -142,6 +143,12 @@
     var cc = cands.map(function (c) { return canon(c, strict); });
     if (cc.indexOf(u) >= 0) return result('EXACT', q, ans);
 
+    if (q.type === 'question_formulation') {
+      var uQ = u.replace(/-\s*/g, ' ').replace(/\s+/g, ' ');
+      var ccQ = cc.map(function (c) { return c.replace(/-\s*/g, ' ').replace(/\s+/g, ' '); });
+      if (ccQ.indexOf(uQ) >= 0) return result('EXACT', q, ans);
+    }
+
     var uS = stripAccents(canon(userText, false));
     var cS = cands.map(function (c) { return stripAccents(canon(c, false)); });
     if (cS.indexOf(uS) >= 0) {
@@ -179,10 +186,111 @@
         return result(ok ? 'EXACT' : 'INCORRECT', q, ans);
       }
       case 'short_writing':
+      case 'bio_writing':
         return result('INCORRECT', q, ans, { score: 0, status: 'MANUAL', hint: '' });
       default:
         return gradeText(q, ans);
     }
+  }
+
+  /**
+   * Chấm tự động Phần 5 (bio_writing, thang 15 điểm: 5đ nội dung + 4đ chia động từ + 3đ hợp giống/từ vựng + 3đ chính tả dấu/độ dài).
+   */
+  function gradeBioWriting(q, userText) {
+    var raw = normBasic(userText || '');
+    var words = raw ? raw.split(/\s+/).filter(Boolean) : [];
+    var wc = words.length;
+    var ac = q.auto_check || {};
+    var lower = raw.toLowerCase();
+    var minW = ac.word_count_min || 35;
+    var maxW = ac.word_count_max || 85;
+
+    if (!raw) {
+      return {
+        status: 'AUTO_RUBRIC', score: 0, earned: 0, maxScore: 15, wordCount: 0,
+        criteria: [
+          { name: 'Hoàn thành thông tin nhân vật (Fiche d\'identité)', max_points: 5, earned: 0, detail: 'Chưa viết nội dung.' },
+          { name: 'Chia động từ ngôi thứ 3 (s\'appelle, a, est, habite, parle, porte)', max_points: 4, earned: 0, detail: 'Chưa có động từ chia đúng.' },
+          { name: 'Hợp giống/số & cấu trúc A1 (màu sắc, quốc tịch, nghề không mạo từ)', max_points: 3, earned: 0, detail: 'Chưa có dữ liệu kiểm tra.' },
+          { name: 'Chính tả dấu tiếng Pháp & độ dài (35–85 từ)', max_points: 3, earned: 0, detail: '0 từ (cần ' + minW + '–' + maxW + ' từ).' }
+        ],
+        warnings: ['Bạn chưa viết đoạn giới thiệu nhân vật.'],
+        matchedFacts: [], missedFacts: (ac.required_facts || []).map(function (f) { return f.label; })
+      };
+    }
+
+    // 1. Kiểm tra đủ ý từ Fiche d'identité (5đ)
+    var facts = ac.required_facts || [];
+    var matchedFacts = [], missedFacts = [];
+    facts.forEach(function (f) {
+      var hit = (f.patterns || []).some(function (pat) {
+        try { return new RegExp(pat, 'i').test(raw); } catch (e) { return lower.indexOf(String(pat).toLowerCase()) >= 0; }
+      });
+      if (hit) matchedFacts.push(f.label);
+      else missedFacts.push(f.label);
+    });
+    var c1 = facts.length ? +(5 * (matchedFacts.length / facts.length)).toFixed(1) : 5;
+
+    // 2. Chia động từ ngôi thứ 3 (4đ)
+    var verbs = ac.required_verbs || [];
+    var hitVerbs = [];
+    verbs.forEach(function (pat) {
+      try { if (new RegExp(pat, 'i').test(raw)) hitVerbs.push(pat); } catch (e) { /* ignore */ }
+    });
+    var ageTrap = /\b(il|elle)\s+est\s+\d+\s*ans?\b|\b(il|elle)\s+est\s+[a-zà-ÿ-]+\s+ans?\b/i.test(raw);
+    var c2 = verbs.length ? +(4 * (hitVerbs.length / verbs.length)).toFixed(1) : 4;
+    var warnings = [];
+    if (ageTrap) {
+      c2 = Math.max(0, +(c2 - 1).toFixed(1));
+      warnings.push("Phát hiện lỗi dùng « être » để nói tuổi — phải dùng « avoir » (Il/Elle a … ans).");
+    }
+
+    // 3. Hợp giống/số & ngữ pháp (3đ)
+    var agrs = ac.agreement_checks || [];
+    var hitAgr = 0;
+    agrs.forEach(function (pat) {
+      try { if (new RegExp(pat, 'i').test(raw)) hitAgr++; } catch (e) { /* ignore */ }
+    });
+    var c3 = agrs.length ? +(3 * (hitAgr / agrs.length)).toFixed(1) : 3;
+    var capNat = /\s+(Française?|Italienne?|Japonaise?|Belge|Espagnole?|Allemande?|Suisse|Canadienne?|Marocaine?)\b/.test(' ' + raw);
+    if (capNat) {
+      c3 = Math.max(0, +(c3 - 0.5).toFixed(1));
+      warnings.push("Không viết hoa tính từ chỉ quốc tịch (vd: française, italien, japonais…).");
+    }
+    var profArt = /\b(il|elle)\s+est\s+(un|une)\s+(professeur|directeur|directrice|secrétaire|dentiste|photographe|étudiant|étudiante|journaliste|médecin|serveuse|serveur|boulanger|boulangère|acteur|actrice)\b/i.test(raw);
+    if (profArt) {
+      c3 = Math.max(0, +(c3 - 0.5).toFixed(1));
+      warnings.push("Sau « Il/Elle est » giới thiệu nghề nghiệp KHÔNG dùng mạo từ un/une (vd: Elle est journaliste).");
+    }
+
+    // 4. Dấu tiếng Pháp & Độ dài (3đ)
+    var missingAcc = [];
+    ['etudiant', 'etudiante', 'secretaire', 'francais', 'francaise', 'prenom', 'telephone', 'nationalite', 'age'].forEach(function (bad) {
+      if (new RegExp('\\b' + bad + '\\b', 'i').test(raw)) missingAcc.push(bad);
+    });
+    var lenOk = wc >= minW && wc <= maxW;
+    var c4 = (lenOk ? 1.5 : (wc >= 20 ? 0.8 : 0.3)) + Math.max(0, 1.5 - missingAcc.length * 0.5);
+    c4 = +Math.min(3, c4).toFixed(1);
+    if (!lenOk) warnings.push('Độ dài hiện tại ' + wc + ' từ (khuyến nghị ' + minW + '–' + maxW + ' từ).');
+    if (missingAcc.length) warnings.push('Một số từ có thể bị thiếu dấu phụ: ' + missingAcc.join(', ') + '.');
+
+    var earned = +Math.min(15, c1 + c2 + c3 + c4).toFixed(1);
+    return {
+      status: 'AUTO_RUBRIC',
+      score: +(earned / 15).toFixed(4),
+      earned: earned,
+      maxScore: 15,
+      wordCount: wc,
+      criteria: [
+        { name: 'Hoàn thành thông tin nhân vật', max_points: 5, earned: c1, detail: 'Đạt ' + matchedFacts.length + '/' + facts.length + ' ý' + (missedFacts.length ? ' (còn thiếu: ' + missedFacts.join(', ') + ')' : ' (đủ 100%)') },
+        { name: 'Chia động từ ngôi thứ 3', max_points: 4, earned: c2, detail: 'Đạt ' + hitVerbs.length + '/' + verbs.length + ' nhóm động từ' },
+        { name: 'Hợp giống/số & cấu trúc A1', max_points: 3, earned: c3, detail: 'Đạt ' + hitAgr + '/' + agrs.length + ' cấu trúc hợp giống/màu sắc/quốc tịch' },
+        { name: 'Chính tả dấu & độ dài', max_points: 3, earned: c4, detail: wc + ' từ' + (missingAcc.length ? ', ' + missingAcc.length + ' từ nghi thiếu dấu' : ', sạch dấu tốt') }
+      ],
+      warnings: warnings,
+      matchedFacts: matchedFacts,
+      missedFacts: missedFacts
+    };
   }
 
   /** Ghi nhận kết quả vào Store (XP, mastery, skillStats, mistakeBank). */
@@ -214,7 +322,7 @@
   root.Grader = {
     SKILL_LABELS: SKILL_LABELS, SKILL_REVIEW_LESSON: SKILL_REVIEW_LESSON, PILLARS: PILLARS, TYPE_LABELS: TYPE_LABELS,
     normBasic: normBasic, canon: canon, stripAccents: stripAccents, diagnose: diagnose,
-    grade: grade, record: record, isAnswered: isAnswered, correctText: correctText, answerText: answerText,
+    grade: grade, gradeBioWriting: gradeBioWriting, record: record, isAnswered: isAnswered, correctText: correctText, answerText: answerText,
     numberToFrench: numberToFrench,
     skillLabel: function (tag) { return SKILL_LABELS[tag] || tag; }
   };

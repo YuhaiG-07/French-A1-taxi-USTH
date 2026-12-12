@@ -297,7 +297,8 @@
               "true_false",
               "accent_fix",
               "visual_identify",
-              "image_write"
+              "image_write",
+              "question_formulation"
             ]
           },
           "difficulty": {
@@ -368,6 +369,23 @@
           },
           "image_caption_vi": {
             "type": "string"
+          },
+          "visual_scene": {
+            "type": "object",
+            "required": [
+              "kind"
+            ],
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "preset",
+                  "room_prep",
+                  "garment",
+                  "portrait"
+                ]
+              }
+            }
           },
           "source_ref": {
             "type": "string"
